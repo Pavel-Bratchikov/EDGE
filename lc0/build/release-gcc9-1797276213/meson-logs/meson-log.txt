@@ -1,0 +1,654 @@
+Build started at 2026-12-14T18:54:05.495642
+Main binary: /home/firefly/miniconda3/envs/chessbot/bin/python3.12
+Build Options: -Dprefix=/usr/local -Dbuildtype=release
+Python system: Linux
+The Meson build system
+Version: 1.12.1
+Source dir: /home/firefly/koshkin_bratchikov/lc0
+Build dir: /home/firefly/koshkin_bratchikov/lc0/build/release
+Build type: native build
+DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update zlib`
+Project name: lc0
+Project version: undefined
+-----------
+Detecting compiler via: `c++ --version` -> 0
+stdout:
+c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0
+Copyright (C) 2019 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+-----------
+Running command: -cpp -x c++ -E -dM -
+-----
+-----------
+Detecting linker via: `c++ -Wl,--version` -> 0
+stdout:
+GNU ld (GNU Binutils for Ubuntu) 2.34
+Copyright (C) 2020 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) a later version.
+This program has absolutely no warranty.
+-----------
+stderr:
+collect2 version 9.4.0
+/usr/bin/ld -plugin /usr/lib/gcc/aarch64-linux-gnu/9/liblto_plugin.so -plugin-opt=/usr/lib/gcc/aarch64-linux-gnu/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccYYyg8o.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro /usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/9/crtbeginS.o -L/usr/lib/gcc/aarch64-linux-gnu/9 -L/usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/9/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/9/../../.. --version -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/aarch64-linux-gnu/9/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu/crtn.o
+-----------
+Sanity check compiler command line: c++ -o sanity_check_for_cpp.exe sanity_check_for_cpp.cpp -D_FILE_OFFSET_BITS=64
+Sanity check compile stdout:
+
+-----
+Sanity check compile stderr:
+
+-----
+Sanity check built target output for host machine cpp compiler
+ -- Running test binary command:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/sanity_check_for_cpp.exe
+-----------
+Sanity check: `/home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/sanity_check_for_cpp.exe` -> 0
+ -- stdout:
+ 
+ -- stderr:
+ 
+ -- returncode: 0
+C++ compiler for the host machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the host machine: c++ ld.bfd 2.34
+-----------
+Detecting archiver via: `gcc-ar --version` -> 0
+stdout:
+GNU ar (GNU Binutils for Ubuntu) 2.34
+Copyright (C) 2020 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) any later version.
+This program has absolutely no warranty.
+-----------
+-----------
+Detecting compiler via: `c++ --version` -> 0
+stdout:
+c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0
+Copyright (C) 2019 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+-----------
+Running command: -cpp -x c++ -E -dM -
+-----
+-----------
+Detecting linker via: `c++ -Wl,--version` -> 0
+stdout:
+GNU ld (GNU Binutils for Ubuntu) 2.34
+Copyright (C) 2020 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) a later version.
+This program has absolutely no warranty.
+-----------
+stderr:
+collect2 version 9.4.0
+/usr/bin/ld -plugin /usr/lib/gcc/aarch64-linux-gnu/9/liblto_plugin.so -plugin-opt=/usr/lib/gcc/aarch64-linux-gnu/9/lto-wrapper -plugin-opt=-fresolution=/tmp/ccvQabOe.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro /usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/9/crtbeginS.o -L/usr/lib/gcc/aarch64-linux-gnu/9 -L/usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/9/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/9/../../.. --version -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/aarch64-linux-gnu/9/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu/crtn.o
+-----------
+Sanity check compiler command line: c++ -o sanity_check_for_cpp.exe sanity_check_for_cpp.cpp -D_FILE_OFFSET_BITS=64
+Sanity check compile stdout:
+
+-----
+Sanity check compile stderr:
+
+-----
+Sanity check built target output for build machine cpp compiler
+ -- Running test binary command:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/sanity_check_for_cpp.exe
+-----------
+Sanity check: `/home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/sanity_check_for_cpp.exe` -> 0
+ -- stdout:
+ 
+ -- stderr:
+ 
+ -- returncode: 0
+C++ compiler for the build machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the build machine: c++ ld.bfd 2.34
+Build machine cpu family: aarch64
+Build machine cpu: aarch64
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Target machine cpu family: aarch64
+Target machine cpu: aarch64
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpgjgyldcp
+Code:
+extern int i;
+int i;
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpgjgyldcp/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpgjgyldcp/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -march=native` -> 0
+Compiler for C++ supports arguments -march=native: YES 
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp6ca420kp
+Code:
+extern int i;
+int i;
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp6ca420kp/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp6ca420kp/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -mfpu=neon` -> 1
+stderr:
+c++: error: unrecognized command line option '-mfpu=neon'
+-----------
+Compiler for C++ supports arguments -mfpu=neon: NO 
+Using cached compile:
+Cached command line:  c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp6ca420kp/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp6ca420kp/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -mfpu=neon 
+
+Code:
+ extern int i;
+int i;
+
+Cached compiler stdout:
+ 
+Cached compiler stderr:
+ c++: error: unrecognized command line option '-mfpu=neon'
+
+Compiler for C++ supports arguments -mfpu=neon: NO (cached)
+Program scripts/compile_proto.py found: YES (/home/firefly/koshkin_bratchikov/lc0/scripts/compile_proto.py)
+Program git found: YES (/usr/bin/git)
+Running command: /usr/bin/git rev-parse --short HEAD
+--- stdout ---
+fd41ee6
+
+--- stderr ---
+
+
+Running command: /usr/bin/git diff-index --quiet HEAD
+--- stdout ---
+
+--- stderr ---
+
+
+meson.build:89: WARNING: Cannot extract valid git short revision from dirty working directory.
+Message: Using build identifier "git.dirty".
+Configuring build_id.h using configuration
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp4jrbi608
+Code:
+
+        #include<stddef.h>
+        #include<stdio.h>
+        int main(void) {
+            printf("%ld\n", (long)(sizeof(void *)));
+            return 0;
+        }
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp4jrbi608/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp4jrbi608/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive` -> 0
+Program stdout:
+
+8
+
+Program stderr:
+
+
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmple7l2vs3
+Code:
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmple7l2vs3/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmple7l2vs3/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive --print-search-dirs` -> 0
+stdout:
+install: /usr/lib/gcc/aarch64-linux-gnu/9/
+programs: =/usr/lib/gcc/aarch64-linux-gnu/9/:/usr/lib/gcc/aarch64-linux-gnu/9/:/usr/lib/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/9/:/usr/lib/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../../aarch64-linux-gnu/bin/aarch64-linux-gnu/9/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../../aarch64-linux-gnu/bin/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../../aarch64-linux-gnu/bin/
+libraries: =/usr/lib/gcc/aarch64-linux-gnu/9/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/9/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../../aarch64-linux-gnu/lib/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../../aarch64-linux-gnu/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu/9/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../../lib/:/lib/aarch64-linux-gnu/9/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/9/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../../aarch64-linux-gnu/lib/:/usr/lib/gcc/aarch64-linux-gnu/9/../../../:/lib/:/usr/lib/
+-----------
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpu5lsioe4
+Code:
+int main(void) { return 0; }
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpu5lsioe4/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpu5lsioe4/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive /lib/librknnrt.so -Wl,--allow-shlib-undefined -shared -fPIC` -> 0
+Library rknnrt found: YES
+Pkg-config binary missing from cross or native file, or env var undefined.
+Trying a default Pkg-config fallback at pkg-config
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.1
+Determining dependency 'absl_flat_hash_map' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion absl_flat_hash_map` -> 1
+stderr:
+Package absl_flat_hash_map was not found in the pkg-config search path.
+Perhaps you should add the directory containing `absl_flat_hash_map.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'absl_flat_hash_map' found
+-----------
+CMake binary for host machine is not cached
+CMake binary missing from cross or native file, or env var undefined.
+Trying a default CMake fallback at cmake
+Found CMake: /usr/bin/cmake (3.16.3)
+DEPRECATION: CMake support for versions <3.17 is deprecated since Meson 0.62.0.
+|
+|   However, Meson was only able to find CMake 3.16.3.
+|
+|   Support for all CMake versions below 3.17.0 will be removed once
+|   newer CMake versions are more widely adopted. If you encounter
+|   any errors please try upgrading CMake to a newer version first.
+
+Extracting basic cmake information
+CMake Toolchain: Calling CMake once to generate the compiler state
+Calling CMake (['/usr/bin/cmake']) in /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/__CMake_compiler_info__ with:
+  - "--trace"
+  - "--trace-expand"
+  - "--no-warn-unused-cli"
+  - "--trace-redirect=cmake_trace.txt"
+  - "-G"
+  - "Ninja"
+  - "-DCMAKE_MAKE_PROGRAM=/home/firefly/miniconda3/envs/chessbot/bin/ninja"
+  - "-DCMAKE_TOOLCHAIN_FILE=/home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/__CMake_compiler_info__/CMakeMesonTempToolchainFile.cmake"
+  - "."
+Try CMake generator: auto
+Calling CMake (['/usr/bin/cmake']) in /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/cmake_absl_flat_hash_map with:
+  - "--trace"
+  - "--trace-expand"
+  - "--no-warn-unused-cli"
+  - "--trace-redirect=cmake_trace.txt"
+  - "-DCMAKE_TOOLCHAIN_FILE=/home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/cmake_absl_flat_hash_map/CMakeMesonToolchainFile.cmake"
+  - "."
+  -- Module search paths:    ['/', '/opt', '/usr', '/usr/local']
+  -- CMake root:             /usr/share/cmake-3.16
+  -- CMake architectures:    ['aarch64-linux-gnu']
+  -- CMake lib search paths: ['lib', 'lib32', 'lib64', 'libx32', 'share', '', 'lib/aarch64-linux-gnu']
+Preliminary CMake check failed. Aborting.
+Run-time dependency absl_flat_hash_map found: NO  (tried pkg-config and cmake)
+Determining dependency 'absl' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion absl` -> 1
+stderr:
+Package absl was not found in the pkg-config search path.
+Perhaps you should add the directory containing `absl.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'absl' found
+-----------
+CMake binary for host machine is cached.
+Preliminary CMake check failed. Aborting.
+Run-time dependency absl found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency absl_flat_hash_map (modules: absl::flat_hash_map)
+
+Executing subproject abseil-cpp for machine: host 
+
+Project name: abseil-cpp
+Project version: 20240722.0
+C++ compiler for the host machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the host machine: c++ ld.bfd 2.34
+C++ compiler for the build machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the build machine: c++ ld.bfd 2.34
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqpw9vky3
+Code:
+extern int i;
+int i;
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqpw9vky3/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqpw9vky3/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive /DNOMINMAX` -> 1
+stderr:
+c++: error: /DNOMINMAX: No such file or directory
+-----------
+Compiler for C++ supports arguments /DNOMINMAX: NO 
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp2r127xot
+Code:
+extern int i;
+int i;
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp2r127xot/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp2r127xot/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -Wsign-compare -Wno-sign-compare` -> 0
+Compiler for C++ supports arguments -Wno-sign-compare: YES 
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpctxqdfp8
+Code:
+extern int i;
+int i;
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpctxqdfp8/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpctxqdfp8/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -Wgcc-compat -Wno-gcc-compat` -> 1
+stderr:
+c++: error: unrecognized command line option '-Wgcc-compat'; did you mean '-Wc++-compat'?
+-----------
+Compiler for C++ supports arguments -Wno-gcc-compat: NO 
+Running compile:
+Working directory:  /tmp/tmps81_ju5c
+Code:
+int i = static_cast<int>(0);
+-----------
+Command line: `c++ /tmp/tmps81_ju5c/testfile.cpp -o /tmp/tmps81_ju5c/output.obj -D_FILE_OFFSET_BITS=64 -c -std=c++20` -> 1
+stderr:
+c++: error: unrecognized command line option '-std=c++20'; did you mean '-std=c++2a'?
+-----------
+Compiler accepts -std=c++20: NO
+Running compile:
+Working directory:  /tmp/tmpm2u5f2nf
+Code:
+int i = static_cast<int>(0);
+-----------
+Command line: `c++ /tmp/tmpm2u5f2nf/testfile.cpp -o /tmp/tmpm2u5f2nf/output.obj -D_FILE_OFFSET_BITS=64 -c -std=c++2a` -> 0
+Compiler accepts -std=c++2a: YES
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqla21v3e
+Code:
+
+        #include<stddef.h>
+        #include<stdio.h>
+        int main(void) {
+            printf("%ld\n", (long)(sizeof(void*)));
+            return 0;
+        }
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqla21v3e/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqla21v3e/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -std=c++2a` -> 0
+Program stdout:
+
+8
+
+Program stderr:
+
+
+Checking for size of "void*" : 8 
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpw13xdzn9
+Code:
+extern int i;
+int i;
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpw13xdzn9/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpw13xdzn9/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -march=armv8-a+crypto` -> 0
+Compiler for C++ supports arguments -march=armv8-a+crypto: YES 
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpv2i53xjw
+Code:
+int main(){__sync_synchronize();}
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpv2i53xjw/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpv2i53xjw/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -std=c++2a` -> 0
+Checking if "atomic builtins" links: YES 
+Run-time dependency threads found: YES
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpfwr5t7xg
+Code:
+int main(void) { return 0; }
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpfwr5t7xg/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpfwr5t7xg/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -framework CoreFoundation` -> 1
+stderr:
+c++: error: CoreFoundation: No such file or directory
+c++: error: unrecognized command line option '-framework'
+-----------
+Run-time dependency appleframeworks found: NO  (tried framework)
+Build targets in project: 15
+Subproject abseil-cpp finished.
+
+Dependency absl_flat_hash_map (modules: absl::flat_hash_map) for host machine from subproject subprojects/abseil-cpp-20240722.0 found: YES 20240722.0
+Current include type of ['absl_flat_hash_map', 'absl'] is preserve. Converting to requested system
+Dependency threads for host machine found: YES unknown (cached)
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp6w27q8ic
+Code:
+int main(void) { return 0; }
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp6w27q8ic/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp6w27q8ic/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -ldl -Wl,--allow-shlib-undefined` -> 0
+Library dl found: YES
+Determining dependency 'tensorflow_cc' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion tensorflow_cc` -> 1
+stderr:
+Package tensorflow_cc was not found in the pkg-config search path.
+Perhaps you should add the directory containing `tensorflow_cc.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'tensorflow_cc' found
+-----------
+CMake binary for host machine is cached.
+Preliminary CMake check failed. Aborting.
+Run-time dependency tensorflow_cc found: NO  (tried pkg-config and cmake)
+Determining dependency 'Accelerate' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion Accelerate` -> 1
+stderr:
+Package Accelerate was not found in the pkg-config search path.
+Perhaps you should add the directory containing `Accelerate.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'Accelerate' found
+-----------
+CMake binary for host machine is cached.
+Preliminary CMake check failed. Aborting.
+Run-time dependency accelerate found: NO  (tried pkg-config and cmake)
+Library mkl_rt found: NO
+Library mklml found: NO
+Library dnnl found: NO
+Library openblas.dll found: NO
+Library openblas found: NO
+Determining dependency 'eigen3' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion eigen3` -> 1
+stderr:
+Package eigen3 was not found in the pkg-config search path.
+Perhaps you should add the directory containing `eigen3.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'eigen3' found
+-----------
+CMake binary for host machine is cached.
+Preliminary CMake check failed. Aborting.
+Run-time dependency eigen3 found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency eigen3
+Downloading eigen source from https://gitlab.com/libeigen/eigen/-/archive/3.4.0/eigen-3.4.0.tar.bz2
+Downloading eigen patch from https://wrapdb.mesonbuild.com/v2/eigen_3.4.0-2/get_patch
+
+Executing subproject eigen for machine: host 
+
+Project name: eigen
+Project version: 3.4.0
+C++ compiler for the host machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the host machine: c++ ld.bfd 2.34
+C++ compiler for the build machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the build machine: c++ ld.bfd 2.34
+Pkg-config binary missing from cross or native file, or env var undefined.
+Trying a default Pkg-config fallback at pkg-config
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.1
+Build targets in project: 15
+Subproject eigen finished.
+
+Dependency eigen3 for host machine from subproject subprojects/eigen-3.4.0 found: YES 3.4.0
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmph9r_3lbi
+Code:
+
+        #ifdef __has_include
+         #if !__has_include("Eigen/Core")
+          #error "Header 'Eigen/Core' could not be found"
+         #endif
+        #else
+         #include <Eigen/Core>
+        #endif
+-----------
+Command line: `c++ -I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/eigen-3.4.0/. -I/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/. /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmph9r_3lbi/testfile.cpp -E -P -D_FILE_OFFSET_BITS=64 -P -O0 -U_FORTIFY_SOURCE -fpermissive -std=c++2a` -> 0
+Has header "Eigen/Core" : YES 
+Program ispc found: NO
+Library OpenCL found: NO
+Run-time dependency opencl found: NO 
+Message: Looking for nvcc in: /opt/cuda/lib64/bin/nvcc, /usr/local/cuda/lib64/bin/nvcc, /usr/lib/cuda/lib64/bin/nvcc, nvcc, /usr/local/cuda/bin/nvcc, /opt/cuda/bin/nvcc
+Library cublas found: NO
+Library cudnn found: NO
+Library cudart found: NO
+Program /opt/cuda/lib64/bin/nvcc /usr/local/cuda/lib64/bin/nvcc /usr/lib/cuda/lib64/bin/nvcc nvcc /usr/local/cuda/bin/nvcc /opt/cuda/bin/nvcc found: NO
+Library onnxruntime found: NO
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp9mitwsjl
+Code:
+int main(void) { return 0; }
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp9mitwsjl/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp9mitwsjl/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -framework Foundation` -> 1
+stderr:
+c++: error: Foundation: No such file or directory
+c++: error: unrecognized command line option '-framework'
+-----------
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpolj3xje_
+Code:
+int main(void) { return 0; }
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpolj3xje_/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpolj3xje_/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -framework Metal` -> 1
+stderr:
+c++: error: Metal: No such file or directory
+c++: error: unrecognized command line option '-framework'
+-----------
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp1jfv09ty
+Code:
+int main(void) { return 0; }
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp1jfv09ty/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmp1jfv09ty/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -framework MetalPerformanceShaders` -> 1
+stderr:
+c++: error: MetalPerformanceShaders: No such file or directory
+c++: error: unrecognized command line option '-framework'
+-----------
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpkuq3ekrc
+Code:
+int main(void) { return 0; }
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpkuq3ekrc/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpkuq3ekrc/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -framework MetalPerformanceShadersGraph` -> 1
+stderr:
+c++: error: MetalPerformanceShadersGraph: No such file or directory
+c++: error: unrecognized command line option '-framework'
+-----------
+Run-time dependency appleframeworks found: NO  (tried framework)
+Determining dependency 'zlib' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion zlib` -> 0
+stdout:
+1.2.11
+-----------
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags zlib` -> 0
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs zlib` -> 0
+stdout:
+-L/usr/lib/aarch64-linux-gnu -lz
+-----------
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs zlib` -> 0
+stdout:
+-lz
+-----------
+Run-time dependency zlib found: YES 1.2.11
+Configuring trace_config.h using configuration
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqevcajqb
+Code:
+int main(void) { return 0; }
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqevcajqb/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqevcajqb/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -latomic -Wl,--allow-shlib-undefined` -> 0
+Library atomic found: YES
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqwcf8jj2
+Code:
+
+        void bar(void) {
+            (void) sizeof(_Float16);
+        }
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqwcf8jj2/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqwcf8jj2/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -std=c++2a` -> 1
+stderr:
+/home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqwcf8jj2/testfile.cpp: In function 'void bar()':
+/home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpqwcf8jj2/testfile.cpp:3:27: error: '_Float16' was not declared in this scope
+    3 |             (void) sizeof(_Float16);
+      |                           ^~~~~~~~
+-----------
+Checking for type "_Float16" : NO 
+Configuring default_search.h using configuration
+Configuring default_backend.h using configuration
+Determining dependency 'gtest' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: 
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion gtest` -> 1
+stderr:
+Package gtest was not found in the pkg-config search path.
+Perhaps you should add the directory containing `gtest.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'gtest' found
+-----------
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmptzpj6pyp
+Code:
+int main(void) { return 0; }
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmptzpj6pyp/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmptzpj6pyp/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -lgtest -Wl,--allow-shlib-undefined` -> 1
+stderr:
+/usr/bin/ld: cannot find -lgtest
+collect2: error: ld returned 1 exit status
+-----------
+Running compile:
+Working directory:  /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpvjumjs7i
+Code:
+int main(void) { return 0; }
+
+-----------
+Command line: `c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpvjumjs7i/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpvjumjs7i/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -lgtest_main -Wl,--allow-shlib-undefined` -> 1
+stderr:
+/usr/bin/ld: cannot find -lgtest_main
+collect2: error: ld returned 1 exit status
+-----------
+Run-time dependency GTest found: NO  (tried pkg-config and system)
+Looking for a fallback subproject for the dependency gtest
+Downloading gtest source from https://github.com/google/googletest/archive/refs/tags/v1.15.2.tar.gz
+Downloading gtest patch from https://wrapdb.mesonbuild.com/v2/gtest_1.15.2-4/get_patch
+
+Executing subproject gtest for machine: host 
+
+Project name: gtest
+Project version: 1.15.2
+C++ compiler for the host machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the host machine: c++ ld.bfd 2.34
+C++ compiler for the build machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the build machine: c++ ld.bfd 2.34
+Dependency threads for host machine found: YES unknown (cached)
+Build targets in project: 20
+Subproject gtest finished.
+
+Dependency gtest for host machine from subproject subprojects/googletest-1.15.2 found: YES 1.15.2
+Dependency gmock for host machine from subproject subprojects/googletest-1.15.2 found: YES 1.15.2
+Adding test "ChessBoard"
+Adding test "FP16"
+Adding test "HashCat"
+Adding test "PositionTest"
+Adding test "OptionsParserTest"
+Adding test "SyzygyTest"
+Adding test "EncodePositionForNN"
+Adding test "DemuxTest"
+Adding test "EngineTest"
+Build targets in project: 30
+
+lc0 undefined
+
+  Subprojects (for host machine)
+    abseil-cpp: YES
+    eigen     : YES
+    gtest     : YES
+
+  User defined options
+    buildtype : release
+    prefix    : /usr/local
+
+Found ninja-1.13.2 at /home/firefly/miniconda3/envs/chessbot/bin/ninja
+Running compile:
+Working directory:  /tmp/tmp9064v25d
+Code:
+int i = static_cast<int>(0);
+-----------
+Command line: `c++ /tmp/tmp9064v25d/testfile.cpp -o /tmp/tmp9064v25d/output.obj -D_FILE_OFFSET_BITS=64 -c -std=c++14` -> 0
+Compiler accepts -std=c++14: YES

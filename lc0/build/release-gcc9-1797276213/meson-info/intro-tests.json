@@ -1,0 +1,200 @@
+[
+  {
+    "cmd": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/chessboard_test",
+      "--gtest_output=xml:chessboard.xml"
+    ],
+    "env": {
+      "LD_LIBRARY_PATH": "/home/firefly/koshkin_bratchikov/lc0/build/release/:/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest"
+    },
+    "name": "ChessBoard",
+    "workdir": null,
+    "timeout": 90,
+    "suite": [
+      "lc0"
+    ],
+    "is_parallel": true,
+    "priority": 0,
+    "protocol": "exitcode",
+    "depends": [
+      "chessboard_test@exe"
+    ],
+    "extra_paths": []
+  },
+  {
+    "cmd": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/fp16_test",
+      "--gtest_output=xml:fp16.xml"
+    ],
+    "env": {
+      "LD_LIBRARY_PATH": "/home/firefly/koshkin_bratchikov/lc0/build/release/:/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest"
+    },
+    "name": "FP16",
+    "workdir": null,
+    "timeout": 90,
+    "suite": [
+      "lc0"
+    ],
+    "is_parallel": true,
+    "priority": 0,
+    "protocol": "exitcode",
+    "depends": [
+      "fp16_test@exe"
+    ],
+    "extra_paths": []
+  },
+  {
+    "cmd": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/hashcat_test",
+      "--gtest_output=xml:hashcat.xml"
+    ],
+    "env": {
+      "LD_LIBRARY_PATH": "/home/firefly/koshkin_bratchikov/lc0/build/release/:/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest"
+    },
+    "name": "HashCat",
+    "workdir": null,
+    "timeout": 90,
+    "suite": [
+      "lc0"
+    ],
+    "is_parallel": true,
+    "priority": 0,
+    "protocol": "exitcode",
+    "depends": [
+      "hashcat_test@exe"
+    ],
+    "extra_paths": []
+  },
+  {
+    "cmd": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/position_test",
+      "--gtest_output=xml:position.xml"
+    ],
+    "env": {
+      "LD_LIBRARY_PATH": "/home/firefly/koshkin_bratchikov/lc0/build/release/:/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest"
+    },
+    "name": "PositionTest",
+    "workdir": null,
+    "timeout": 90,
+    "suite": [
+      "lc0"
+    ],
+    "is_parallel": true,
+    "priority": 0,
+    "protocol": "exitcode",
+    "depends": [
+      "position_test@exe"
+    ],
+    "extra_paths": []
+  },
+  {
+    "cmd": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/optionsparser_test",
+      "--gtest_output=xml:optionsparser.xml"
+    ],
+    "env": {
+      "LD_LIBRARY_PATH": "/home/firefly/koshkin_bratchikov/lc0/build/release/:/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest"
+    },
+    "name": "OptionsParserTest",
+    "workdir": null,
+    "timeout": 90,
+    "suite": [
+      "lc0"
+    ],
+    "is_parallel": true,
+    "priority": 0,
+    "protocol": "exitcode",
+    "depends": [
+      "optionsparser_test@exe"
+    ],
+    "extra_paths": []
+  },
+  {
+    "cmd": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/syzygy_test",
+      "--gtest_output=xml:syzygy.xml"
+    ],
+    "env": {
+      "LD_LIBRARY_PATH": "/home/firefly/koshkin_bratchikov/lc0/build/release/:/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest"
+    },
+    "name": "SyzygyTest",
+    "workdir": null,
+    "timeout": 90,
+    "suite": [
+      "lc0"
+    ],
+    "is_parallel": true,
+    "priority": 0,
+    "protocol": "exitcode",
+    "depends": [
+      "syzygy_test@exe"
+    ],
+    "extra_paths": []
+  },
+  {
+    "cmd": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/encoder_test",
+      "--gtest_output=xml:encoder.xml"
+    ],
+    "env": {
+      "LD_LIBRARY_PATH": "/home/firefly/koshkin_bratchikov/lc0/build/release/:/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest"
+    },
+    "name": "EncodePositionForNN",
+    "workdir": null,
+    "timeout": 90,
+    "suite": [
+      "lc0"
+    ],
+    "is_parallel": true,
+    "priority": 0,
+    "protocol": "exitcode",
+    "depends": [
+      "encoder_test@exe"
+    ],
+    "extra_paths": []
+  },
+  {
+    "cmd": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/network_demux_test",
+      "--gtest_output=xml:network_demux.xml"
+    ],
+    "env": {
+      "LD_LIBRARY_PATH": "/home/firefly/koshkin_bratchikov/lc0/build/release/:/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest"
+    },
+    "name": "DemuxTest",
+    "workdir": null,
+    "timeout": 90,
+    "suite": [
+      "lc0"
+    ],
+    "is_parallel": true,
+    "priority": 0,
+    "protocol": "exitcode",
+    "depends": [
+      "network_demux_test@exe"
+    ],
+    "extra_paths": []
+  },
+  {
+    "cmd": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/engine_test",
+      "--gtest_output=xml:engine_test.xml"
+    ],
+    "env": {
+      "LD_LIBRARY_PATH": "/home/firefly/koshkin_bratchikov/lc0/build/release/:/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googlemock:/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest"
+    },
+    "name": "EngineTest",
+    "workdir": null,
+    "timeout": 90,
+    "suite": [
+      "lc0"
+    ],
+    "is_parallel": true,
+    "priority": 0,
+    "protocol": "exitcode",
+    "depends": [
+      "engine_test@exe"
+    ],
+    "extra_paths": []
+  }
+]

@@ -1,0 +1,6 @@
+[options]
+buildtype = release
+b_lto = false
+
+[properties]
+

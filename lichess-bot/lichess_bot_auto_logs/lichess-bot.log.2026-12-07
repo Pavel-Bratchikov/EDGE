@@ -1,0 +1,1401 @@
+2026-12-08 05:55:19,056 lib.lichess_bot (lichess_bot.py:1297) INFO 
+    .   _/|
+    .  // o\
+    .  || ._)  lichess-bot 2026.11.22.1 on Linux 6.1.118
+    .  //__\
+    .  )___(   Play on Lichess with a bot
+    
+2026-12-08 05:55:19,099 lib.config (config.py:285) DEBUG Config:
+token: logger
+url: https://lichess.org/
+engine:
+  dir: /home/firefly/koshkin_bratchikov/lc0/build/release
+  name: lc0
+  debug: false
+  working_dir: ''
+  protocol: uci
+  polyglot:
+    enabled: false
+    book:
+      standard:
+      - engines/book1.bin
+      - engines/book2.bin
+    min_weight: 1
+    selection: weighted_random
+    max_depth: 20
+    normalization: none
+  draw_or_resign:
+    resign_enabled: false
+    resign_score: -1000
+    resign_for_egtb_minus_two: true
+    resign_moves: 3
+    offer_draw_enabled: true
+    offer_draw_score: 0
+    offer_draw_for_egtb_zero: true
+    offer_draw_moves: 10
+    offer_draw_pieces: 10
+  online_moves:
+    max_out_of_book_moves: 10
+    max_retries: 2
+    chessdb_book:
+      enabled: false
+      min_time: 20
+      max_time: 10800
+      move_quality: good
+      min_depth: 20
+    lichess_cloud_analysis:
+      enabled: false
+      min_time: 20
+      max_time: 10800
+      move_quality: best
+      max_score_difference: 50
+      min_depth: 20
+      min_knodes: 0
+    lichess_opening_explorer:
+      enabled: false
+      min_time: 20
+      max_time: 10800
+      source: masters
+      player_name: ''
+      sort: winrate
+      min_games: 10
+    online_egtb:
+      enabled: false
+      min_time: 20
+      max_time: 10800
+      max_pieces: 8
+      source: lichess
+      move_quality: best
+  lichess_bot_tbs:
+    syzygy:
+      enabled: false
+      paths:
+      - engines/syzygy
+      max_pieces: 7
+      move_quality: best
+    gaviota:
+      enabled: false
+      paths:
+      - engines/gaviota
+      max_pieces: 5
+      min_dtm_to_consider_as_wdl_1: 120
+      move_quality: best
+  engine_options:
+    backend: rknn
+    weights: /home/firefly/koshkin_bratchikov/t1-256x10.rknn
+    preload: null
+  homemade_options: null
+  ponder: false
+  uci_options:
+    MinibatchSize: 1
+    TaskWorkers: 0
+    Threads: 1
+    UCI_ShowWDL: true
+    UCI_ShowMovesLeft: true
+  silence_stderr: false
+abort_time: 30
+fake_think_time: false
+rate_limiting_delay: 0
+move_overhead: 2000
+max_takebacks_accepted: 0
+quit_after_all_games_finish: false
+correspondence:
+  move_time: 60
+  checkin_period: 300
+  disconnect_time: 150
+  ponder: false
+challenge:
+  concurrency: 1
+  games_reserved_for_humans: 0
+  sort_by: best
+  preference: none
+  accept_bot: false
+  only_bot: false
+  max_increment: 20
+  min_increment: 0
+  max_base: 1800
+  min_base: 0
+  max_days: 14
+  min_days: 1
+  variants:
+  - standard
+  time_controls:
+  - bullet
+  - blitz
+  - rapid
+  - classical
+  modes:
+  - casual
+  bullet_requires_increment: false
+  max_simultaneous_games_per_user: 5
+greeting:
+  hello: Hi! I'm {me}. Good luck! Type !help for a list of commands I can respond
+    to.
+  goodbye: Good game!
+  hello_spectators: Hi! I'm {me}. Type !help for a list of commands I can respond
+    to.
+  goodbye_spectators: Thanks for watching!
+matchmaking:
+  allow_matchmaking: false
+  allow_during_games: false
+  challenge_variant: random
+  challenge_timeout: 30
+  challenge_initial_time:
+  - 60
+  - 180
+  challenge_increment:
+  - 1
+  - 2
+  opponent_rating_difference: 300
+  rating_preference: none
+  challenge_mode: random
+  challenge_filter: none
+  include_challenge_block_list: false
+
+2026-12-08 05:55:19,099 lib.config (config.py:286) DEBUG ====================
+2026-12-08 05:55:19,107 lib.config (config.py:285) DEBUG Config:
+token: logger
+url: https://lichess.org/
+engine:
+  dir: /home/firefly/koshkin_bratchikov/lc0/build/release
+  name: lc0
+  debug: false
+  working_dir: /home/firefly/koshkin_bratchikov/lichess-bot
+  protocol: uci
+  polyglot:
+    enabled: false
+    book:
+      standard:
+      - engines/book1.bin
+      - engines/book2.bin
+    min_weight: 1
+    selection: weighted_random
+    max_depth: 20
+    normalization: none
+  draw_or_resign:
+    resign_enabled: false
+    resign_score: -1000
+    resign_for_egtb_minus_two: true
+    resign_moves: 3
+    offer_draw_enabled: true
+    offer_draw_score: 0
+    offer_draw_for_egtb_zero: true
+    offer_draw_moves: 10
+    offer_draw_pieces: 10
+  online_moves:
+    max_out_of_book_moves: 10
+    max_retries: 2
+    chessdb_book:
+      enabled: false
+      min_time: 20
+      max_time: 10800
+      move_quality: good
+      min_depth: 20
+    lichess_cloud_analysis:
+      enabled: false
+      min_time: 20
+      max_time: 10800
+      move_quality: best
+      max_score_difference: 50
+      min_depth: 20
+      min_knodes: 0
+    lichess_opening_explorer:
+      enabled: false
+      min_time: 20
+      max_time: 10800
+      source: masters
+      player_name: ''
+      sort: winrate
+      min_games: 10
+    online_egtb:
+      enabled: false
+      min_time: 20
+      max_time: 10800
+      max_pieces: 8
+      source: lichess
+      move_quality: best
+    max_depth: .inf
+  lichess_bot_tbs:
+    syzygy:
+      enabled: false
+      paths:
+      - engines/syzygy
+      max_pieces: 7
+      move_quality: best
+    gaviota:
+      enabled: false
+      paths:
+      - engines/gaviota
+      max_pieces: 5
+      min_dtm_to_consider_as_wdl_1: 120
+      move_quality: best
+  engine_options:
+    backend: rknn
+    weights: /home/firefly/koshkin_bratchikov/t1-256x10.rknn
+    preload: null
+  homemade_options: null
+  ponder: false
+  uci_options:
+    MinibatchSize: 1
+    TaskWorkers: 0
+    Threads: 1
+    UCI_ShowWDL: true
+    UCI_ShowMovesLeft: true
+  silence_stderr: false
+  interpreter: null
+  interpreter_options: []
+  uci_ponder: false
+abort_time: 30
+fake_think_time: false
+rate_limiting_delay: 0
+move_overhead: 2000
+max_takebacks_accepted: 0
+quit_after_all_games_finish: false
+correspondence:
+  move_time: 60
+  checkin_period: 300
+  disconnect_time: 150
+  ponder: false
+  uci_ponder: false
+challenge:
+  concurrency: 1
+  games_reserved_for_humans: 0
+  sort_by: best
+  preference: none
+  accept_bot: false
+  only_bot: false
+  max_increment: 20
+  min_increment: 0
+  max_base: 1800
+  min_base: 0
+  max_days: 14
+  min_days: 1
+  variants:
+  - standard
+  time_controls:
+  - bullet
+  - blitz
+  - rapid
+  - classical
+  modes:
+  - casual
+  bullet_requires_increment: false
+  max_simultaneous_games_per_user: 5
+  block_list: []
+  online_block_list: []
+  allow_list: []
+  min_rating: 0
+  max_rating: 4000
+  rating_difference: null
+greeting:
+  hello: Hi! I'm {me}. Good luck! Type !help for a list of commands I can respond
+    to.
+  goodbye: Good game!
+  hello_spectators: Hi! I'm {me}. Type !help for a list of commands I can respond
+    to.
+  goodbye_spectators: Thanks for watching!
+matchmaking:
+  allow_matchmaking: false
+  allow_during_games: false
+  challenge_variant: random
+  challenge_timeout: 30
+  challenge_initial_time:
+  - 60
+  - 180
+  challenge_increment:
+  - 1
+  - 2
+  opponent_rating_difference: 300
+  rating_preference: none
+  challenge_mode: random
+  challenge_filter: none
+  include_challenge_block_list: false
+  block_list: []
+  online_block_list: []
+  challenge_decliner_file_name: false
+  challenge_days:
+  - null
+  opponent_min_rating: 600
+  opponent_max_rating: 4000
+  overrides: {}
+pgn_directory: null
+pgn_file_grouping: game
+
+2026-12-08 05:55:19,107 lib.config (config.py:286) DEBUG ====================
+2026-12-08 05:55:19,115 lib.lichess_bot (lichess_bot.py:1303) INFO Checking engine configuration ...
+2026-12-08 05:55:19,120 lib.engine_wrapper (engine_wrapper.py:71) DEBUG Starting engine: ['/home/firefly/koshkin_bratchikov/lc0/build/release/lc0', '--backend=rknn', '--weights=/home/firefly/koshkin_bratchikov/t1-256x10.rknn', '--preload']
+2026-12-08 05:55:19,121 asyncio (selector_events.py:54) DEBUG Using selector: EpollSelector
+2026-12-08 05:55:19,126 chess.engine (engine.py:928) DEBUG <UciProtocol (pid=3151335)>: Connection made
+2026-12-08 05:55:19,128 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151335)>: << uci
+2026-12-08 05:55:19,298 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> id name Lc0 v0.34.0-dev+git.dirty
+2026-12-08 05:55:19,298 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> id author The LCZero Authors.
+2026-12-08 05:55:19,299 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name LogFile type string default 
+2026-12-08 05:55:19,300 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name ConfigFile type string default lc0.config
+2026-12-08 05:55:19,301 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name Ponder type check default false
+2026-12-08 05:55:19,301 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name SyzygyPath type string default 
+2026-12-08 05:55:19,301 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name Threads type spin default 0 min 0 max 128
+2026-12-08 05:55:19,302 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MinibatchSize type spin default 0 min 0 max 1024
+2026-12-08 05:55:19,302 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name CPuct type string default 1.745000
+2026-12-08 05:55:19,302 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name CPuctBase type string default 38739.000000
+2026-12-08 05:55:19,303 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name CPuctFactor type string default 3.894000
+2026-12-08 05:55:19,303 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name TwoFoldDraws type check default true
+2026-12-08 05:55:19,303 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name VerboseMoveStats type check default false
+2026-12-08 05:55:19,304 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name FpuStrategy type combo default reduction var reduction var absolute
+2026-12-08 05:55:19,304 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name FpuValue type string default 0.330000
+2026-12-08 05:55:19,304 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name CacheHistoryLength type spin default 0 min 0 max 7
+2026-12-08 05:55:19,305 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MaxCollisionEvents type spin default 917 min 1 max 65536
+2026-12-08 05:55:19,305 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MaxCollisionVisits type spin default 80000 min 1 max 100000000
+2026-12-08 05:55:19,305 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MaxCollisionVisitsScalingStart type spin default 28 min 1 max 100000
+2026-12-08 05:55:19,305 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MaxCollisionVisitsScalingEnd type spin default 145000 min 0 max 100000000
+2026-12-08 05:55:19,305 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MaxCollisionVisitsScalingPower type string default 1.250000
+2026-12-08 05:55:19,305 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name OutOfOrderEval type check default true
+2026-12-08 05:55:19,305 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MaxOutOfOrderEvalsFactor type string default 2.400000
+2026-12-08 05:55:19,305 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name StickyEndgames type check default true
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name SyzygyFastPlay type check default false
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MultiPV type spin default 1 min 1 max 500
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name PerPVCounters type check default false
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name ScoreType type combo default WDL_mu var centipawn var centipawn_with_drawscore var centipawn_2019 var centipawn_2018 var win_percentage var Q var W-L var WDL_mu
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MovesLeftMaxEffect type string default 0.034500
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MovesLeftThreshold type string default 0.800000
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MovesLeftSlope type string default 0.002700
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MovesLeftConstantFactor type string default 0.000000
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MovesLeftScaledFactor type string default 1.652100
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MovesLeftQuadraticFactor type string default -0.652100
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MaxConcurrentSearchers type spin default 1 min 0 max 128
+2026-12-08 05:55:19,306 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name DrawScore type string default 0.000000
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name ContemptMode type combo default play var play var white_side_analysis var black_side_analysis var disable
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name Contempt type string default 
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name WDLCalibrationElo type string default 0.000000
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name WDLEvalObjectivity type string default 1.000000
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name WDLDrawRateReference type string default 0.500000
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name NodesPerSecondLimit type string default 0.000000
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name TaskWorkers type spin default -1 min -1 max 128
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MinimumProcessingWork type spin default 20 min 2 max 100000
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MinimumPickingWork type spin default 1 min 1 max 100000
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MinimumRemainingPickingWork type spin default 20 min 0 max 100000
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MinimumPerTaskProcessing type spin default 8 min 1 max 100000
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name IdlingMinimumWork type spin default 0 min 0 max 10000
+2026-12-08 05:55:19,307 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name ThreadIdlingThreshold type spin default 1 min 0 max 128
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name UCI_Opponent type string default 
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name UCI_RatingAdv type string default 0.000000
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name SearchSpinBackoff type check default false
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name GarbageCollectionDelay type string default 10.000000
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MaxPrefetch type spin default 32 min 0 max 1024
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name SolidTreeThreshold type spin default 100 min 1 max 2000000000
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name SmartPruningFactor type string default 1.330000
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name SmartPruningMinimumBatches type spin default 0 min 0 max 10000
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name RamLimitMb type spin default 0 min 0 max 100000000
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name MoveOverheadMs type spin default 200 min 0 max 100000000
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name TimeManager type string default legacy
+2026-12-08 05:55:19,308 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name UCI_Chess960 type check default false
+2026-12-08 05:55:19,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name UCI_ShowWDL type check default false
+2026-12-08 05:55:19,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name UCI_ShowEPS type check default false
+2026-12-08 05:55:19,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name UCI_ShowMovesLeft type check default false
+2026-12-08 05:55:19,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name PolicyTemperature type string default 1.359000
+2026-12-08 05:55:19,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name HistoryFill type combo default fen_only var no var fen_only var always
+2026-12-08 05:55:19,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name WeightsFile type string default /home/firefly/koshkin_bratchikov/t1-256x10.rknn
+2026-12-08 05:55:19,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name Backend type combo default rknn var eigen var trivial var rknn var random var check var roundrobin var recordreplay var multiplexing var demux
+2026-12-08 05:55:19,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name BackendOptions type string default 
+2026-12-08 05:55:19,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> option name NNCacheSize type spin default 2000000 min 0 max 999999999
+2026-12-08 05:55:19,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> uciok
+2026-12-08 05:55:19,311 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151335)>: << setoption name MinibatchSize value 1
+2026-12-08 05:55:19,311 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151335)>: << setoption name TaskWorkers value 0
+2026-12-08 05:55:19,312 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151335)>: << setoption name Threads value 1
+2026-12-08 05:55:19,312 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151335)>: << setoption name UCI_ShowWDL value true
+2026-12-08 05:55:19,312 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151335)>: << setoption name UCI_ShowMovesLeft value true
+2026-12-08 05:55:19,314 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151335)>: << isready
+2026-12-08 05:55:19,315 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151335)>: >> readyok
+2026-12-08 05:55:19,316 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151335)>: << quit
+2026-12-08 05:55:19,541 chess.engine (engine.py:947) DEBUG <UciProtocol (pid=3151335)>: Process exited
+2026-12-08 05:55:19,542 chess.engine (engine.py:934) DEBUG <UciProtocol (pid=3151335)>: Connection lost (exit code: 0, error: None)
+2026-12-08 05:55:19,544 lib.lichess_bot (lichess_bot.py:1306) INFO Engine configuration OK
+2026-12-08 05:55:19,547 lib.lichess_bot (lichess_bot.py:1276) DEBUG Python version: 3.11.18.final.0
+2026-12-08 05:55:19,576 lib.lichess_bot (lichess_bot.py:1282) DEBUG Installed libraries:
+charset-normalizer==3.5.3
+rich==15.0.0
+markdown-it-py==4.3.0
+idna==3.21
+packaging==26.3
+Pygments==2.21.0
+backoff==2.2.1
+wheel==0.48.0
+mdurl==0.1.2
+pip==26.2.2
+setuptools==84.2.1
+urllib3==2.8.0
+requests==2.34.2
+certifi==2026.11.20
+PyYAML==6.0.4
+chess==1.11.2
+
+
+2026-12-08 05:55:19,582 urllib3.connectionpool (connectionpool.py:1081) DEBUG Starting new HTTPS connection (1): lichess.org:443
+2026-12-08 05:55:20,071 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/token/test HTTP/1.1" 200 None
+2026-12-08 05:55:20,212 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "GET /api/account HTTP/1.1" 200 None
+2026-12-08 05:55:20,214 lib.lichess_bot (lichess_bot.py:1316) INFO Welcome simplebot228!
+2026-12-08 05:55:20,473 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/account/upgrade HTTP/1.1" 200 11
+2026-12-08 05:55:20,475 lib.lichess_bot (lichess_bot.py:111) INFO Successfully upgraded to Bot Account!
+2026-12-08 05:55:20,484 lib.lichess_bot (lichess_bot.py:258) INFO You're now connected to https://lichess.org/ and awaiting challenges.
+2026-12-08 05:55:21,168 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "GET /api/account/playing HTTP/1.1" 200 None
+2026-12-08 05:55:21,175 lib.blocklist (blocklist.py:41) INFO Refreshing 0 online blocklists
+2026-12-08 05:55:21,176 lib.blocklist (blocklist.py:41) INFO Refreshing 0 online blocklists
+2026-12-08 05:57:31,140 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'challenge', 'challenge': {'id': 'qievHsVR', 'url': 'https://lichess.org/game/qievHsVR', 'status': 'created', 'challenger': {'name': 'Podisinovic', 'id': 'podisinovic', 'rating': 1500, 'provisional': True, 'online': True, 'lag': 4}, 'destUser': {'name': 'simplebot228', 'title': 'BOT', 'id': 'simplebot228', 'rating': 3000, 'provisional': True, 'online': True}, 'variant': {'key': 'standard', 'name': 'Standard', 'short': 'Std'}, 'rated': False, 'speed': 'correspondence', 'timeControl': {'type': 'unlimited'}, 'color': 'random', 'finalColor': 'white', 'perf': {'icon': '\ue019', 'name': 'Игра по переписке'}}, 'compat': {'bot': True, 'board': True}}
+2026-12-08 05:57:31,305 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "GET /api/account/playing HTTP/1.1" 200 None
+2026-12-08 05:57:31,320 lib.blocklist (blocklist.py:41) INFO Refreshing 0 online blocklists
+2026-12-08 05:57:31,475 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/challenge/qievHsVR/decline HTTP/1.1" 200 11
+2026-12-08 05:57:31,485 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'challengeDeclined', 'challenge': {'id': 'qievHsVR', 'url': 'https://lichess.org/game/qievHsVR', 'status': 'declined', 'challenger': {'name': 'Podisinovic', 'id': 'podisinovic', 'rating': 1500, 'provisional': True, 'online': True, 'lag': 4}, 'destUser': {'name': 'simplebot228', 'title': 'BOT', 'id': 'simplebot228', 'rating': 3000, 'provisional': True, 'online': True}, 'variant': {'key': 'standard', 'name': 'Standard', 'short': 'Std'}, 'rated': False, 'speed': 'correspondence', 'timeControl': {'type': 'unlimited'}, 'color': 'random', 'finalColor': 'white', 'perf': {'icon': '\ue019', 'name': 'Игра по переписке'}, 'declineReason': 'Я не принимаю вызовы с таким контролем времени.', 'declineReasonKey': 'timecontrol'}}
+2026-12-08 05:57:31,488 lib.matchmaking (matchmaking.py:375) INFO BOT simplebot228 (3000?) declined Игра по переписке casual challenge from Podisinovic (1500?) (qievHsVR): Я не принимаю вызовы с таким контролем времени.
+2026-12-08 05:58:23,519 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'challenge', 'challenge': {'id': 'IcHXMJXO', 'url': 'https://lichess.org/game/IcHXMJXO', 'status': 'created', 'challenger': {'name': 'Podisinovic', 'id': 'podisinovic', 'rating': 1500, 'provisional': True, 'online': True, 'lag': 4}, 'destUser': {'name': 'simplebot228', 'title': 'BOT', 'id': 'simplebot228', 'rating': 3000, 'provisional': True, 'online': True}, 'variant': {'key': 'standard', 'name': 'Standard', 'short': 'Std'}, 'rated': False, 'speed': 'rapid', 'timeControl': {'type': 'clock', 'limit': 720, 'increment': 6, 'show': '12+6'}, 'color': 'random', 'finalColor': 'black', 'perf': {'icon': '\ue002', 'name': 'Рапид'}}, 'compat': {'bot': True, 'board': True}}
+2026-12-08 05:58:23,689 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "GET /api/account/playing HTTP/1.1" 200 None
+2026-12-08 05:58:23,697 lib.blocklist (blocklist.py:41) INFO Refreshing 0 online blocklists
+2026-12-08 05:58:23,713 lib.lichess_bot (lichess_bot.py:525) INFO Accept Рапид casual challenge from Podisinovic (1500?) (IcHXMJXO)
+2026-12-08 05:58:23,865 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/challenge/IcHXMJXO/accept HTTP/1.1" 200 11
+2026-12-08 05:58:23,871 lib.lichess_bot (lichess_bot.py:319) INFO --- Process Queued. Count: 1. IDs: ['IcHXMJXO']
+2026-12-08 05:58:23,877 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'gameStart', 'game': {'fullId': 'IcHXMJXORomT', 'gameId': 'IcHXMJXO', 'fen': 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1', 'color': 'white', 'lastMove': '', 'source': 'friend', 'status': {'id': 20, 'name': 'started'}, 'variant': {'key': 'standard', 'name': 'Standard'}, 'speed': 'rapid', 'perf': 'rapid', 'rated': False, 'hasMoved': False, 'opponent': {'id': 'podisinovic', 'username': 'Podisinovic', 'rating': 1500}, 'isMyTurn': True, 'secondsLeft': 720, 'rating': 3000, 'compat': {'bot': True, 'board': True}, 'id': 'IcHXMJXO'}}
+2026-12-08 05:58:23,879 lib.lichess_bot (lichess_bot.py:319) INFO --- Process Used. Count: 1. IDs: ['IcHXMJXO']
+2026-12-08 05:58:23,924 urllib3.connectionpool (connectionpool.py:1081) DEBUG Starting new HTTPS connection (1): lichess.org:443
+2026-12-08 05:58:24,467 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "GET /api/bot/game/stream/IcHXMJXO HTTP/1.1" 200 None
+2026-12-08 05:58:24,470 lib.lichess_bot (lichess_bot.py:699) DEBUG Initial state: {'id': 'IcHXMJXO', 'variant': {'key': 'standard', 'name': 'Standard', 'short': 'Std'}, 'speed': 'rapid', 'perf': {'name': 'Рапид'}, 'rated': False, 'createdAt': 1796684303803, 'white': {'id': 'simplebot228', 'name': 'simplebot228', 'title': 'BOT', 'rating': 3000, 'provisional': True}, 'black': {'id': 'podisinovic', 'name': 'Podisinovic', 'title': None, 'rating': 1500, 'provisional': True}, 'initialFen': 'startpos', 'clock': {'initial': 720000, 'increment': 6000}, 'type': 'gameFull', 'state': {'type': 'gameState', 'moves': '', 'wtime': 720000, 'btime': 720000, 'winc': 6000, 'binc': 6000, 'status': 'started'}}
+2026-12-08 05:58:24,472 lib.engine_wrapper (engine_wrapper.py:71) DEBUG Starting engine: ['/home/firefly/koshkin_bratchikov/lc0/build/release/lc0', '--backend=rknn', '--weights=/home/firefly/koshkin_bratchikov/t1-256x10.rknn', '--preload']
+2026-12-08 05:58:24,474 asyncio (selector_events.py:54) DEBUG Using selector: EpollSelector
+2026-12-08 05:58:24,483 chess.engine (engine.py:928) DEBUG <UciProtocol (pid=3151570)>: Connection made
+2026-12-08 05:58:24,486 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << uci
+2026-12-08 05:58:24,627 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> id name Lc0 v0.34.0-dev+git.dirty
+2026-12-08 05:58:24,629 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> id author The LCZero Authors.
+2026-12-08 05:58:24,629 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name LogFile type string default 
+2026-12-08 05:58:24,630 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name ConfigFile type string default lc0.config
+2026-12-08 05:58:24,631 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name Ponder type check default false
+2026-12-08 05:58:24,631 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name SyzygyPath type string default 
+2026-12-08 05:58:24,632 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name Threads type spin default 0 min 0 max 128
+2026-12-08 05:58:24,632 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MinibatchSize type spin default 0 min 0 max 1024
+2026-12-08 05:58:24,633 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name CPuct type string default 1.745000
+2026-12-08 05:58:24,633 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name CPuctBase type string default 38739.000000
+2026-12-08 05:58:24,633 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name CPuctFactor type string default 3.894000
+2026-12-08 05:58:24,634 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name TwoFoldDraws type check default true
+2026-12-08 05:58:24,634 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name VerboseMoveStats type check default false
+2026-12-08 05:58:24,635 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name FpuStrategy type combo default reduction var reduction var absolute
+2026-12-08 05:58:24,635 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name FpuValue type string default 0.330000
+2026-12-08 05:58:24,635 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name CacheHistoryLength type spin default 0 min 0 max 7
+2026-12-08 05:58:24,636 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MaxCollisionEvents type spin default 917 min 1 max 65536
+2026-12-08 05:58:24,636 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MaxCollisionVisits type spin default 80000 min 1 max 100000000
+2026-12-08 05:58:24,636 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MaxCollisionVisitsScalingStart type spin default 28 min 1 max 100000
+2026-12-08 05:58:24,637 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MaxCollisionVisitsScalingEnd type spin default 145000 min 0 max 100000000
+2026-12-08 05:58:24,637 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MaxCollisionVisitsScalingPower type string default 1.250000
+2026-12-08 05:58:24,638 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name OutOfOrderEval type check default true
+2026-12-08 05:58:24,638 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MaxOutOfOrderEvalsFactor type string default 2.400000
+2026-12-08 05:58:24,638 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name StickyEndgames type check default true
+2026-12-08 05:58:24,639 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name SyzygyFastPlay type check default false
+2026-12-08 05:58:24,639 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MultiPV type spin default 1 min 1 max 500
+2026-12-08 05:58:24,639 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name PerPVCounters type check default false
+2026-12-08 05:58:24,640 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name ScoreType type combo default WDL_mu var centipawn var centipawn_with_drawscore var centipawn_2019 var centipawn_2018 var win_percentage var Q var W-L var WDL_mu
+2026-12-08 05:58:24,640 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MovesLeftMaxEffect type string default 0.034500
+2026-12-08 05:58:24,641 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MovesLeftThreshold type string default 0.800000
+2026-12-08 05:58:24,641 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MovesLeftSlope type string default 0.002700
+2026-12-08 05:58:24,641 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MovesLeftConstantFactor type string default 0.000000
+2026-12-08 05:58:24,642 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MovesLeftScaledFactor type string default 1.652100
+2026-12-08 05:58:24,642 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MovesLeftQuadraticFactor type string default -0.652100
+2026-12-08 05:58:24,643 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MaxConcurrentSearchers type spin default 1 min 0 max 128
+2026-12-08 05:58:24,643 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name DrawScore type string default 0.000000
+2026-12-08 05:58:24,644 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name ContemptMode type combo default play var play var white_side_analysis var black_side_analysis var disable
+2026-12-08 05:58:24,644 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name Contempt type string default 
+2026-12-08 05:58:24,644 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name WDLCalibrationElo type string default 0.000000
+2026-12-08 05:58:24,645 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name WDLEvalObjectivity type string default 1.000000
+2026-12-08 05:58:24,645 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name WDLDrawRateReference type string default 0.500000
+2026-12-08 05:58:24,646 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name NodesPerSecondLimit type string default 0.000000
+2026-12-08 05:58:24,646 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name TaskWorkers type spin default -1 min -1 max 128
+2026-12-08 05:58:24,646 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MinimumProcessingWork type spin default 20 min 2 max 100000
+2026-12-08 05:58:24,647 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MinimumPickingWork type spin default 1 min 1 max 100000
+2026-12-08 05:58:24,647 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MinimumRemainingPickingWork type spin default 20 min 0 max 100000
+2026-12-08 05:58:24,648 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MinimumPerTaskProcessing type spin default 8 min 1 max 100000
+2026-12-08 05:58:24,648 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name IdlingMinimumWork type spin default 0 min 0 max 10000
+2026-12-08 05:58:24,648 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name ThreadIdlingThreshold type spin default 1 min 0 max 128
+2026-12-08 05:58:24,649 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name UCI_Opponent type string default 
+2026-12-08 05:58:24,649 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name UCI_RatingAdv type string default 0.000000
+2026-12-08 05:58:24,650 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name SearchSpinBackoff type check default false
+2026-12-08 05:58:24,650 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name GarbageCollectionDelay type string default 10.000000
+2026-12-08 05:58:24,650 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MaxPrefetch type spin default 32 min 0 max 1024
+2026-12-08 05:58:24,651 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name SolidTreeThreshold type spin default 100 min 1 max 2000000000
+2026-12-08 05:58:24,651 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name SmartPruningFactor type string default 1.330000
+2026-12-08 05:58:24,652 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name SmartPruningMinimumBatches type spin default 0 min 0 max 10000
+2026-12-08 05:58:24,652 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name RamLimitMb type spin default 0 min 0 max 100000000
+2026-12-08 05:58:24,652 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name MoveOverheadMs type spin default 200 min 0 max 100000000
+2026-12-08 05:58:24,653 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name TimeManager type string default legacy
+2026-12-08 05:58:24,653 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name UCI_Chess960 type check default false
+2026-12-08 05:58:24,654 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name UCI_ShowWDL type check default false
+2026-12-08 05:58:24,654 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name UCI_ShowEPS type check default false
+2026-12-08 05:58:24,654 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name UCI_ShowMovesLeft type check default false
+2026-12-08 05:58:24,655 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name PolicyTemperature type string default 1.359000
+2026-12-08 05:58:24,655 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name HistoryFill type combo default fen_only var no var fen_only var always
+2026-12-08 05:58:24,656 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name WeightsFile type string default /home/firefly/koshkin_bratchikov/t1-256x10.rknn
+2026-12-08 05:58:24,656 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name Backend type combo default rknn var eigen var trivial var rknn var random var check var roundrobin var recordreplay var multiplexing var demux
+2026-12-08 05:58:24,657 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name BackendOptions type string default 
+2026-12-08 05:58:24,658 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> option name NNCacheSize type spin default 2000000 min 0 max 999999999
+2026-12-08 05:58:24,658 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> uciok
+2026-12-08 05:58:24,660 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << setoption name MinibatchSize value 1
+2026-12-08 05:58:24,660 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << setoption name TaskWorkers value 0
+2026-12-08 05:58:24,661 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << setoption name Threads value 1
+2026-12-08 05:58:24,662 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << setoption name UCI_ShowWDL value true
+2026-12-08 05:58:24,662 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << setoption name UCI_ShowMovesLeft value true
+2026-12-08 05:58:24,666 lib.lichess_bot (lichess_bot.py:705) DEBUG The engine for game IcHXMJXO has pid=3151570
+2026-12-08 05:58:24,668 lib.lichess_bot (lichess_bot.py:708) INFO +++ https://lichess.org/IcHXMJXO/white Рапид vs Podisinovic (1500?) (IcHXMJXO)
+2026-12-08 05:58:24,669 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': '', 'wtime': 720000, 'btime': 720000, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 05:58:24,670 lib.conversation (conversation.py:100) INFO *** https://lichess.org/IcHXMJXO/white [player] simplebot228: Hi! I'm simplebot228. Good luck! Type !help for a list of commands I can respond to.
+2026-12-08 05:58:24,679 urllib3.connectionpool (connectionpool.py:1081) DEBUG Starting new HTTPS connection (2): lichess.org:443
+2026-12-08 05:58:25,199 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/chat HTTP/1.1" 200 11
+2026-12-08 05:58:25,202 lib.conversation (conversation.py:100) INFO *** https://lichess.org/IcHXMJXO/white [spectator] simplebot228: Hi! I'm simplebot228. Type !help for a list of commands I can respond to.
+2026-12-08 05:58:25,341 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/chat HTTP/1.1" 200 11
+2026-12-08 05:58:25,345 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 05:58:25,347 lib.lichess_bot (lichess_bot.py:939) INFO move: 1
+2026-12-08 05:58:25,350 lib.engine_wrapper (engine_wrapper.py:706) INFO Searching for time 10 seconds for game IcHXMJXO
+2026-12-08 05:58:25,359 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << ucinewgame
+2026-12-08 05:58:25,361 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << setoption name UCI_Opponent value none 1500 human Podisinovic
+2026-12-08 05:58:25,362 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << isready
+2026-12-08 05:58:25,364 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> readyok
+2026-12-08 05:58:25,366 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << position startpos
+2026-12-08 05:58:25,367 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << go movetime 10000
+2026-12-08 05:58:25,849 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 1 seldepth 2 time 477 nodes 2 score cp 17 wdl 249 577 174 movesleft 92 nps 4 tbhits 0 pv d2d4 d7d5
+2026-12-08 05:58:26,351 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 2 seldepth 3 time 981 nodes 3 score cp 13 wdl 238 582 180 movesleft 93 nps 3 tbhits 0 pv d2d4 d7d5 c2c4
+2026-12-08 05:58:26,648 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 2 seldepth 4 time 1278 nodes 7 score cp 15 wdl 243 580 177 movesleft 93 nps 5 tbhits 0 pv g1f3 d7d5 d2d4 g8f6
+2026-12-08 05:58:27,591 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 2 seldepth 5 time 2219 nodes 15 score cp 15 wdl 244 579 177 movesleft 93 nps 6 tbhits 0 pv d2d4 d7d5 c2c4 c7c6
+2026-12-08 05:58:28,060 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 5 time 2690 nodes 22 score cp 16 wdl 246 579 175 movesleft 93 nps 8 tbhits 0 pv d2d4 d7d5 c2c4 c7c6 c4d5
+2026-12-08 05:58:28,275 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 6 time 2905 nodes 27 score cp 15 wdl 245 580 175 movesleft 93 nps 9 tbhits 0 pv d2d4 d7d5 c2c4 c7c6 c4d5
+2026-12-08 05:58:28,751 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 7 time 3382 nodes 45 score cp 15 wdl 243 580 177 movesleft 93 nps 13 tbhits 0 pv d2d4 g8f6 c2c4 c7c6 e2e3
+2026-12-08 05:58:30,505 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 7 time 5135 nodes 91 score cp 18 wdl 251 577 172 movesleft 93 nps 17 tbhits 0 pv d2d4 g8f6 c2c4 c7c6 e2e3 d7d5 g1f3
+2026-12-08 05:58:31,312 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 5940 nodes 117 score cp 16 wdl 248 578 174 movesleft 93 nps 19 tbhits 0 pv d2d4 d7d5 c2c4 d5c4 g1f3 g8f6
+2026-12-08 05:58:31,599 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 9 time 6230 nodes 129 score cp 16 wdl 247 579 174 movesleft 93 nps 20 tbhits 0 pv d2d4 d7d5 c2c4 d5c4 g1f3 g8f6
+2026-12-08 05:58:32,520 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 10 time 7150 nodes 155 score cp 17 wdl 250 576 174 movesleft 92 nps 21 tbhits 0 pv d2d4 d7d5 c2c4 c7c6 c4d5 c6d5 c1f4
+2026-12-08 05:58:34,860 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 10 time 9491 nodes 247 score cp 17 wdl 253 572 175 movesleft 92 nps 26 tbhits 0 pv d2d4 d7d5 c2c4 c7c6 c4d5 c6d5 c1f4
+2026-12-08 05:58:34,867 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> bestmove d2d4 ponder d7d5
+2026-12-08 05:58:34,877 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 05:58:34,880 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 0.17
+2026-12-08 05:58:34,882 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 53.9%
+2026-12-08 05:58:34,884 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 4
+2026-12-08 05:58:34,886 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 247
+2026-12-08 05:58:34,888 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 26nps
+2026-12-08 05:58:34,890 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 1. d4 d5 2. c4 c6 3. cxd5 cxd5 4. Bf4
+2026-12-08 05:58:35,038 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/move/d2d4?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 05:58:35,046 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'chatLine', 'room': 'player', 'username': 'simplebot228', 'text': "Hi! I'm simplebot228. Good luck! Type !help for a list of commands I can respond to."}
+2026-12-08 05:58:35,048 lib.conversation (conversation.py:58) INFO *** https://lichess.org/IcHXMJXO/white [player] simplebot228: Hi! I'm simplebot228. Good luck! Type !help for a list of commands I can respond to.
+2026-12-08 05:58:35,050 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'chatLine', 'room': 'spectator', 'username': 'simplebot228', 'text': "Hi! I'm simplebot228. Type !help for a list of commands I can respond to."}
+2026-12-08 05:58:35,052 lib.conversation (conversation.py:58) INFO *** https://lichess.org/IcHXMJXO/white [spectator] simplebot228: Hi! I'm simplebot228. Type !help for a list of commands I can respond to.
+2026-12-08 05:58:35,054 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'opponentGone', 'gone': False}
+2026-12-08 05:58:35,056 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4', 'wtime': 720000, 'btime': 720000, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 05:58:35,157 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5', 'wtime': 720000, 'btime': 720000, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 05:58:35,161 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 05:58:35,163 lib.lichess_bot (lichess_bot.py:939) INFO move: 2
+2026-12-08 05:58:35,168 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 717993 btime 720000 for game IcHXMJXO
+2026-12-08 05:58:35,178 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << position startpos moves d2d4 e7e5
+2026-12-08 05:58:35,181 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << go wtime 717993 btime 720000 winc 6000 binc 6000
+2026-12-08 05:58:35,683 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 1 seldepth 2 time 500 nodes 2 score cp 185 wdl 707 244 49 movesleft 73 nps 5 tbhits 0 pv d4e5 b8c6
+2026-12-08 05:58:36,325 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 2 seldepth 3 time 1143 nodes 3 score cp 129 wdl 578 340 82 movesleft 77 nps 2 tbhits 0 pv d4e5 b8c6 g1f3
+2026-12-08 05:58:36,481 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 2 seldepth 4 time 1299 nodes 4 score cp 147 wdl 622 309 69 movesleft 76 nps 3 tbhits 0 pv d4e5 b8c6 g1f3 f7f6
+2026-12-08 05:58:36,788 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 5 time 1605 nodes 7 score cp 130 wdl 577 340 83 movesleft 77 nps 4 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4
+2026-12-08 05:58:36,936 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 6 time 1753 nodes 8 score cp 137 wdl 595 326 79 movesleft 76 nps 4 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5
+2026-12-08 05:58:37,251 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 6 time 2069 nodes 16 score cp 133 wdl 586 333 81 movesleft 76 nps 8 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5
+2026-12-08 05:58:37,258 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 7 time 2069 nodes 18 score cp 129 wdl 575 340 85 movesleft 76 nps 9 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3
+2026-12-08 05:58:38,388 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 3205 nodes 27 score cp 131 wdl 582 336 82 movesleft 77 nps 8 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3
+2026-12-08 05:58:38,395 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 8 time 3206 nodes 33 score cp 126 wdl 567 345 88 movesleft 77 nps 10 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3
+2026-12-08 05:58:38,877 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 9 time 3695 nodes 42 score cp 128 wdl 573 340 87 movesleft 77 nps 11 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4
+2026-12-08 05:58:39,122 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 10 time 3939 nodes 44 score cp 128 wdl 572 340 88 movesleft 77 nps 11 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4
+2026-12-08 05:58:39,177 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 11 time 3994 nodes 48 score cp 126 wdl 568 343 89 movesleft 77 nps 12 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4
+2026-12-08 05:58:40,037 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 6 seldepth 12 time 4854 nodes 76 score cp 128 wdl 573 340 87 movesleft 77 nps 15 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5
+2026-12-08 05:58:40,599 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 6 seldepth 13 time 5417 nodes 94 score cp 130 wdl 576 337 87 movesleft 77 nps 17 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6
+2026-12-08 05:58:40,808 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 6 seldepth 14 time 5625 nodes 96 score cp 129 wdl 575 337 88 movesleft 76 nps 17 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6
+2026-12-08 05:58:42,703 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 6 seldepth 15 time 7521 nodes 154 score cp 128 wdl 572 340 88 movesleft 77 nps 20 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6
+2026-12-08 05:58:42,912 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 6 seldepth 16 time 7730 nodes 155 score cp 128 wdl 573 340 87 movesleft 77 nps 20 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6
+2026-12-08 05:58:43,345 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 16 time 8162 nodes 174 score cp 128 wdl 573 340 87 movesleft 77 nps 21 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6
+2026-12-08 05:58:45,025 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 17 time 9842 nodes 241 score cp 130 wdl 577 337 86 movesleft 77 nps 24 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3
+2026-12-08 05:58:45,163 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 18 time 9980 nodes 243 score cp 130 wdl 578 336 86 movesleft 77 nps 24 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3
+2026-12-08 05:58:50,168 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 18 time 14985 nodes 470 score cp 134 wdl 587 330 83 movesleft 76 nps 31 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 f8g7 f1d3 d8e7
+2026-12-08 05:58:50,537 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 18 time 15354 nodes 505 score cp 133 wdl 585 331 84 movesleft 76 nps 33 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 f8g7 f1d3 d8e7
+2026-12-08 05:58:50,918 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 18 time 15735 nodes 519 score cp 133 wdl 584 332 84 movesleft 76 nps 33 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 f8g7 f1d3 d8e7
+2026-12-08 05:58:51,155 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 18 time 15972 nodes 532 score cp 133 wdl 585 331 84 movesleft 76 nps 33 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 f8g7 f1d3 d8e7
+2026-12-08 05:58:52,071 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 19 time 16888 nodes 559 score cp 133 wdl 584 330 86 movesleft 76 nps 33 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 f8g7 f1d3 d8e7
+2026-12-08 05:58:57,079 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 19 time 21896 nodes 787 score cp 136 wdl 591 325 84 movesleft 76 nps 36 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 f8g7 f1d3 d8e7
+2026-12-08 05:59:00,357 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 20 time 25174 nodes 958 score cp 135 wdl 589 326 85 movesleft 76 nps 38 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 d7d6 e5c3 f8g7 f1d3
+2026-12-08 05:59:05,362 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 20 time 30178 nodes 1130 score cp 136 wdl 592 324 84 movesleft 76 nps 37 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 d7d6 e5c3 f8g7 f1d3
+2026-12-08 05:59:08,034 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 20 time 32845 nodes 1241 score cp 137 wdl 593 323 84 movesleft 76 nps 37 tbhits 0 pv d4e5 b8c6 g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 d7d6 e5c3 f8g7 f1d3
+2026-12-08 05:59:08,046 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> bestmove d4e5 ponder b8c6
+2026-12-08 05:59:08,061 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 05:59:08,063 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 1.37
+2026-12-08 05:59:08,065 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 75.4%
+2026-12-08 05:59:08,067 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 8
+2026-12-08 05:59:08,069 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 1.2K
+2026-12-08 05:59:08,071 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 37nps
+2026-12-08 05:59:08,073 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 2. dxe5 Nc6 3. Nf3 f6 4. Bf4 g5 5. Bg3 g4 6. Nd4 fxe5 7. Nxc6 bxc6 8. Bxe5 Nf6 9. e3 d6 10. Bc3 Bg7 11. Bd3
+2026-12-08 05:59:08,225 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/move/d4e5?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 05:59:08,233 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5', 'wtime': 692930, 'btime': 720000, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 05:59:09,530 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6', 'wtime': 692930, 'btime': 724800, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 05:59:09,535 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 05:59:09,537 lib.lichess_bot (lichess_bot.py:939) INFO move: 3
+2026-12-08 05:59:09,541 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 690924 btime 724800 for game IcHXMJXO
+2026-12-08 05:59:09,551 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << position startpos moves d2d4 e7e5 d4e5 b8c6
+2026-12-08 05:59:09,554 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << go wtime 690924 btime 724800 winc 6000 binc 6000
+2026-12-08 05:59:09,557 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 10 seldepth 11 time 2 nodes 530 score cp 135 wdl 587 326 87 movesleft 75 tbhits 0 pv g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 d7d6 e5c3 f8g7 f1d3
+2026-12-08 05:59:09,564 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 11 seldepth 17 time 2 nodes 532 score cp 135 wdl 587 326 87 movesleft 75 tbhits 0 pv g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 d7d6 e5c3 f8g7 f1d3
+2026-12-08 05:59:09,571 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 17 time 3 nodes 534 score cp 135 wdl 587 326 87 movesleft 75 tbhits 0 pv g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 d7d6 e5c3 f8g7 f1d3
+2026-12-08 05:59:09,989 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 17 time 433 nodes 539 score cp 135 wdl 588 325 87 movesleft 75 nps 25 tbhits 0 pv g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 d7d6 e5c3 f8g7 f1d3
+2026-12-08 05:59:10,177 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 17 time 622 nodes 546 score cp 135 wdl 589 325 86 movesleft 75 nps 29 tbhits 0 pv g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 d7d6 e5c3 f8g7 f1d3
+2026-12-08 05:59:10,188 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 17 time 623 nodes 550 score cp 136 wdl 589 325 86 movesleft 75 nps 35 tbhits 0 pv g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 d7d6 e5c3 f8g7 f1d3
+2026-12-08 05:59:11,449 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 17 time 1893 nodes 573 score cp 136 wdl 590 324 86 movesleft 75 nps 23 tbhits 0 pv g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 f8g7 f1d3 d8e7 e5c3
+2026-12-08 05:59:11,460 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 19 time 1894 nodes 575 score cp 136 wdl 590 324 86 movesleft 75 nps 24 tbhits 0 pv g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 f8g7 f1d3 d8e7 e5c3
+2026-12-08 05:59:16,475 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 19 time 6919 nodes 730 score cp 138 wdl 595 321 84 movesleft 75 nps 29 tbhits 0 pv g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 d7d6 e5c3 f8g7 f1d3 e8g8
+2026-12-08 05:59:21,483 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 19 time 11927 nodes 888 score cp 136 wdl 592 324 84 movesleft 75 nps 30 tbhits 0 pv g1f3 f7f6 c1f4 g7g5 f4g3 g5g4 f3d4 f6e5 d4c6 b7c6 g3e5 g8f6 e2e3 f8g7 f1d3 d8e7 e5c3 d7d6
+2026-12-08 05:59:26,492 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 19 time 16936 nodes 1036 score cp 136 wdl 591 324 85 movesleft 75 nps 29 tbhits 0 pv g1f3 d7d5 c1f4 h7h6 e2e3 g7g5 f4g3 g8e7 b1c3 f8g7 h2h3 e8g8 d1d2
+2026-12-08 05:59:26,832 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 20 time 17277 nodes 1048 score cp 136 wdl 590 325 85 movesleft 75 nps 30 tbhits 0 pv g1f3 d7d5 c1f4 h7h6 e2e3 g7g5 f4g3 g8e7 b1c3 f8g7 h2h3 e8g8 d1d2
+2026-12-08 05:59:27,331 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 21 time 17772 nodes 1067 score cp 136 wdl 590 325 85 movesleft 75 nps 30 tbhits 0 pv g1f3 d7d5 c1f4 h7h6 e2e3 g7g5 f4g3 g8e7 b1c3 f8g7 h2h3 e8g8 d1d2
+2026-12-08 05:59:31,600 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 21 time 22044 nodes 1174 score cp 136 wdl 590 325 85 movesleft 75 nps 29 tbhits 0 pv g1f3 d7d5 c1f4 h7h6 e2e3 g7g5 f4g3 g8e7 b1c3 f8g7 h2h3 e8g8 d1d2
+2026-12-08 05:59:31,610 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> bestmove g1f3 ponder d7d5
+2026-12-08 05:59:31,624 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 05:59:31,626 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 1.36
+2026-12-08 05:59:31,628 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 75.2%
+2026-12-08 05:59:31,630 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 8
+2026-12-08 05:59:31,632 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 1.2K
+2026-12-08 05:59:31,634 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 29nps
+2026-12-08 05:59:31,637 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 3. Nf3 d5 4. Bf4 h6 5. e3 g5 6. Bg3 Nge7 7. Nc3 Bg7 8. h3 O-O 9. Qd2
+2026-12-08 05:59:31,790 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/move/g1f3?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 05:59:31,803 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3', 'wtime': 676670, 'btime': 724800, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:00:21,541 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'correspondence_ping'}
+2026-12-08 06:00:28,293 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6', 'wtime': 676670, 'btime': 674660, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:00:28,299 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:00:28,301 lib.lichess_bot (lichess_bot.py:939) INFO move: 4
+2026-12-08 06:00:28,305 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 674664 btime 674660 for game IcHXMJXO
+2026-12-08 06:00:28,315 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << position startpos moves d2d4 e7e5 d4e5 b8c6 g1f3 d7d6
+2026-12-08 06:00:28,318 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << go wtime 674664 btime 674660 winc 6000 binc 6000
+2026-12-08 06:00:28,424 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 9 seldepth 9 time 104 nodes 114 score cp 137 wdl 602 330 68 movesleft 76 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6
+2026-12-08 06:00:29,048 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 9 time 729 nodes 115 score cp 137 wdl 602 329 69 movesleft 76 nps 3 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6
+2026-12-08 06:00:29,057 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 6 seldepth 9 time 729 nodes 117 score cp 137 wdl 603 329 68 movesleft 76 nps 6 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6
+2026-12-08 06:00:29,125 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 9 time 806 nodes 120 score cp 139 wdl 606 326 68 movesleft 76 nps 9 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6
+2026-12-08 06:00:29,366 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 10 time 1047 nodes 123 score cp 140 wdl 609 324 67 movesleft 76 nps 10 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6
+2026-12-08 06:00:29,426 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 13 time 1107 nodes 124 score cp 140 wdl 608 325 67 movesleft 76 nps 10 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5
+2026-12-08 06:00:32,233 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 13 time 3913 nodes 184 score cp 139 wdl 605 326 69 movesleft 75 nps 18 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5
+2026-12-08 06:00:32,849 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 13 time 4530 nodes 192 score cp 141 wdl 610 322 68 movesleft 75 nps 17 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5
+2026-12-08 06:00:32,935 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 13 time 4615 nodes 196 score cp 141 wdl 610 322 68 movesleft 75 nps 18 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5
+2026-12-08 06:00:33,397 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 13 time 5077 nodes 199 score cp 141 wdl 611 321 68 movesleft 75 nps 17 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5
+2026-12-08 06:00:33,623 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 13 time 5304 nodes 204 score cp 141 wdl 609 322 69 movesleft 75 nps 17 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5
+2026-12-08 06:00:33,709 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 13 time 5390 nodes 209 score cp 140 wdl 607 323 70 movesleft 75 nps 18 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5
+2026-12-08 06:00:33,719 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 13 time 5390 nodes 211 score cp 140 wdl 608 323 69 movesleft 75 nps 18 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5
+2026-12-08 06:00:34,126 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 13 time 5806 nodes 223 score cp 141 wdl 611 320 69 movesleft 75 nps 19 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5
+2026-12-08 06:00:34,135 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 13 time 5807 nodes 225 score cp 141 wdl 611 320 69 movesleft 75 nps 19 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 e2e3 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:34,145 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 7 seldepth 13 time 5819 nodes 226 score cp 141 wdl 610 321 69 movesleft 75 nps 19 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 e2e3 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:34,458 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 13 time 6138 nodes 229 score cp 141 wdl 610 321 69 movesleft 75 nps 19 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 e2e3 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:34,845 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 14 time 6525 nodes 246 score cp 142 wdl 613 319 68 movesleft 75 nps 20 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6
+2026-12-08 06:00:39,852 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 14 time 11532 nodes 376 score cp 142 wdl 613 319 68 movesleft 75 nps 23 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6
+2026-12-08 06:00:41,174 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 15 time 12855 nodes 405 score cp 143 wdl 616 316 68 movesleft 75 nps 22 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6
+2026-12-08 06:00:46,269 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 15 time 17949 nodes 532 score cp 143 wdl 615 316 69 movesleft 75 nps 23 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:50,649 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 9 seldepth 15 time 22329 nodes 647 score cp 141 wdl 609 319 72 movesleft 75 nps 24 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:50,780 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 15 time 22461 nodes 651 score cp 142 wdl 610 318 72 movesleft 75 nps 24 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:51,972 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 9 seldepth 15 time 23653 nodes 693 score cp 142 wdl 610 318 72 movesleft 75 nps 24 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:52,058 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 15 time 23738 nodes 699 score cp 142 wdl 610 318 72 movesleft 75 nps 24 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:52,291 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 9 seldepth 15 time 23971 nodes 704 score cp 142 wdl 609 319 72 movesleft 75 nps 24 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:52,498 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 8 seldepth 15 time 24179 nodes 719 score cp 141 wdl 608 319 73 movesleft 75 nps 25 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:53,519 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 9 seldepth 15 time 25199 nodes 731 score cp 141 wdl 609 318 73 movesleft 75 nps 24 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:54,089 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 9 seldepth 15 time 25769 nodes 759 score cp 142 wdl 609 318 73 movesleft 74 nps 25 tbhits 0 pv c1g5 f7f6 e5f6 g8f6 b1c3 h7h6 g5f6 d8f6 c3d5 f6f7 e2e4 c8e6 f1b5 a7a6 b5a4
+2026-12-08 06:00:54,100 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> bestmove c1g5 ponder f7f6
+2026-12-08 06:00:54,114 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:00:54,119 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 1.42
+2026-12-08 06:00:54,121 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 76.8%
+2026-12-08 06:00:54,123 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 9
+2026-12-08 06:00:54,124 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 759
+2026-12-08 06:00:54,126 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 25nps
+2026-12-08 06:00:54,128 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 4. Bg5 f6 5. exf6 Nxf6 6. Nc3 h6 7. Bxf6 Qxf6 8. Nd5 Qf7 9. e4 Be6 10. Bb5 a6 11. Ba4
+2026-12-08 06:00:54,274 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/move/c1g5?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:00:54,285 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5', 'wtime': 656690, 'btime': 674660, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:01:17,387 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6', 'wtime': 656690, 'btime': 657660, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:01:17,394 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:01:17,397 lib.lichess_bot (lichess_bot.py:939) INFO move: 5
+2026-12-08 06:01:17,401 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 654683 btime 657660 for game IcHXMJXO
+2026-12-08 06:01:17,409 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << position startpos moves d2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6
+2026-12-08 06:01:17,410 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << go wtime 654683 btime 657660 winc 6000 binc 6000
+2026-12-08 06:01:18,084 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 2 seldepth 2 time 672 nodes 2 score cp 5882 wdl 998 1 1 movesleft 25 tbhits 0 pv g5d8 e8d8
+2026-12-08 06:01:18,763 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 2 seldepth 3 time 1351 nodes 3 score cp 6289 wdl 998 1 1 movesleft 27 nps 2 tbhits 0 pv g5d8 e8d8 b1c3
+2026-12-08 06:01:19,448 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 4 time 2035 nodes 4 score cp 5888 wdl 998 1 1 movesleft 27 nps 2 tbhits 0 pv g5d8 e8d8 b1c3 c8d7
+2026-12-08 06:01:20,516 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 5 time 3103 nodes 7 score cp 5400 wdl 998 1 1 movesleft 27 nps 2 tbhits 0 pv g5d8 c6d8 b1c3 d6e5 c3b5
+2026-12-08 06:01:20,640 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 6 time 3227 nodes 9 score cp 5463 wdl 998 1 1 movesleft 28 nps 3 tbhits 0 pv g5d8 c6d8 b1c3 d6e5 c3b5 d8e6
+2026-12-08 06:01:22,993 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 7 time 5581 nodes 67 score cp 6452 wdl 998 1 1 movesleft 26 nps 13 tbhits 0 pv g5d8 c6d8 b1c3 d6e5 c3b5 d8e6
+2026-12-08 06:01:27,745 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 10332 nodes 226 score cp 6643 wdl 998 1 1 movesleft 25 nps 23 tbhits 0 pv g5d8 c6d8 b1c3 d6e5 c3b5 d8e6
+2026-12-08 06:01:30,995 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 8 time 13583 nodes 331 score cp 6569 wdl 998 1 1 movesleft 26 nps 25 tbhits 0 pv g5d8 c6d8 b1c3 d6e5 c3b5 d8e6
+2026-12-08 06:01:36,062 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 8 time 18650 nodes 514 score cp 6453 wdl 998 1 1 movesleft 26 nps 28 tbhits 0 pv g5d8 c6d8 b1c3 d6e5 c3b5 d8e6 f3e5
+2026-12-08 06:01:40,472 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 8 time 23060 nodes 694 score cp 6344 wdl 998 1 1 movesleft 26 nps 30 tbhits 0 pv g5d8 c6d8 b1c3 d6e5 c3b5 d8e6 f3e5
+2026-12-08 06:01:40,480 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> bestmove g5d8 ponder c6d8
+2026-12-08 06:01:40,489 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:01:40,491 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 63.44
+2026-12-08 06:01:40,493 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 99.9%
+2026-12-08 06:01:40,495 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 5
+2026-12-08 06:01:40,497 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 694
+2026-12-08 06:01:40,499 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 30nps
+2026-12-08 06:01:40,502 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 5. Bxd8 Nxd8 6. Nc3 dxe5 7. Nb5 Ne6 8. Nxe5
+2026-12-08 06:01:40,653 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/move/g5d8?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:01:40,663 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8', 'wtime': 639430, 'btime': 657660, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:01:51,961 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8', 'wtime': 639430, 'btime': 652460, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:01:51,968 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:01:51,970 lib.lichess_bot (lichess_bot.py:939) INFO move: 6
+2026-12-08 06:01:51,975 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 637424 btime 652460 for game IcHXMJXO
+2026-12-08 06:01:51,984 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << position startpos moves d2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8
+2026-12-08 06:01:51,987 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << go wtime 637424 btime 652460 winc 6000 binc 6000
+2026-12-08 06:01:52,717 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 3 time 729 nodes 93 score cp 5394 wdl 998 1 1 movesleft 27 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5
+2026-12-08 06:01:52,724 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 4 time 729 nodes 95 score cp 5374 wdl 998 1 1 movesleft 27 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5
+2026-12-08 06:01:53,132 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 5 time 1144 nodes 107 score cp 5374 wdl 998 1 1 movesleft 27 nps 36 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5
+2026-12-08 06:01:57,881 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 6 time 5893 nodes 218 score cp 5638 wdl 998 1 1 movesleft 27 nps 24 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5
+2026-12-08 06:02:02,888 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 6 time 10900 nodes 362 score cp 5628 wdl 998 1 1 movesleft 26 nps 26 tbhits 0 pv b1c3 d6e5 f3e5 f8d6 e5c4
+2026-12-08 06:02:03,716 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 7 time 11728 nodes 387 score cp 5624 wdl 998 1 1 movesleft 26 nps 26 tbhits 0 pv b1c3 d6e5 f3e5 f8d6 e5c4
+2026-12-08 06:02:08,726 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 7 time 16737 nodes 543 score cp 5703 wdl 998 1 1 movesleft 26 nps 28 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5 a7a6
+2026-12-08 06:02:13,751 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 7 time 21762 nodes 703 score cp 5662 wdl 998 1 1 movesleft 26 nps 29 tbhits 0 pv b1c3 d6e5 f3e5 f8d6 e5c4 d6b4
+2026-12-08 06:02:17,462 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 7 time 25473 nodes 828 score cp 5628 wdl 998 1 1 movesleft 26 nps 29 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5 a7a6 e2e3
+2026-12-08 06:02:17,544 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 7 time 25555 nodes 831 score cp 5628 wdl 998 1 1 movesleft 26 nps 29 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5 a7a6 e2e3
+2026-12-08 06:02:17,568 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 7 time 25580 nodes 833 score cp 5628 wdl 998 1 1 movesleft 26 nps 29 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5 a7a6 e2e3
+2026-12-08 06:02:22,575 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 7 time 30586 nodes 996 score cp 5650 wdl 998 1 1 movesleft 26 nps 30 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5 a7a6 e2e3
+2026-12-08 06:02:27,578 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 7 time 35589 nodes 1154 score cp 5672 wdl 998 1 1 movesleft 26 nps 30 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5 a7a6 e2e3
+2026-12-08 06:02:28,978 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 7 time 36988 nodes 1217 score cp 5702 wdl 998 1 1 movesleft 26 nps 31 tbhits 0 pv b1c3 d6e5 c3b5 d8e6 f3e5 a7a6 e2e3
+2026-12-08 06:02:28,981 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> bestmove b1c3 ponder d6e5
+2026-12-08 06:02:28,984 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:02:28,985 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 57.02
+2026-12-08 06:02:28,987 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 99.9%
+2026-12-08 06:02:28,990 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 4
+2026-12-08 06:02:28,993 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 1.2K
+2026-12-08 06:02:28,995 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 31nps
+2026-12-08 06:02:29,011 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 6. Nc3 dxe5 7. Nb5 Ne6 8. Nxe5 a6 9. e3
+2026-12-08 06:02:29,217 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/move/b1c3?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:02:29,229 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3', 'wtime': 608180, 'btime': 652460, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:02:37,184 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3 d6e5', 'wtime': 608180, 'btime': 650600, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:02:37,192 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:02:37,195 lib.lichess_bot (lichess_bot.py:939) INFO move: 7
+2026-12-08 06:02:37,199 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 606173 btime 650600 for game IcHXMJXO
+2026-12-08 06:02:37,209 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << position startpos moves d2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3 d6e5
+2026-12-08 06:02:37,212 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << go wtime 606173 btime 650600 winc 6000 binc 6000
+2026-12-08 06:02:37,627 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 3 time 413 nodes 13 score cp 5015 wdl 997 2 1 movesleft 27 tbhits 0 pv f3e5 f8d6 e5c4 d6b4
+2026-12-08 06:02:37,632 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 2 seldepth 3 time 414 nodes 15 score cp 5015 wdl 997 2 1 movesleft 27 tbhits 0 pv f3e5 f8d6 e5c4 d6b4
+2026-12-08 06:02:37,837 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 2 seldepth 3 time 624 nodes 19 score cp 4079 wdl 996 3 1 movesleft 27 nps 33 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3
+2026-12-08 06:02:37,845 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 2 seldepth 4 time 624 nodes 21 score cp 4079 wdl 996 3 1 movesleft 27 nps 42 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3
+2026-12-08 06:02:37,851 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 4 time 625 nodes 23 score cp 4951 wdl 997 2 1 movesleft 27 nps 52 tbhits 0 pv f3e5 f8d6 e5c4 d6b4
+2026-12-08 06:02:38,310 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 4 time 1097 nodes 25 score cp 4440 wdl 997 2 1 movesleft 26 nps 19 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3
+2026-12-08 06:02:38,317 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 6 time 1098 nodes 31 score cp 4539 wdl 997 2 1 movesleft 26 nps 27 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3 a6b5
+2026-12-08 06:02:41,384 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 7 time 4167 nodes 112 score cp 4725 wdl 997 2 1 movesleft 26 nps 26 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3 a6b5
+2026-12-08 06:02:46,421 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 7 time 9207 nodes 299 score cp 4788 wdl 997 2 1 movesleft 26 nps 32 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3 a6b5 f1b5
+2026-12-08 06:02:48,892 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 8 time 11679 nodes 389 score cp 4810 wdl 997 2 1 movesleft 26 nps 33 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3 a6b5 f1b5
+2026-12-08 06:02:52,616 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 15402 nodes 507 score cp 4993 wdl 997 2 1 movesleft 25 nps 33 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3 a6b5 f1b5
+2026-12-08 06:02:52,639 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 8 time 15426 nodes 508 score cp 4993 wdl 997 2 1 movesleft 25 nps 33 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3 a6b5 f1b5
+2026-12-08 06:02:52,646 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 15426 nodes 510 score cp 4993 wdl 997 2 1 movesleft 25 nps 33 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3 a6b5 f1b5
+2026-12-08 06:02:57,648 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 20434 nodes 692 score cp 5381 wdl 998 1 1 movesleft 24 nps 33 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3 a6b5 f1b5
+2026-12-08 06:02:57,876 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 20662 nodes 700 score cp 5422 wdl 998 1 1 movesleft 24 nps 33 tbhits 0 pv c3b5 d8e6 f3e5 a7a6 e2e3 a6b5 f1b5
+2026-12-08 06:02:57,883 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> bestmove c3b5 ponder d8e6
+2026-12-08 06:02:57,892 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:02:57,894 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 54.22
+2026-12-08 06:02:57,896 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 99.9%
+2026-12-08 06:02:57,898 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 4
+2026-12-08 06:02:57,900 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 700
+2026-12-08 06:02:57,902 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 33nps
+2026-12-08 06:02:57,904 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 7. Nb5 Ne6 8. Nxe5 a6 9. e3 axb5 10. Bxb5+
+2026-12-08 06:02:58,053 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/move/c3b5?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:02:58,064 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3 d6e5 c3b5', 'wtime': 593310, 'btime': 650600, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:05:08,940 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3 d6e5 c3b5 f8b4', 'wtime': 593310, 'btime': 525820, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:05:08,949 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:05:08,951 lib.lichess_bot (lichess_bot.py:939) INFO move: 8
+2026-12-08 06:05:08,956 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 591303 btime 525820 for game IcHXMJXO
+2026-12-08 06:05:08,966 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << position startpos moves d2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3 d6e5 c3b5 f8b4
+2026-12-08 06:05:08,968 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << go wtime 591303 btime 525820 winc 6000 binc 6000
+2026-12-08 06:05:09,842 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 5 time 872 nodes 16 score cp 6047 wdl 998 1 1 movesleft 23 tbhits 0 pv c2c3 b4a5 d1a4 d8c6 f3e5 g8e7
+2026-12-08 06:05:09,849 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 5 time 873 nodes 18 score cp 6163 wdl 998 1 1 movesleft 24 tbhits 0 pv c2c3 b4a5 d1a4 d8c6 f3e5 g8e7
+2026-12-08 06:05:10,617 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 6 time 1646 nodes 21 score cp 6067 wdl 998 1 1 movesleft 24 nps 7 tbhits 0 pv c2c3 b4a5 d1a4 d8c6 f3e5 g8e7
+2026-12-08 06:05:10,677 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 7 time 1707 nodes 22 score cp 5897 wdl 998 1 1 movesleft 24 nps 8 tbhits 0 pv c2c3 b4a5 d1a4 d8c6 f3e5 g8e7 e5c6
+2026-12-08 06:05:11,467 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 7 time 2497 nodes 27 score cp 5743 wdl 998 1 1 movesleft 24 nps 7 tbhits 0 pv c2c3 b4a5 d1a4 d8c6 f3e5 g8e7 e5c6
+2026-12-08 06:05:12,229 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 3259 nodes 38 score cp 6069 wdl 998 1 1 movesleft 23 nps 9 tbhits 0 pv c2c3 b4a5 d1a4 d8c6 f3e5 g8e7 e5c6 e7c6
+2026-12-08 06:05:17,247 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 8277 nodes 150 score cp 6396 wdl 998 1 1 movesleft 22 nps 18 tbhits 0 pv c2c3 b4a5 d1a4 d8c6 f3e5 g8e7 e5c6 e7c6
+2026-12-08 06:05:21,542 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'correspondence_ping'}
+2026-12-08 06:05:22,253 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 13283 nodes 298 score cp 6228 wdl 998 1 1 movesleft 22 nps 22 tbhits 0 pv c2c3 b4a5 d1a4 d8c6 f3e5 g8e7 e5c6 e7c6
+2026-12-08 06:05:23,287 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 14317 nodes 341 score cp 6350 wdl 998 1 1 movesleft 22 nps 24 tbhits 0 pv c2c3 b4a5 d1a4 d8c6 f3e5 g8e7 e5c6 e7c6
+2026-12-08 06:05:23,294 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> bestmove c2c3 ponder b4a5
+2026-12-08 06:05:23,305 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:05:23,307 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 63.5
+2026-12-08 06:05:23,309 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 99.9%
+2026-12-08 06:05:23,311 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 4
+2026-12-08 06:05:23,313 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 341
+2026-12-08 06:05:23,315 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 24nps
+2026-12-08 06:05:23,317 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 8. c3 Ba5 9. Qa4 Nc6 10. Nxe5 Nge7 11. Nxc6 Nxc6
+2026-12-08 06:05:23,474 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/move/c2c3?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:05:23,479 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3 d6e5 c3b5 f8b4 c2c3', 'wtime': 584780, 'btime': 525820, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:05:26,102 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3 d6e5 c3b5 f8b4 c2c3 b4c3', 'wtime': 584780, 'btime': 529300, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:05:26,112 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:05:26,114 lib.lichess_bot (lichess_bot.py:939) INFO move: 9
+2026-12-08 06:05:26,119 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 582773 btime 529300 for game IcHXMJXO
+2026-12-08 06:05:26,128 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << position startpos moves d2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3 d6e5 c3b5 f8b4 c2c3 b4c3
+2026-12-08 06:05:26,132 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << go wtime 582773 btime 529300 winc 6000 binc 6000
+2026-12-08 06:05:26,993 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 4 time 859 nodes 11 score cp 6711 wdl 998 2 0 movesleft 21 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7
+2026-12-08 06:05:26,999 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 5 time 860 nodes 13 score cp 6353 wdl 998 1 1 movesleft 21 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7
+2026-12-08 06:05:27,040 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 5 time 906 nodes 14 score cp 6494 wdl 998 1 1 movesleft 21 nps 86 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7
+2026-12-08 06:05:27,499 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 6 time 1366 nodes 17 score cp 6480 wdl 998 1 1 movesleft 21 nps 13 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7 e6c7
+2026-12-08 06:05:27,507 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 6 time 1366 nodes 19 score cp 6581 wdl 998 1 1 movesleft 21 nps 17 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7 e6c7
+2026-12-08 06:05:27,831 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 6 time 1697 nodes 22 score cp 6620 wdl 998 1 1 movesleft 21 nps 14 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7 e6c7
+2026-12-08 06:05:27,858 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 6 time 1725 nodes 29 score cp 6761 wdl 998 2 0 movesleft 21 nps 21 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7 e6c7
+2026-12-08 06:05:30,349 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 6 time 4215 nodes 53 score cp 6952 wdl 999 1 0 movesleft 20 nps 12 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7 e6c7
+2026-12-08 06:05:30,449 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 3 seldepth 6 time 4315 nodes 57 score cp 6979 wdl 999 1 0 movesleft 20 nps 13 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7 e6c7
+2026-12-08 06:05:30,865 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 6 time 4729 nodes 63 score cp 7110 wdl 999 1 0 movesleft 20 nps 13 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7 e6c7
+2026-12-08 06:05:31,334 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 7 time 5198 nodes 76 score cp 7127 wdl 999 1 0 movesleft 20 nps 15 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7 e6c7
+2026-12-08 06:05:33,234 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 8 time 7100 nodes 127 score cp 7319 wdl 999 1 0 movesleft 19 nps 18 tbhits 0 pv b2c3 d8e6 f3e5 g8e7 b5c7 e6c7
+2026-12-08 06:05:38,012 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 9 time 11878 nodes 250 score cp 7209 wdl 999 1 0 movesleft 19 nps 21 tbhits 0 pv b2c3 d8e6 b5c7 e6c7 d1d6 c7e6 f3e5
+2026-12-08 06:05:43,078 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 4 seldepth 9 time 16945 nodes 401 score cp 7155 wdl 999 1 0 movesleft 19 nps 24 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7 e6c7 d1d6
+2026-12-08 06:05:43,331 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 9 time 17198 nodes 410 score cp 7133 wdl 999 1 0 movesleft 19 nps 24 tbhits 0 pv b2c3 d8e6 f3e5 g8e7 b5c7 e6c7 d1d6
+2026-12-08 06:05:45,205 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> info depth 5 seldepth 9 time 19072 nodes 489 score cp 7120 wdl 999 1 0 movesleft 19 nps 26 tbhits 0 pv b2c3 d8e6 f3e5 g8f6 b5c7 e6c7 d1d6 c7b5
+2026-12-08 06:05:45,213 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> bestmove b2c3 ponder d8e6
+2026-12-08 06:05:45,223 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:05:45,225 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 71.2
+2026-12-08 06:05:45,227 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 100.0%
+2026-12-08 06:05:45,229 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 5
+2026-12-08 06:05:45,231 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 489
+2026-12-08 06:05:45,233 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 26nps
+2026-12-08 06:05:45,235 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 9. bxc3 Ne6 10. Nxe5 Nf6 11. Nxc7+ Nxc7 12. Qd6 Nb5
+2026-12-08 06:05:45,382 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/move/b2c3?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:05:45,387 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3 d6e5 c3b5 f8b4 c2c3 b4c3 b2c3', 'wtime': 571500, 'btime': 529300, 'winc': 6000, 'binc': 6000, 'status': 'started'}
+2026-12-08 06:06:38,399 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 e7e5 d4e5 b8c6 g1f3 d7d6 c1g5 h7h6 g5d8 c6d8 b1c3 d6e5 c3b5 f8b4 c2c3 b4c3 b2c3', 'wtime': 571500, 'btime': 476300, 'winc': 6000, 'binc': 6000, 'status': 'resign', 'winner': 'white'}
+2026-12-08 06:06:38,408 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'gameFinish', 'game': {'fullId': 'IcHXMJXORomT', 'gameId': 'IcHXMJXO', 'fen': 'r1bnk1nr/ppp2pp1/7p/1N2p3/8/2P2N2/P3PPPP/R2QKB1R b KQkq - 0 9', 'color': 'white', 'lastMove': 'b2c3', 'source': 'friend', 'status': {'id': 31, 'name': 'resign'}, 'variant': {'key': 'standard', 'name': 'Standard'}, 'speed': 'rapid', 'perf': 'rapid', 'rated': False, 'hasMoved': True, 'opponent': {'id': 'podisinovic', 'username': 'Podisinovic', 'rating': 1500}, 'isMyTurn': False, 'secondsLeft': 572, 'winner': 'white', 'rating': 3000, 'compat': {'bot': True, 'board': True}, 'id': 'IcHXMJXO'}}
+2026-12-08 06:06:38,411 lib.lichess_bot (lichess_bot.py:1051) INFO simplebot228 won!
+2026-12-08 06:06:38,414 lib.lichess_bot (lichess_bot.py:1062) INFO Podisinovic resigned.
+2026-12-08 06:06:38,420 lib.conversation (conversation.py:100) INFO *** https://lichess.org/IcHXMJXO/white [player] simplebot228: Good game!
+2026-12-08 06:06:38,640 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/chat HTTP/1.1" 200 11
+2026-12-08 06:06:38,645 lib.conversation (conversation.py:100) INFO *** https://lichess.org/IcHXMJXO/white [spectator] simplebot228: Thanks for watching!
+2026-12-08 06:06:38,797 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/IcHXMJXO/chat HTTP/1.1" 200 11
+2026-12-08 06:06:38,810 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << isready
+2026-12-08 06:06:38,813 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3151570)>: >> readyok
+2026-12-08 06:06:38,818 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3151570)>: << quit
+2026-12-08 06:06:39,086 chess.engine (engine.py:947) DEBUG <UciProtocol (pid=3151570)>: Process exited
+2026-12-08 06:06:39,089 chess.engine (engine.py:934) DEBUG <UciProtocol (pid=3151570)>: Connection lost (exit code: 0, error: None)
+2026-12-08 06:06:39,097 lib.lichess_bot (lichess_bot.py:1024) INFO --- https://lichess.org/IcHXMJXO/white Game over
+2026-12-08 06:06:39,099 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'local_game_done', 'game': {'id': 'IcHXMJXO'}}
+2026-12-08 06:06:39,101 lib.lichess_bot (lichess_bot.py:319) INFO +++ Process Freed. Count: 0. IDs: None
+2026-12-08 06:07:56,435 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'challenge', 'challenge': {'id': 'uKkW7yMG', 'url': 'https://lichess.org/game/uKkW7yMG', 'status': 'created', 'challenger': {'name': 'Podisinovic', 'id': 'podisinovic', 'rating': 1500, 'provisional': True, 'online': True, 'lag': 4}, 'destUser': {'name': 'simplebot228', 'title': 'BOT', 'id': 'simplebot228', 'rating': 3000, 'provisional': True, 'online': True}, 'variant': {'key': 'standard', 'name': 'Standard', 'short': 'Std'}, 'rated': False, 'speed': 'blitz', 'timeControl': {'type': 'clock', 'limit': 180, 'increment': 3, 'show': '3+3'}, 'color': 'white', 'finalColor': 'white', 'perf': {'icon': '\ue008', 'name': 'Блиц'}}, 'compat': {'bot': True, 'board': True}}
+2026-12-08 06:07:56,456 urllib3.connectionpool (connectionpool.py:295) DEBUG Resetting dropped connection: lichess.org
+2026-12-08 06:07:57,042 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "GET /api/account/playing HTTP/1.1" 200 None
+2026-12-08 06:07:57,046 lib.blocklist (blocklist.py:41) INFO Refreshing 0 online blocklists
+2026-12-08 06:07:57,056 lib.lichess_bot (lichess_bot.py:525) INFO Accept Блиц casual challenge from Podisinovic (1500?) (uKkW7yMG)
+2026-12-08 06:07:57,214 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/challenge/uKkW7yMG/accept HTTP/1.1" 200 11
+2026-12-08 06:07:57,219 lib.lichess_bot (lichess_bot.py:319) INFO --- Process Queued. Count: 1. IDs: ['uKkW7yMG']
+2026-12-08 06:07:57,223 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'gameStart', 'game': {'fullId': 'uKkW7yMGXAQ5', 'gameId': 'uKkW7yMG', 'fen': 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1', 'color': 'black', 'lastMove': '', 'source': 'friend', 'status': {'id': 20, 'name': 'started'}, 'variant': {'key': 'standard', 'name': 'Standard'}, 'speed': 'blitz', 'perf': 'blitz', 'rated': False, 'hasMoved': False, 'opponent': {'id': 'podisinovic', 'username': 'Podisinovic', 'rating': 1500}, 'isMyTurn': False, 'secondsLeft': 180, 'rating': 3000, 'compat': {'bot': True, 'board': True}, 'id': 'uKkW7yMG'}}
+2026-12-08 06:07:57,225 lib.lichess_bot (lichess_bot.py:319) INFO --- Process Used. Count: 1. IDs: ['uKkW7yMG']
+2026-12-08 06:07:57,267 urllib3.connectionpool (connectionpool.py:1081) DEBUG Starting new HTTPS connection (1): lichess.org:443
+2026-12-08 06:07:57,795 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "GET /api/bot/game/stream/uKkW7yMG HTTP/1.1" 200 None
+2026-12-08 06:07:57,799 lib.lichess_bot (lichess_bot.py:699) DEBUG Initial state: {'id': 'uKkW7yMG', 'variant': {'key': 'standard', 'name': 'Standard', 'short': 'Std'}, 'speed': 'blitz', 'perf': {'name': 'Блиц'}, 'rated': False, 'createdAt': 1796684877151, 'white': {'id': 'podisinovic', 'name': 'Podisinovic', 'title': None, 'rating': 1500, 'provisional': True}, 'black': {'id': 'simplebot228', 'name': 'simplebot228', 'title': 'BOT', 'rating': 3000, 'provisional': True}, 'initialFen': 'startpos', 'clock': {'initial': 180000, 'increment': 3000}, 'type': 'gameFull', 'state': {'type': 'gameState', 'moves': '', 'wtime': 180000, 'btime': 180000, 'winc': 3000, 'binc': 3000, 'status': 'started'}}
+2026-12-08 06:07:57,802 lib.engine_wrapper (engine_wrapper.py:71) DEBUG Starting engine: ['/home/firefly/koshkin_bratchikov/lc0/build/release/lc0', '--backend=rknn', '--weights=/home/firefly/koshkin_bratchikov/t1-256x10.rknn', '--preload']
+2026-12-08 06:07:57,805 asyncio (selector_events.py:54) DEBUG Using selector: EpollSelector
+2026-12-08 06:07:57,814 chess.engine (engine.py:928) DEBUG <UciProtocol (pid=3152272)>: Connection made
+2026-12-08 06:07:57,816 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << uci
+2026-12-08 06:07:57,985 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> id name Lc0 v0.34.0-dev+git.dirty
+2026-12-08 06:07:57,987 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> id author The LCZero Authors.
+2026-12-08 06:07:57,988 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name LogFile type string default 
+2026-12-08 06:07:57,990 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name ConfigFile type string default lc0.config
+2026-12-08 06:07:57,991 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name Ponder type check default false
+2026-12-08 06:07:57,992 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name SyzygyPath type string default 
+2026-12-08 06:07:57,992 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name Threads type spin default 0 min 0 max 128
+2026-12-08 06:07:57,993 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MinibatchSize type spin default 0 min 0 max 1024
+2026-12-08 06:07:57,994 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name CPuct type string default 1.745000
+2026-12-08 06:07:57,994 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name CPuctBase type string default 38739.000000
+2026-12-08 06:07:57,995 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name CPuctFactor type string default 3.894000
+2026-12-08 06:07:57,995 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name TwoFoldDraws type check default true
+2026-12-08 06:07:57,996 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name VerboseMoveStats type check default false
+2026-12-08 06:07:57,996 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name FpuStrategy type combo default reduction var reduction var absolute
+2026-12-08 06:07:57,997 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name FpuValue type string default 0.330000
+2026-12-08 06:07:57,997 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name CacheHistoryLength type spin default 0 min 0 max 7
+2026-12-08 06:07:57,998 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MaxCollisionEvents type spin default 917 min 1 max 65536
+2026-12-08 06:07:57,998 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MaxCollisionVisits type spin default 80000 min 1 max 100000000
+2026-12-08 06:07:57,999 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MaxCollisionVisitsScalingStart type spin default 28 min 1 max 100000
+2026-12-08 06:07:58,000 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MaxCollisionVisitsScalingEnd type spin default 145000 min 0 max 100000000
+2026-12-08 06:07:58,000 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MaxCollisionVisitsScalingPower type string default 1.250000
+2026-12-08 06:07:58,001 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name OutOfOrderEval type check default true
+2026-12-08 06:07:58,002 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MaxOutOfOrderEvalsFactor type string default 2.400000
+2026-12-08 06:07:58,002 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name StickyEndgames type check default true
+2026-12-08 06:07:58,003 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name SyzygyFastPlay type check default false
+2026-12-08 06:07:58,003 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MultiPV type spin default 1 min 1 max 500
+2026-12-08 06:07:58,004 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name PerPVCounters type check default false
+2026-12-08 06:07:58,004 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name ScoreType type combo default WDL_mu var centipawn var centipawn_with_drawscore var centipawn_2019 var centipawn_2018 var win_percentage var Q var W-L var WDL_mu
+2026-12-08 06:07:58,005 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MovesLeftMaxEffect type string default 0.034500
+2026-12-08 06:07:58,005 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MovesLeftThreshold type string default 0.800000
+2026-12-08 06:07:58,006 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MovesLeftSlope type string default 0.002700
+2026-12-08 06:07:58,006 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MovesLeftConstantFactor type string default 0.000000
+2026-12-08 06:07:58,007 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MovesLeftScaledFactor type string default 1.652100
+2026-12-08 06:07:58,007 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MovesLeftQuadraticFactor type string default -0.652100
+2026-12-08 06:07:58,008 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MaxConcurrentSearchers type spin default 1 min 0 max 128
+2026-12-08 06:07:58,008 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name DrawScore type string default 0.000000
+2026-12-08 06:07:58,009 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name ContemptMode type combo default play var play var white_side_analysis var black_side_analysis var disable
+2026-12-08 06:07:58,010 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name Contempt type string default 
+2026-12-08 06:07:58,011 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name WDLCalibrationElo type string default 0.000000
+2026-12-08 06:07:58,012 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name WDLEvalObjectivity type string default 1.000000
+2026-12-08 06:07:58,012 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name WDLDrawRateReference type string default 0.500000
+2026-12-08 06:07:58,013 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name NodesPerSecondLimit type string default 0.000000
+2026-12-08 06:07:58,014 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name TaskWorkers type spin default -1 min -1 max 128
+2026-12-08 06:07:58,014 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MinimumProcessingWork type spin default 20 min 2 max 100000
+2026-12-08 06:07:58,015 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MinimumPickingWork type spin default 1 min 1 max 100000
+2026-12-08 06:07:58,016 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MinimumRemainingPickingWork type spin default 20 min 0 max 100000
+2026-12-08 06:07:58,017 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MinimumPerTaskProcessing type spin default 8 min 1 max 100000
+2026-12-08 06:07:58,018 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name IdlingMinimumWork type spin default 0 min 0 max 10000
+2026-12-08 06:07:58,018 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name ThreadIdlingThreshold type spin default 1 min 0 max 128
+2026-12-08 06:07:58,019 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name UCI_Opponent type string default 
+2026-12-08 06:07:58,020 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name UCI_RatingAdv type string default 0.000000
+2026-12-08 06:07:58,021 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name SearchSpinBackoff type check default false
+2026-12-08 06:07:58,022 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name GarbageCollectionDelay type string default 10.000000
+2026-12-08 06:07:58,023 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MaxPrefetch type spin default 32 min 0 max 1024
+2026-12-08 06:07:58,023 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name SolidTreeThreshold type spin default 100 min 1 max 2000000000
+2026-12-08 06:07:58,024 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name SmartPruningFactor type string default 1.330000
+2026-12-08 06:07:58,025 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name SmartPruningMinimumBatches type spin default 0 min 0 max 10000
+2026-12-08 06:07:58,026 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name RamLimitMb type spin default 0 min 0 max 100000000
+2026-12-08 06:07:58,027 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name MoveOverheadMs type spin default 200 min 0 max 100000000
+2026-12-08 06:07:58,027 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name TimeManager type string default legacy
+2026-12-08 06:07:58,028 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name UCI_Chess960 type check default false
+2026-12-08 06:07:58,029 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name UCI_ShowWDL type check default false
+2026-12-08 06:07:58,029 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name UCI_ShowEPS type check default false
+2026-12-08 06:07:58,030 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name UCI_ShowMovesLeft type check default false
+2026-12-08 06:07:58,031 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name PolicyTemperature type string default 1.359000
+2026-12-08 06:07:58,032 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name HistoryFill type combo default fen_only var no var fen_only var always
+2026-12-08 06:07:58,032 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name WeightsFile type string default /home/firefly/koshkin_bratchikov/t1-256x10.rknn
+2026-12-08 06:07:58,033 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name Backend type combo default rknn var eigen var trivial var rknn var random var check var roundrobin var recordreplay var multiplexing var demux
+2026-12-08 06:07:58,034 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name BackendOptions type string default 
+2026-12-08 06:07:58,035 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> option name NNCacheSize type spin default 2000000 min 0 max 999999999
+2026-12-08 06:07:58,036 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> uciok
+2026-12-08 06:07:58,039 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << setoption name MinibatchSize value 1
+2026-12-08 06:07:58,039 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << setoption name TaskWorkers value 0
+2026-12-08 06:07:58,040 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << setoption name Threads value 1
+2026-12-08 06:07:58,041 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << setoption name UCI_ShowWDL value true
+2026-12-08 06:07:58,042 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << setoption name UCI_ShowMovesLeft value true
+2026-12-08 06:07:58,047 lib.lichess_bot (lichess_bot.py:705) DEBUG The engine for game uKkW7yMG has pid=3152272
+2026-12-08 06:07:58,047 lib.lichess_bot (lichess_bot.py:708) INFO +++ https://lichess.org/uKkW7yMG/black Блиц vs Podisinovic (1500?) (uKkW7yMG)
+2026-12-08 06:07:58,048 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': '', 'wtime': 180000, 'btime': 180000, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:07:59,205 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'opponentGone', 'gone': False}
+2026-12-08 06:07:59,515 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4', 'wtime': 180000, 'btime': 180000, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:07:59,520 lib.conversation (conversation.py:100) INFO *** https://lichess.org/uKkW7yMG/black [player] simplebot228: Hi! I'm simplebot228. Good luck! Type !help for a list of commands I can respond to.
+2026-12-08 06:07:59,543 urllib3.connectionpool (connectionpool.py:1081) DEBUG Starting new HTTPS connection (2): lichess.org:443
+2026-12-08 06:08:00,067 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/chat HTTP/1.1" 200 11
+2026-12-08 06:08:00,070 lib.conversation (conversation.py:100) INFO *** https://lichess.org/uKkW7yMG/black [spectator] simplebot228: Hi! I'm simplebot228. Type !help for a list of commands I can respond to.
+2026-12-08 06:08:00,206 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/chat HTTP/1.1" 200 11
+2026-12-08 06:08:00,210 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:08:00,212 lib.lichess_bot (lichess_bot.py:939) INFO move: 1
+2026-12-08 06:08:00,215 lib.engine_wrapper (engine_wrapper.py:706) INFO Searching for time 10 seconds for game uKkW7yMG
+2026-12-08 06:08:00,224 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << ucinewgame
+2026-12-08 06:08:00,225 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << setoption name UCI_Opponent value none 1500 human Podisinovic
+2026-12-08 06:08:00,226 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << isready
+2026-12-08 06:08:00,228 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> readyok
+2026-12-08 06:08:00,230 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4
+2026-12-08 06:08:00,231 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go movetime 10000
+2026-12-08 06:08:00,699 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 1 seldepth 2 time 463 nodes 2 score cp -9 wdl 185 587 228 movesleft 93 nps 4 tbhits 0 pv d7d5 c2c4
+2026-12-08 06:08:01,425 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 3 time 1189 nodes 4 score cp -17 wdl 168 589 243 movesleft 93 nps 3 tbhits 0 pv d7d5 c2c4 c7c6
+2026-12-08 06:08:01,438 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 3 time 1204 nodes 5 score cp -16 wdl 180 567 253 movesleft 92 nps 4 tbhits 0 pv g8f6 c2c4 c7c6
+2026-12-08 06:08:01,559 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 4 time 1323 nodes 6 score cp -15 wdl 173 586 241 movesleft 92 nps 4 tbhits 0 pv d7d5 c2c4 c7c6 c4d5
+2026-12-08 06:08:01,641 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 4 time 1405 nodes 9 score cp -15 wdl 180 572 248 movesleft 92 nps 6 tbhits 0 pv g8f6 c2c4 c7c6 e2e3
+2026-12-08 06:08:01,750 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 4 time 1513 nodes 10 score cp -15 wdl 173 586 241 movesleft 93 nps 6 tbhits 0 pv d7d5 c2c4 c7c6 c4d5
+2026-12-08 06:08:01,756 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 1514 nodes 12 score cp -17 wdl 169 585 246 movesleft 92 nps 8 tbhits 0 pv d7d5 c2c4 c7c6 c4d5 c6d5
+2026-12-08 06:08:02,492 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 2255 nodes 13 score cp -15 wdl 178 575 247 movesleft 92 nps 5 tbhits 0 pv g8f6 c2c4 c7c6 e2e3 d7d5
+2026-12-08 06:08:02,499 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 2255 nodes 15 score cp -16 wdl 169 588 243 movesleft 92 nps 6 tbhits 0 pv d7d5 c2c4 c7c6 c4d5 c6d5
+2026-12-08 06:08:03,675 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 3439 nodes 19 score cp -15 wdl 181 572 247 movesleft 92 nps 5 tbhits 0 pv g8f6 c2c4 c7c6 e2e3 d7d5
+2026-12-08 06:08:03,683 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 6 time 3439 nodes 21 score cp -14 wdl 181 573 246 movesleft 92 nps 6 tbhits 0 pv g8f6 c2c4 c7c6 e2e3 d7d5 g1f3
+2026-12-08 06:08:03,757 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 6 time 3521 nodes 22 score cp -18 wdl 163 593 244 movesleft 93 nps 6 tbhits 0 pv d7d5 c2c4 d5c4 g1f3 g8f6
+2026-12-08 06:08:04,055 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 7 time 3818 nodes 31 score cp -16 wdl 168 592 240 movesleft 93 nps 8 tbhits 0 pv d7d5 c2c4 d5c4 g1f3 g8f6
+2026-12-08 06:08:04,301 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 7 time 4064 nodes 36 score cp -16 wdl 169 591 240 movesleft 93 nps 8 tbhits 0 pv d7d5 c2c4 d5c4 g1f3 g8f6
+2026-12-08 06:08:05,046 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 7 time 4812 nodes 54 score cp -15 wdl 180 573 247 movesleft 92 nps 11 tbhits 0 pv g8f6 c2c4 c7c6 e2e3 d7d5 g1f3 c8f5
+2026-12-08 06:08:05,285 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 7 time 5049 nodes 55 score cp -17 wdl 165 592 243 movesleft 93 nps 10 tbhits 0 pv d7d5 c2c4 c7c6 c4d5 c6d5 c1f4
+2026-12-08 06:08:05,692 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 8 time 5456 nodes 73 score cp -15 wdl 171 588 241 movesleft 93 nps 13 tbhits 0 pv d7d5 c2c4 c7c6 c4d5 c6d5 c1f4
+2026-12-08 06:08:06,348 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 9 time 6111 nodes 107 score cp -14 wdl 175 587 238 movesleft 93 nps 17 tbhits 0 pv d7d5 c2c4 c7c6 c4d5 c6d5 c1f4
+2026-12-08 06:08:08,425 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 9 time 8189 nodes 165 score cp -14 wdl 176 586 238 movesleft 92 nps 20 tbhits 0 pv d7d5 c2c4 c7c6 c4d5 c6d5 c1f4 g8f6 e2e3
+2026-12-08 06:08:09,755 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 9 time 9521 nodes 201 score cp -13 wdl 177 586 237 movesleft 92 nps 21 tbhits 0 pv d7d5 c2c4 c7c6 c4d5 c6d5 c1f4 g8f6 e2e3
+2026-12-08 06:08:09,768 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove d7d5 ponder c2c4
+2026-12-08 06:08:09,782 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:08:09,784 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: -0.13
+2026-12-08 06:08:09,786 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 47.0%
+2026-12-08 06:08:09,788 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 5
+2026-12-08 06:08:09,791 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 201
+2026-12-08 06:08:09,793 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 21nps
+2026-12-08 06:08:09,796 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 1...d5 2. c4 c6 3. cxd5 cxd5 4. Bf4 Nf6 5. e3
+2026-12-08 06:08:09,944 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/d7d5?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:08:09,951 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'chatLine', 'room': 'player', 'username': 'simplebot228', 'text': "Hi! I'm simplebot228. Good luck! Type !help for a list of commands I can respond to."}
+2026-12-08 06:08:09,954 lib.conversation (conversation.py:58) INFO *** https://lichess.org/uKkW7yMG/black [player] simplebot228: Hi! I'm simplebot228. Good luck! Type !help for a list of commands I can respond to.
+2026-12-08 06:08:09,956 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'chatLine', 'room': 'spectator', 'username': 'simplebot228', 'text': "Hi! I'm simplebot228. Type !help for a list of commands I can respond to."}
+2026-12-08 06:08:09,959 lib.conversation (conversation.py:58) INFO *** https://lichess.org/uKkW7yMG/black [spectator] simplebot228: Hi! I'm simplebot228. Type !help for a list of commands I can respond to.
+2026-12-08 06:08:09,962 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5', 'wtime': 180000, 'btime': 180000, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:08:12,001 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4', 'wtime': 181060, 'btime': 180000, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:08:12,006 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:08:12,008 lib.lichess_bot (lichess_bot.py:939) INFO move: 2
+2026-12-08 06:08:12,013 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 181060 btime 177993 for game uKkW7yMG
+2026-12-08 06:08:12,022 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4
+2026-12-08 06:08:12,025 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 181060 btime 177993 winc 3000 binc 3000
+2026-12-08 06:08:12,027 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 3 time 1 nodes 11 score cp -9 wdl 190 579 231 movesleft 91 tbhits 0 pv c7c5 e2e3 b8c6 g1f3
+2026-12-08 06:08:12,643 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 4 time 616 nodes 13 score cp -8 wdl 189 586 225 movesleft 91 nps 6 tbhits 0 pv c7c5 g1f3 b8c6 e2e3
+2026-12-08 06:08:13,311 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 1284 nodes 18 score cp -6 wdl 191 590 219 movesleft 91 nps 7 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4
+2026-12-08 06:08:13,903 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 6 time 1876 nodes 25 score cp -3 wdl 196 592 212 movesleft 91 nps 8 tbhits 0 pv c7c5 g1f3 b8c6 e2e3 c5d4 e3d4
+2026-12-08 06:08:14,399 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 7 time 2371 nodes 34 score cp -3 wdl 198 587 215 movesleft 91 nps 10 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4
+2026-12-08 06:08:15,552 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 8 time 3525 nodes 61 score cp -1 wdl 202 588 210 movesleft 91 nps 14 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5
+2026-12-08 06:08:16,672 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 9 time 4645 nodes 102 score cp -4 wdl 198 586 216 movesleft 91 nps 20 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5
+2026-12-08 06:08:17,158 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 10 time 5131 nodes 116 score cp -2 wdl 203 585 212 movesleft 91 nps 20 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3
+2026-12-08 06:08:18,044 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 11 time 6017 nodes 138 score cp -2 wdl 203 584 213 movesleft 90 nps 21 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3
+2026-12-08 06:08:18,771 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 12 time 6744 nodes 166 score cp -2 wdl 202 583 215 movesleft 90 nps 23 tbhits 0 pv c7c5 g1f3 b8c6 e2e3 c5d4 e3d4 c8f5 c2c3
+2026-12-08 06:08:20,031 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 13 time 8003 nodes 203 score cp -3 wdl 200 583 217 movesleft 90 nps 24 tbhits 0 pv c7c5 g1f3 b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:20,230 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 13 time 8203 nodes 208 score cp -3 wdl 200 583 217 movesleft 90 nps 24 tbhits 0 pv c7c5 g1f3 b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:20,238 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 14 time 8203 nodes 210 score cp -3 wdl 199 585 216 movesleft 91 nps 24 tbhits 0 pv c7c5 g1f3 b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:20,989 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 15 time 8959 nodes 245 score cp -3 wdl 201 583 216 movesleft 90 nps 26 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:22,550 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 16 time 10522 nodes 302 score cp -4 wdl 200 583 217 movesleft 90 nps 27 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:25,590 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 17 time 13563 nodes 448 score cp -4 wdl 198 583 219 movesleft 90 nps 32 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:26,758 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 18 time 14731 nodes 485 score cp -4 wdl 199 582 219 movesleft 90 nps 32 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:27,548 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 18 time 15518 nodes 523 score cp -4 wdl 199 583 218 movesleft 90 nps 33 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:27,558 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 18 time 15518 nodes 525 score cp -4 wdl 199 583 218 movesleft 90 nps 33 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:27,782 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 18 time 15751 nodes 527 score cp -4 wdl 199 583 218 movesleft 90 nps 32 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:27,792 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 18 time 15752 nodes 529 score cp -4 wdl 199 582 219 movesleft 90 nps 33 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:27,861 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 18 time 15834 nodes 530 score cp -4 wdl 199 583 218 movesleft 90 nps 32 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:29,441 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 18 time 17407 nodes 583 score cp -4 wdl 199 583 218 movesleft 90 nps 32 tbhits 0 pv c7c5 e2e3 b8c6 g1f3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:29,449 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove c7c5 ponder e2e3
+2026-12-08 06:08:29,460 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:08:29,462 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: -0.04
+2026-12-08 06:08:29,464 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 49.0%
+2026-12-08 06:08:29,466 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 6
+2026-12-08 06:08:29,468 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 583
+2026-12-08 06:08:29,470 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 32nps
+2026-12-08 06:08:29,472 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 2...c5 3. e3 Nc6 4. Nf3 cxd4 5. exd4 Bf5 6. c3 e6 7. Nbd2
+2026-12-08 06:08:29,616 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/c7c5?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:08:29,621 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5', 'wtime': 181060, 'btime': 165380, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:08:32,391 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3', 'wtime': 181400, 'btime': 165380, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:08:32,396 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:08:32,398 lib.lichess_bot (lichess_bot.py:939) INFO move: 3
+2026-12-08 06:08:32,403 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 181400 btime 163374 for game uKkW7yMG
+2026-12-08 06:08:32,412 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3
+2026-12-08 06:08:32,415 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 181400 btime 163374 winc 3000 binc 3000
+2026-12-08 06:08:32,417 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 5 time 1 nodes 81 score cp -4 wdl 195 590 215 movesleft 90 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:32,873 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 5 time 457 nodes 84 score cp -3 wdl 198 590 212 movesleft 90 nps 10 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:32,881 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 10 time 457 nodes 86 score cp -3 wdl 197 591 212 movesleft 90 nps 15 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:33,161 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 10 time 744 nodes 87 score cp -3 wdl 197 591 212 movesleft 90 nps 10 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:33,168 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 10 time 745 nodes 89 score cp -3 wdl 197 591 212 movesleft 90 nps 13 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:33,174 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 10 time 745 nodes 91 score cp -3 wdl 197 591 212 movesleft 90 nps 16 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:33,443 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 11 time 1027 nodes 98 score cp -2 wdl 200 588 212 movesleft 90 nps 18 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:34,141 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 12 time 1724 nodes 123 score cp -4 wdl 196 589 215 movesleft 90 nps 25 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:34,376 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 13 time 1960 nodes 130 score cp -5 wdl 195 588 217 movesleft 90 nps 26 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2
+2026-12-08 06:08:35,821 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 14 time 3404 nodes 172 score cp -4 wdl 197 587 216 movesleft 90 nps 27 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2 f8d6 f4d6
+2026-12-08 06:08:36,262 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 15 time 3845 nodes 175 score cp -4 wdl 199 585 216 movesleft 90 nps 24 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2 f8d6 f4d6
+2026-12-08 06:08:36,417 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 16 time 4000 nodes 182 score cp -4 wdl 198 586 216 movesleft 90 nps 25 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2 f8d6 f4d6
+2026-12-08 06:08:37,782 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 17 time 5366 nodes 229 score cp -5 wdl 197 584 219 movesleft 89 nps 27 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2 f8d6 f4d6
+2026-12-08 06:08:40,595 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 18 time 8178 nodes 305 score cp -3 wdl 201 584 215 movesleft 89 nps 27 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2 f8d6 f4d6 d8d6
+2026-12-08 06:08:41,881 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 19 time 9464 nodes 331 score cp -3 wdl 199 585 216 movesleft 90 nps 26 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2 f8d6 f4d6 d8d6
+2026-12-08 06:08:42,441 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 19 time 10024 nodes 339 score cp -4 wdl 198 587 215 movesleft 90 nps 25 tbhits 0 pv b8c6 e2e3 c5d4 e3d4 c8f5 c2c3 e7e6 b1d2 f8d6 f4d6 d8d6 f1b5
+2026-12-08 06:08:42,450 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove b8c6 ponder e2e3
+2026-12-08 06:08:42,470 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:08:42,473 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: -0.04
+2026-12-08 06:08:42,476 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 49.1%
+2026-12-08 06:08:42,478 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 6
+2026-12-08 06:08:42,480 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 339
+2026-12-08 06:08:42,482 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 25nps
+2026-12-08 06:08:42,484 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 3...Nc6 4. e3 cxd4 5. exd4 Bf5 6. c3 e6 7. Nbd2 Bd6 8. Bxd6 Qxd6 9. Bb5
+2026-12-08 06:08:42,630 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/b8c6?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:08:42,638 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6', 'wtime': 181400, 'btime': 158130, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:08:51,540 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4', 'wtime': 175650, 'btime': 158130, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:08:51,546 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:08:51,549 lib.lichess_bot (lichess_bot.py:939) INFO move: 4
+2026-12-08 06:08:51,553 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 175650 btime 156124 for game uKkW7yMG
+2026-12-08 06:08:51,563 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4
+2026-12-08 06:08:51,565 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 175650 btime 156124 winc 3000 binc 3000
+2026-12-08 06:08:52,262 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 8 time 694 nodes 33 score cp -1 wdl 183 625 192 movesleft 92 tbhits 0 pv g8f6 d4c5 e7e6 e2e3 f8c5 b1c3 e8g8 f1d3 d5c4
+2026-12-08 06:08:52,270 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 9 seldepth 11 time 697 nodes 35 score cp -2 wdl 183 625 192 movesleft 92 nps 1000 tbhits 0 pv g8f6 d4c5 e7e6 e2e3 f8c5 b1c3 e8g8 f1d3 d5c4
+2026-12-08 06:08:52,276 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 11 time 706 nodes 36 score cp -2 wdl 183 625 192 movesleft 92 nps 363 tbhits 0 pv g8f6 d4c5 e7e6 e2e3 f8c5 b1c3 e8g8 f1d3 d5c4
+2026-12-08 06:08:52,954 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 12 time 1383 nodes 39 score cp -2 wdl 182 625 193 movesleft 92 nps 10 tbhits 0 pv g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5
+2026-12-08 06:08:53,626 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 13 time 2056 nodes 45 score cp -2 wdl 180 628 192 movesleft 92 nps 9 tbhits 0 pv g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4
+2026-12-08 06:08:54,126 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 7 seldepth 13 time 2556 nodes 48 score cp -2 wdl 179 630 191 movesleft 92 nps 8 tbhits 0 pv g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4
+2026-12-08 06:08:54,874 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 7 seldepth 14 time 3306 nodes 59 score cp -2 wdl 182 626 192 movesleft 92 nps 10 tbhits 0 pv g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2
+2026-12-08 06:08:55,103 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 15 time 3535 nodes 64 score cp -3 wdl 179 626 195 movesleft 92 nps 11 tbhits 0 pv g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3
+2026-12-08 06:08:55,114 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 7 seldepth 15 time 3536 nodes 66 score cp -3 wdl 179 626 195 movesleft 92 nps 11 tbhits 0 pv g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3
+2026-12-08 06:08:55,346 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 16 time 3778 nodes 67 score cp -3 wdl 179 627 194 movesleft 92 nps 11 tbhits 0 pv g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1
+2026-12-08 06:08:55,446 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 7 seldepth 16 time 3879 nodes 72 score cp -4 wdl 177 626 197 movesleft 92 nps 12 tbhits 0 pv g8f6 d4c5 e7e6 e2e3 f8c5 b1c3 e8g8 f1d3 d5c4 d3c4
+2026-12-08 06:08:56,904 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 7 seldepth 17 time 5337 nodes 87 score cp -4 wdl 180 621 199 movesleft 91 nps 11 tbhits 0 pv g8f6 d4c5 e7e6 e2e3 f8c5 b1c3 e8g8 f1e2 d5c4 e2c4
+2026-12-08 06:08:57,082 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 18 time 5515 nodes 90 score cp -4 wdl 180 618 202 movesleft 91 nps 12 tbhits 0 pv g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3a5 a2a3
+2026-12-08 06:08:57,447 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 19 time 5879 nodes 98 score cp -5 wdl 178 619 203 movesleft 91 nps 12 tbhits 0 pv g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3a5 a2a3 b4a3
+2026-12-08 06:08:58,285 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 19 time 6718 nodes 121 score cp -4 wdl 181 619 200 movesleft 92 nps 14 tbhits 0 pv g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3a5 a2a3 b4a3
+2026-12-08 06:08:58,298 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove g8f6 ponder b1c3
+2026-12-08 06:08:58,316 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:08:58,318 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: -0.04
+2026-12-08 06:08:58,320 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 49.0%
+2026-12-08 06:08:58,321 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 8
+2026-12-08 06:08:58,323 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 121
+2026-12-08 06:08:58,325 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 14nps
+2026-12-08 06:08:58,328 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 4...Nf6 5. Nc3 cxd4 6. Nxd4 Qb6 7. Nxc6 bxc6 8. cxd5 Qxb2 9. Rc1 e5 10. Bxe5 Bb4 11. Rc2 Qa3 12. Qc1 Qa5 13. a3 Bxa3
+2026-12-08 06:08:58,468 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/g8f6?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:08:58,479 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6', 'wtime': 175650, 'btime': 154160, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:09:00,340 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3', 'wtime': 176900, 'btime': 154160, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:09:00,346 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:09:00,349 lib.lichess_bot (lichess_bot.py:939) INFO move: 5
+2026-12-08 06:09:00,353 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 176900 btime 152154 for game uKkW7yMG
+2026-12-08 06:09:00,363 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3
+2026-12-08 06:09:00,365 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 176900 btime 152154 winc 3000 binc 3000
+2026-12-08 06:09:00,370 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 11 time 3 nodes 43 score cp -9 wdl 167 624 209 movesleft 90 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3a5 a2a3 b4a3
+2026-12-08 06:09:00,381 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 8 seldepth 14 time 3 nodes 45 score cp -8 wdl 168 625 207 movesleft 90 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3a5 a2a3 b4a3
+2026-12-08 06:09:00,951 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 10 seldepth 17 time 584 nodes 46 score cp -8 wdl 168 626 206 movesleft 90 nps 8 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5
+2026-12-08 06:09:01,071 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 18 time 704 nodes 49 score cp -6 wdl 171 627 202 movesleft 90 nps 11 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4
+2026-12-08 06:09:01,177 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 12 seldepth 19 time 810 nodes 51 score cp -7 wdl 169 631 200 movesleft 91 nps 12 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6
+2026-12-08 06:09:01,272 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 19 time 906 nodes 54 score cp -6 wdl 169 633 198 movesleft 91 nps 14 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6
+2026-12-08 06:09:02,231 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 10 seldepth 19 time 1864 nodes 70 score cp -5 wdl 172 630 198 movesleft 91 nps 15 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6
+2026-12-08 06:09:02,243 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 19 time 1865 nodes 72 score cp -5 wdl 174 628 198 movesleft 90 nps 16 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6
+2026-12-08 06:09:02,628 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 20 time 2261 nodes 86 score cp 0 wdl 187 622 191 movesleft 90 nps 19 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4
+2026-12-08 06:09:03,177 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 10 seldepth 20 time 2810 nodes 104 score cp -2 wdl 187 613 200 movesleft 89 nps 22 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4
+2026-12-08 06:09:04,400 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 20 time 4033 nodes 118 score cp -3 wdl 193 601 206 movesleft 88 nps 19 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4
+2026-12-08 06:09:05,068 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 21 time 4700 nodes 135 score cp -1 wdl 195 602 203 movesleft 88 nps 20 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:05,683 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 21 time 5316 nodes 149 score cp -2 wdl 194 602 204 movesleft 88 nps 20 tbhits 0 pv c5d4 f3d4 d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:05,703 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove c5d4 ponder f3d4
+2026-12-08 06:09:05,719 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:09:05,721 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: -0.02
+2026-12-08 06:09:05,723 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 49.5%
+2026-12-08 06:09:05,725 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 11
+2026-12-08 06:09:05,727 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 149
+2026-12-08 06:09:05,729 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 20nps
+2026-12-08 06:09:05,732 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 5...cxd4 6. Nxd4 Qb6 7. Nxc6 bxc6 8. cxd5 Qxb2 9. Rc1 e5 10. Bxe5 Bb4 11. Rc2 Qa3 12. Qc1 Qxc1+ 13. Rxc1 Nxd5 14. e4 f6 15. Bd4 c5
+2026-12-08 06:09:05,875 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/c5d4?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:09:05,882 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4', 'wtime': 176900, 'btime': 151620, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:09:08,223 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4', 'wtime': 177670, 'btime': 151620, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:09:08,231 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:09:08,233 lib.lichess_bot (lichess_bot.py:939) INFO move: 6
+2026-12-08 06:09:08,237 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 177670 btime 149614 for game uKkW7yMG
+2026-12-08 06:09:08,247 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4
+2026-12-08 06:09:08,250 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 177670 btime 149614 winc 3000 binc 3000
+2026-12-08 06:09:08,354 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 6 time 103 nodes 133 score cp 1 wdl 191 627 182 movesleft 89 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:08,534 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 7 time 282 nodes 134 score cp 0 wdl 189 625 186 movesleft 89 nps 11 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:08,545 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 7 seldepth 11 time 283 nodes 136 score cp 0 wdl 189 625 186 movesleft 89 nps 22 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:08,555 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 10 seldepth 18 time 283 nodes 138 score cp 0 wdl 188 627 185 movesleft 89 nps 33 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:08,856 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 18 time 605 nodes 142 score cp 1 wdl 189 629 182 movesleft 89 nps 19 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:09,189 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 12 seldepth 18 time 937 nodes 151 score cp 1 wdl 190 628 182 movesleft 89 nps 22 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:09,236 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 18 time 985 nodes 154 score cp 1 wdl 190 626 184 movesleft 89 nps 24 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:10,193 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 19 time 1942 nodes 167 score cp 0 wdl 187 625 188 movesleft 89 nps 19 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:10,464 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 10 seldepth 19 time 2213 nodes 180 score cp 1 wdl 193 620 187 movesleft 89 nps 22 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:10,561 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 19 time 2310 nodes 181 score cp 1 wdl 192 621 187 movesleft 89 nps 22 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:10,615 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 10 seldepth 19 time 2363 nodes 182 score cp 1 wdl 193 620 187 movesleft 89 nps 22 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:10,626 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 19 time 2364 nodes 184 score cp 0 wdl 192 618 190 movesleft 89 nps 23 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5
+2026-12-08 06:09:11,417 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 20 time 3165 nodes 195 score cp 0 wdl 191 619 190 movesleft 89 nps 20 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:14,309 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 12 seldepth 20 time 6058 nodes 248 score cp 2 wdl 198 613 189 movesleft 88 nps 19 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3a5 a2a3 b4a3 c2a2 a3c1 a2a5 f6d5
+2026-12-08 06:09:14,321 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 20 time 6058 nodes 250 score cp 0 wdl 197 609 194 movesleft 88 nps 19 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3a5 a2a3 b4a3 c2a2 a3c1 a2a5 f6d5
+2026-12-08 06:09:14,332 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 12 seldepth 20 time 6059 nodes 252 score cp 0 wdl 197 609 194 movesleft 88 nps 20 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3a5 a2a3 b4a3 c2a2 a3c1 a2a5 f6d5
+2026-12-08 06:09:14,771 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 12 seldepth 20 time 6519 nodes 252 score cp 0 wdl 197 609 194 movesleft 88 nps 18 tbhits 0 pv d8b6 d4c6 b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3a5 a2a3 b4a3 c2a2 a3c1 a2a5 f6d5
+2026-12-08 06:09:14,782 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove d8b6 ponder d4c6
+2026-12-08 06:09:14,799 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:09:14,802 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 0.0
+2026-12-08 06:09:14,806 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 50.1%
+2026-12-08 06:09:14,808 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 12
+2026-12-08 06:09:14,811 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 252
+2026-12-08 06:09:14,814 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 18nps
+2026-12-08 06:09:14,815 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 6...Qb6 7. Nxc6 bxc6 8. cxd5 Qxb2 9. Rc1 e5 10. Bxe5 Bb4 11. Rc2 Qa3 12. Qc1 Qa5 13. a3 Bxa3 14. Ra2 Bxc1 15. Rxa5 Nxd5
+2026-12-08 06:09:14,961 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/d8b6?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:09:14,969 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6', 'wtime': 177670, 'btime': 147880, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:09:22,780 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6', 'wtime': 172970, 'btime': 147880, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:09:22,788 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:09:22,790 lib.lichess_bot (lichess_bot.py:939) INFO move: 7
+2026-12-08 06:09:22,795 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 172970 btime 145874 for game uKkW7yMG
+2026-12-08 06:09:22,805 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6
+2026-12-08 06:09:22,807 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 172970 btime 145874 winc 3000 binc 3000
+2026-12-08 06:09:22,812 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 9 time 3 nodes 153 score cp 0 wdl 192 616 192 movesleft 87 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:22,824 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 10 seldepth 16 time 3 nodes 155 score cp 0 wdl 193 617 190 movesleft 87 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:23,246 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 16 time 437 nodes 159 score cp 0 wdl 191 616 193 movesleft 87 nps 18 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:23,567 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 18 time 758 nodes 165 score cp 0 wdl 193 616 191 movesleft 87 nps 18 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:24,092 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 12 seldepth 18 time 1283 nodes 167 score cp 0 wdl 192 616 192 movesleft 87 nps 12 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:24,105 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 18 time 1284 nodes 169 score cp 0 wdl 194 614 192 movesleft 87 nps 14 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:24,319 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 12 seldepth 18 time 1510 nodes 171 score cp 0 wdl 195 614 191 movesleft 87 nps 13 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:24,537 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 18 time 1722 nodes 176 score cp 1 wdl 197 613 190 movesleft 87 nps 14 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:24,549 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 12 seldepth 18 time 1723 nodes 178 score cp 1 wdl 197 614 189 movesleft 87 nps 15 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:24,560 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 18 time 1724 nodes 180 score cp 1 wdl 198 613 189 movesleft 87 nps 16 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:27,222 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 11 seldepth 18 time 4413 nodes 224 score cp 0 wdl 196 607 197 movesleft 86 nps 16 tbhits 0 pv b7c6 c4d5 b6b2 a1c1 e7e5 f4e5 f8b4 c1c2 b2a3 d1c1 a3c1 c2c1 f6d5 e2e4 f7f6 e5d4 c6c5 d4c5
+2026-12-08 06:09:27,234 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove b7c6 ponder c4d5
+2026-12-08 06:09:27,251 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:09:27,254 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 0.0
+2026-12-08 06:09:27,256 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 50.0%
+2026-12-08 06:09:27,258 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 11
+2026-12-08 06:09:27,260 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 224
+2026-12-08 06:09:27,262 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 16nps
+2026-12-08 06:09:27,264 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 7...bxc6 8. cxd5 Qxb2 9. Rc1 e5 10. Bxe5 Bb4 11. Rc2 Qa3 12. Qc1 Qxc1+ 13. Rxc1 Nxd5 14. e4 f6 15. Bd4 c5 16. Bxc5
+2026-12-08 06:09:27,409 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/b7c6?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:09:27,415 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6', 'wtime': 172970, 'btime': 146240, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:09:41,312 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3', 'wtime': 162190, 'btime': 146240, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:09:41,321 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:09:41,323 lib.lichess_bot (lichess_bot.py:939) INFO move: 8
+2026-12-08 06:09:41,328 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 162190 btime 144233 for game uKkW7yMG
+2026-12-08 06:09:41,338 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3
+2026-12-08 06:09:41,340 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 162190 btime 144233 winc 3000 binc 3000
+2026-12-08 06:09:41,445 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 5 time 103 nodes 5 score cp 100 wdl 502 405 93 movesleft 74 tbhits 0 pv d5d4 b3b6 a7b6 c3d1 f6d7
+2026-12-08 06:09:42,061 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 6 time 717 nodes 6 score cp 114 wdl 539 379 82 movesleft 73 nps 3 tbhits 0 pv d5d4 b3b6 a7b6 c3d1 f6d7 g2g3
+2026-12-08 06:09:42,068 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 6 time 717 nodes 8 score cp 99 wdl 498 394 108 movesleft 73 nps 6 tbhits 0 pv d5d4 b3b6 a7b6 c3d1 f6d7 g2g3
+2026-12-08 06:09:43,220 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 7 time 1875 nodes 20 score cp 73 wdl 434 416 150 movesleft 74 nps 9 tbhits 0 pv d5d4 c3a4 b6a5 f4d2 a5c7 e2e3 a8b8
+2026-12-08 06:09:43,878 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 8 time 2536 nodes 24 score cp 74 wdl 437 409 154 movesleft 73 nps 8 tbhits 0 pv d5d4 c3a4 b6a5 f4d2 a5c7 e2e3 a8b8 b3c2
+2026-12-08 06:09:44,524 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 9 time 3182 nodes 30 score cp 62 wdl 409 425 166 movesleft 74 nps 8 tbhits 0 pv d5d4 c3a4 b6a5 f4d2 a5c7 e2e3 a8b8 b3c2 d4e3
+2026-12-08 06:09:45,013 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 9 time 3671 nodes 35 score cp 62 wdl 406 428 166 movesleft 74 nps 8 tbhits 0 pv d5d4 c3a4 b6a5 f4d2 a5c7 e2e3 a8b8 b3c2 d4e3
+2026-12-08 06:09:46,158 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 10 time 4816 nodes 59 score cp 51 wdl 383 431 186 movesleft 74 nps 11 tbhits 0 pv d5d4 c3a4 b6a5 f4d2 a5c7 e2e3 a8b8 b3c2 d4e3 d2e3
+2026-12-08 06:09:46,469 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 10 time 5127 nodes 72 score cp 56 wdl 394 428 178 movesleft 74 nps 13 tbhits 0 pv d5d4 c3a4 b6a5 f4d2 a5c7 e2e3 f6e4 e3d4 e4d2 e1d2
+2026-12-08 06:09:47,225 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 10 time 5884 nodes 76 score cp 58 wdl 401 424 175 movesleft 74 nps 12 tbhits 0 pv d5d4 c3a4 b6a5 f4d2 a5c7 e2e3 f6e4 e3d4 e4d2 e1d2
+2026-12-08 06:09:47,235 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 10 time 5884 nodes 78 score cp 56 wdl 396 426 178 movesleft 74 nps 12 tbhits 0 pv d5d4 c3a4 b6a5 f4d2 a5c7 e2e3 f6e4 e3d4 e4d2 e1d2
+2026-12-08 06:09:47,895 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 11 time 6553 nodes 84 score cp 57 wdl 396 429 175 movesleft 74 nps 12 tbhits 0 pv d5d4 c3a4 b6a5 f4d2 a5c7 e2e3 f6e4 e3d4 e4d2 e1d2 g7g6
+2026-12-08 06:09:48,849 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 11 time 7507 nodes 106 score cp 57 wdl 397 426 177 movesleft 74 nps 13 tbhits 0 pv d5d4 c3a4 b6a5 f4d2 a5c7 e2e3 f6e4 e3d4 e4d2 e1d2 g7g6
+2026-12-08 06:09:48,865 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove d5d4 ponder c3a4
+2026-12-08 06:09:48,876 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:09:48,878 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 0.57
+2026-12-08 06:09:48,880 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 61.0%
+2026-12-08 06:09:48,882 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 6
+2026-12-08 06:09:48,884 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 106
+2026-12-08 06:09:48,886 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 13nps
+2026-12-08 06:09:48,888 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 8...d4 9. Na4 Qa5+ 10. Bd2 Qc7 11. e3 Ne4 12. exd4 Nxd2 13. Kxd2 g6
+2026-12-08 06:09:49,028 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/d5d4?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:09:49,035 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4', 'wtime': 162190, 'btime': 141520, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:10:04,590 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6', 'wtime': 149740, 'btime': 141520, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:10:04,600 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:10:04,602 lib.lichess_bot (lichess_bot.py:939) INFO move: 9
+2026-12-08 06:10:04,607 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 149740 btime 139514 for game uKkW7yMG
+2026-12-08 06:10:04,616 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6
+2026-12-08 06:10:04,620 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 149740 btime 139514 winc 3000 binc 3000
+2026-12-08 06:10:04,624 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 6 time 3 nodes 16 score cp 146 wdl 632 313 55 movesleft 68 tbhits 0 pv a7b6 c3b1 f6d7 g2g3 e7e5 f4c1 d7c5
+2026-12-08 06:10:05,374 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 7 time 750 nodes 17 score cp 150 wdl 640 306 54 movesleft 68 nps 4 tbhits 0 pv a7b6 c3b1 f6d7 g2g3 e7e5 f4c1 d7c5
+2026-12-08 06:10:05,428 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 8 time 806 nodes 18 score cp 153 wdl 649 298 53 movesleft 68 nps 4 tbhits 0 pv a7b6 c3b1 f6d7 g2g3 e7e5 f4c1 d7c5 b1d2
+2026-12-08 06:10:06,826 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 9 time 2201 nodes 33 score cp 166 wdl 677 275 48 movesleft 66 nps 8 tbhits 0 pv a7b6 c3b1 f6d7 g2g3 e7e5 f4c1 d7c5 b1d2
+2026-12-08 06:10:08,191 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 10 time 3569 nodes 67 score cp 154 wdl 649 296 55 movesleft 67 nps 14 tbhits 0 pv a7b6 c3b1 f6d7 g2g4 e7e5 f4g3 h7h5 g4h5 f7f5 f1g2
+2026-12-08 06:10:09,772 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 11 time 5151 nodes 98 score cp 148 wdl 633 308 59 movesleft 68 nps 16 tbhits 0 pv a7b6 c3b1 f6d7 g2g3 e7e5 f4c1 d7c5 b1d2 f7f5 f1g2 e5e4
+2026-12-08 06:10:10,549 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 11 time 5927 nodes 114 score cp 149 wdl 635 306 59 movesleft 68 nps 16 tbhits 0 pv a7b6 c3b1 f6d7 g2g3 e7e5 f4c1 f7f5 f1g2 e5e4 e1g1 f8e7
+2026-12-08 06:10:10,563 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove a7b6 ponder c3b1
+2026-12-08 06:10:10,574 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:10:10,576 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 1.49
+2026-12-08 06:10:10,578 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 78.8%
+2026-12-08 06:10:10,580 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 6
+2026-12-08 06:10:10,582 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 114
+2026-12-08 06:10:10,584 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 16nps
+2026-12-08 06:10:10,586 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 9...axb6 10. Nb1 Nd7 11. g3 e5 12. Bc1 f5 13. Bg2 e4 14. O-O Be7
+2026-12-08 06:10:10,730 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/a7b6?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:10:10,735 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6', 'wtime': 149740, 'btime': 138370, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:10:21,298 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1', 'wtime': 142300, 'btime': 138370, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:10:21,308 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:10:21,311 lib.lichess_bot (lichess_bot.py:939) INFO move: 10
+2026-12-08 06:10:21,315 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 142300 btime 136363 for game uKkW7yMG
+2026-12-08 06:10:21,327 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1
+2026-12-08 06:10:21,329 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 142300 btime 136363 winc 3000 binc 3000
+2026-12-08 06:10:21,545 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'correspondence_ping'}
+2026-12-08 06:10:21,562 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 5 time 231 nodes 85 score cp 151 wdl 640 304 56 movesleft 67 tbhits 0 pv f6d7 g2g3 e7e5 f4c1 f7f5 f1g2 e5e4 e1g1 f8e7
+2026-12-08 06:10:21,565 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 8 time 231 nodes 87 score cp 153 wdl 645 299 56 movesleft 66 tbhits 0 pv f6d7 g2g4 e7e5 f4g3 h7h5 g4h5 f7f5 f1g2
+2026-12-08 06:10:21,567 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 8 time 231 nodes 89 score cp 152 wdl 641 301 58 movesleft 66 tbhits 0 pv f6d7 g2g4 e7e5 f4g3 h7h5 g4h5 f7f5 f1g2
+2026-12-08 06:10:21,677 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 8 time 346 nodes 92 score cp 150 wdl 638 304 58 movesleft 67 nps 69 tbhits 0 pv f6d7 g2g3 e7e5 f4c1 d7c5 b1d2 f7f5 f1g2 e5e4
+2026-12-08 06:10:21,929 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 8 time 598 nodes 96 score cp 149 wdl 636 306 58 movesleft 67 nps 32 tbhits 0 pv f6d7 g2g3 e7e5 f4c1 f7f5 f1g2 e5e4 e1g1 f8e7
+2026-12-08 06:10:23,033 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 9 time 1701 nodes 122 score cp 157 wdl 656 290 54 movesleft 66 nps 25 tbhits 0 pv f6d7 g2g3 e7e5 f4c1 f7f5 f1g2 e5e4 e1g1 f8e7
+2026-12-08 06:10:24,444 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 5 seldepth 10 time 3113 nodes 168 score cp 153 wdl 648 298 54 movesleft 66 nps 29 tbhits 0 pv f6d7 g2g3 e7e5 f4c1 d7c5 b1d2 f7f5 f1g2 e5e4 b2b4
+2026-12-08 06:10:24,452 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 10 time 3113 nodes 172 score cp 154 wdl 650 296 54 movesleft 66 nps 30 tbhits 0 pv f6d7 g2g3 e7e5 f4c1 f7f5 f1g2 e5e4 e1g1 f8e7
+2026-12-08 06:10:26,844 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 6 seldepth 10 time 5513 nodes 224 score cp 157 wdl 656 292 52 movesleft 66 nps 26 tbhits 0 pv f6d7 g2g3 e7e5 f4c1 f7f5 f1g2 e5e4 e1g1 f8e7
+2026-12-08 06:10:26,852 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove f6d7 ponder g2g3
+2026-12-08 06:10:26,863 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:10:26,865 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 1.57
+2026-12-08 06:10:26,868 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 80.2%
+2026-12-08 06:10:26,870 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 6
+2026-12-08 06:10:26,874 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 224
+2026-12-08 06:10:26,879 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 26nps
+2026-12-08 06:10:26,881 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 10...Nd7 11. g3 e5 12. Bc1 f5 13. Bg2 e4 14. O-O Be7
+2026-12-08 06:10:27,032 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/f6d7?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:10:27,039 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7', 'wtime': 142300, 'btime': 135630, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:10:29,282 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5', 'wtime': 143170, 'btime': 135630, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:10:29,293 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:10:29,295 lib.lichess_bot (lichess_bot.py:939) INFO move: 11
+2026-12-08 06:10:29,299 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 143170 btime 133625 for game uKkW7yMG
+2026-12-08 06:10:29,310 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5
+2026-12-08 06:10:29,313 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 143170 btime 133625 winc 3000 binc 3000
+2026-12-08 06:10:30,121 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 1 seldepth 2 time 804 nodes 2 score cp 4118 wdl 996 3 1 movesleft 31 nps 2 tbhits 0 pv d7e5 b1d2
+2026-12-08 06:10:30,521 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 3 time 1204 nodes 3 score cp 3615 wdl 996 3 1 movesleft 34 nps 2 tbhits 0 pv d7e5 b1d2 g7g5
+2026-12-08 06:10:30,633 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 4 time 1318 nodes 4 score cp 3565 wdl 996 3 1 movesleft 33 nps 3 tbhits 0 pv d7e5 b1d2 g7g5 g2g3
+2026-12-08 06:10:30,734 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 1419 nodes 5 score cp 2913 wdl 994 4 2 movesleft 34 nps 3 tbhits 0 pv d7e5 b1d2 g7g5 g2g3 h7h5
+2026-12-08 06:10:30,952 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 6 time 1637 nodes 11 score cp 3209 wdl 995 3 2 movesleft 34 nps 6 tbhits 0 pv d7e5 b1d2 g7g5 g2g3 h7h5 f1g2
+2026-12-08 06:10:32,859 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 6 time 3541 nodes 56 score cp 3793 wdl 996 3 1 movesleft 33 nps 16 tbhits 0 pv d7e5 b1d2 g7g5 g2g3 h7h5 f1g2
+2026-12-08 06:10:33,627 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 7 time 4305 nodes 80 score cp 3799 wdl 996 3 1 movesleft 32 nps 18 tbhits 0 pv d7e5 b1d2 g7g5 g2g3 h7h5 f1g2
+2026-12-08 06:10:35,539 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 7 time 6224 nodes 153 score cp 3752 wdl 996 3 1 movesleft 32 nps 24 tbhits 0 pv d7e5 b1d2 g7g5 g2g3 h7h5 f1g2 h5h4
+2026-12-08 06:10:35,546 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove d7e5 ponder b1d2
+2026-12-08 06:10:35,555 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:10:35,558 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 37.52
+2026-12-08 06:10:35,561 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 99.8%
+2026-12-08 06:10:35,564 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 4
+2026-12-08 06:10:35,567 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 153
+2026-12-08 06:10:35,570 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 24nps
+2026-12-08 06:10:35,577 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 11...Nxe5 12. Nd2 g5 13. g3 h5 14. Bg2 h4
+2026-12-08 06:10:35,729 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/d7e5?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:10:35,737 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5', 'wtime': 143170, 'btime': 132180, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:10:39,821 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'chatLine', 'room': 'spectator', 'username': 'lichess', 'text': 'White offers draw'}
+2026-12-08 06:10:39,824 lib.conversation (conversation.py:58) INFO *** https://lichess.org/uKkW7yMG/black [spectator] lichess: White offers draw
+2026-12-08 06:10:39,827 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5', 'wtime': 139080, 'btime': 132180, 'winc': 3000, 'binc': 3000, 'status': 'started', 'wdraw': True}
+2026-12-08 06:10:39,841 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'chatLine', 'room': 'player', 'username': 'lichess', 'text': 'White offers draw'}
+2026-12-08 06:10:39,843 lib.conversation (conversation.py:58) INFO *** https://lichess.org/uKkW7yMG/black [player] lichess: White offers draw
+2026-12-08 06:11:15,836 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5 e2e3', 'wtime': 106180, 'btime': 132180, 'winc': 3000, 'binc': 3000, 'status': 'started', 'wdraw': True}
+2026-12-08 06:11:15,848 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:11:15,850 lib.lichess_bot (lichess_bot.py:939) INFO move: 12
+2026-12-08 06:11:15,854 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 106180 btime 130174 for game uKkW7yMG
+2026-12-08 06:11:15,863 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5 e2e3
+2026-12-08 06:11:15,866 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 106180 btime 130174 winc 3000 binc 3000
+2026-12-08 06:11:15,971 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 3 time 103 nodes 13 score cp 4404 wdl 997 2 1 movesleft 32 tbhits 0 pv d4e3 f2e3 g7g6 f1e2 f8h6
+2026-12-08 06:11:16,801 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 4 time 934 nodes 15 score cp 4491 wdl 997 2 1 movesleft 31 nps 3 tbhits 0 pv d4e3 f2e3 g7g6 f1e2 f8h6
+2026-12-08 06:11:17,350 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 1483 nodes 22 score cp 4388 wdl 997 2 1 movesleft 31 nps 7 tbhits 0 pv d4e3 f2e3 g7g6 f1e2 f8h6
+2026-12-08 06:11:19,031 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 6 time 3164 nodes 52 score cp 4434 wdl 997 2 1 movesleft 31 nps 13 tbhits 0 pv d4e3 f2e3 g7g6 f1e2 f8h6
+2026-12-08 06:11:21,244 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 7 time 5376 nodes 107 score cp 4513 wdl 997 2 1 movesleft 31 nps 18 tbhits 0 pv d4e3 f2e3 g7g6 f1e2 f8h6
+2026-12-08 06:11:23,922 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 7 time 8054 nodes 181 score cp 4582 wdl 997 2 1 movesleft 30 nps 21 tbhits 0 pv d4e3 f2e3 g7g6 f1e2 f8h6 e1f2
+2026-12-08 06:11:23,935 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove d4e3 ponder f2e3
+2026-12-08 06:11:23,945 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:11:23,947 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 45.82
+2026-12-08 06:11:23,949 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 99.8%
+2026-12-08 06:11:23,951 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 3
+2026-12-08 06:11:23,953 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 181
+2026-12-08 06:11:23,956 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 21nps
+2026-12-08 06:11:23,958 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 12...dxe3 13. fxe3 g6 14. Be2 Bh6 15. Kf2
+2026-12-08 06:11:23,988 urllib3.connectionpool (connectionpool.py:295) DEBUG Resetting dropped connection: lichess.org
+2026-12-08 06:11:24,391 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/d4e3?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:11:24,395 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'chatLine', 'room': 'spectator', 'username': 'lichess', 'text': 'Black declines draw'}
+2026-12-08 06:11:24,396 lib.conversation (conversation.py:58) INFO *** https://lichess.org/uKkW7yMG/black [spectator] lichess: Black declines draw
+2026-12-08 06:11:24,397 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5 e2e3 d4e3', 'wtime': 106180, 'btime': 126620, 'winc': 3000, 'binc': 3000, 'status': 'started', 'wdraw': True}
+2026-12-08 06:11:24,410 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'chatLine', 'room': 'player', 'username': 'lichess', 'text': 'Black declines draw'}
+2026-12-08 06:11:24,412 lib.conversation (conversation.py:58) INFO *** https://lichess.org/uKkW7yMG/black [player] lichess: Black declines draw
+2026-12-08 06:11:25,854 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5 e2e3 d4e3 f2e3', 'wtime': 107830, 'btime': 126620, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:11:25,869 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:11:25,871 lib.lichess_bot (lichess_bot.py:939) INFO move: 13
+2026-12-08 06:11:25,875 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 107830 btime 124615 for game uKkW7yMG
+2026-12-08 06:11:25,884 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5 e2e3 d4e3 f2e3
+2026-12-08 06:11:25,892 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 107830 btime 124615 winc 3000 binc 3000
+2026-12-08 06:11:26,488 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 4 seldepth 4 time 595 nodes 12 score cp 4579 wdl 997 2 1 movesleft 31 tbhits 0 pv g7g6 f1e2 f8h6 e1f2
+2026-12-08 06:11:26,496 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 4 time 603 nodes 13 score cp 4579 wdl 997 2 1 movesleft 31 nps 250 tbhits 0 pv g7g6 f1e2 f8h6 e1f2
+2026-12-08 06:11:26,938 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 4 time 1045 nodes 24 score cp 4559 wdl 997 2 1 movesleft 32 nps 28 tbhits 0 pv g7g6 f1e2 f8h6 e1f2
+2026-12-08 06:11:27,098 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 4 time 1205 nodes 27 score cp 4559 wdl 997 2 1 movesleft 32 nps 26 tbhits 0 pv g7g6 f1e2 f8h6 e1f2
+2026-12-08 06:11:28,819 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 2926 nodes 78 score cp 4556 wdl 997 2 1 movesleft 31 nps 28 tbhits 0 pv g7g6 b1d2 f8h6 f1e2
+2026-12-08 06:11:32,714 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 6821 nodes 205 score cp 4564 wdl 997 2 1 movesleft 32 nps 31 tbhits 0 pv g7g6 f1e2 f8h6 e1f2 e8g8
+2026-12-08 06:11:32,721 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove g7g6 ponder f1e2
+2026-12-08 06:11:32,730 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:11:32,732 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 45.64
+2026-12-08 06:11:32,734 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 99.8%
+2026-12-08 06:11:32,736 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 3
+2026-12-08 06:11:32,738 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 205
+2026-12-08 06:11:32,740 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 31nps
+2026-12-08 06:11:32,742 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 13...g6 14. Be2 Bh6 15. Kf2 O-O
+2026-12-08 06:11:32,890 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/g7g6?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:11:32,895 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5 e2e3 d4e3 f2e3 g7g6', 'wtime': 107830, 'btime': 122580, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:11:34,921 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5 e2e3 d4e3 f2e3 g7g6 b1c3', 'wtime': 108920, 'btime': 122580, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:11:34,934 lib.lichess_bot (lichess_bot.py:938) INFO 
+2026-12-08 06:11:34,937 lib.lichess_bot (lichess_bot.py:939) INFO move: 14
+2026-12-08 06:11:34,940 lib.engine_wrapper (engine_wrapper.py:728) INFO Searching for wtime 108920 btime 120575 for game uKkW7yMG
+2026-12-08 06:11:34,950 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << position startpos moves d2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5 e2e3 d4e3 f2e3 g7g6 b1c3
+2026-12-08 06:11:34,952 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << go wtime 108920 btime 120575 winc 3000 binc 3000
+2026-12-08 06:11:35,057 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 2 time 103 nodes 4 score cp 4537 wdl 997 2 1 movesleft 30 tbhits 0 pv f8h6 f1e2 h6e3
+2026-12-08 06:11:35,636 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 3 time 682 nodes 5 score cp 4537 wdl 997 2 1 movesleft 30 nps 3 tbhits 0 pv f8h6 f1e2 h6e3
+2026-12-08 06:11:35,641 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 2 seldepth 4 time 683 nodes 7 score cp 4880 wdl 997 2 1 movesleft 29 nps 6 tbhits 0 pv f8h6 f1e2 h6e3 a2a4
+2026-12-08 06:11:36,052 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 1098 nodes 14 score cp 4965 wdl 997 2 1 movesleft 30 nps 11 tbhits 0 pv f8h6 f1e2 h6e3 a2a4 e8g8
+2026-12-08 06:11:41,065 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> info depth 3 seldepth 5 time 6104 nodes 136 score cp 4843 wdl 997 2 1 movesleft 30 nps 22 tbhits 0 pv f8h6 h2h3 h6e3 f1e2 e8g8
+2026-12-08 06:11:41,071 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> bestmove f8h6 ponder h2h3
+2026-12-08 06:11:41,081 lib.engine_wrapper (engine_wrapper.py:335) INFO Source: Engine
+2026-12-08 06:11:41,084 lib.engine_wrapper (engine_wrapper.py:335) INFO Evaluation: 48.43
+2026-12-08 06:11:41,086 lib.engine_wrapper (engine_wrapper.py:335) INFO Winrate: 99.8%
+2026-12-08 06:11:41,088 lib.engine_wrapper (engine_wrapper.py:335) INFO Depth: 3
+2026-12-08 06:11:41,090 lib.engine_wrapper (engine_wrapper.py:335) INFO Nodes: 136
+2026-12-08 06:11:41,092 lib.engine_wrapper (engine_wrapper.py:335) INFO Speed: 22nps
+2026-12-08 06:11:41,094 lib.engine_wrapper (engine_wrapper.py:335) INFO Pv: 14...Bh6 15. h3 Bxe3 16. Be2 O-O
+2026-12-08 06:11:41,236 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/move/f8h6?offeringDraw=false HTTP/1.1" 200 11
+2026-12-08 06:11:41,241 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5 e2e3 d4e3 f2e3 g7g6 b1c3 f8h6', 'wtime': 108920, 'btime': 119260, 'winc': 3000, 'binc': 3000, 'status': 'started'}
+2026-12-08 06:13:12,363 lib.lichess_bot (lichess_bot.py:947) DEBUG Game state: {'type': 'gameState', 'moves': 'd2d4 d7d5 c1f4 c7c5 g1f3 b8c6 c2c4 g8f6 b1c3 c5d4 f3d4 d8b6 d4c6 b7c6 d1b3 d5d4 b3b6 a7b6 c3b1 f6d7 f4e5 d7e5 e2e3 d4e3 f2e3 g7g6 b1c3 f8h6', 'wtime': 17810, 'btime': 119260, 'winc': 3000, 'binc': 3000, 'status': 'resign', 'winner': 'black'}
+2026-12-08 06:13:12,369 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'gameFinish', 'game': {'fullId': 'uKkW7yMGXAQ5', 'gameId': 'uKkW7yMG', 'fen': 'r1b1k2r/4pp1p/1pp3pb/4n3/2P5/2N1P3/PP4PP/R3KB1R w KQkq - 2 15', 'color': 'black', 'lastMove': 'f8h6', 'source': 'friend', 'status': {'id': 31, 'name': 'resign'}, 'variant': {'key': 'standard', 'name': 'Standard'}, 'speed': 'blitz', 'perf': 'blitz', 'rated': False, 'hasMoved': True, 'opponent': {'id': 'podisinovic', 'username': 'Podisinovic', 'rating': 1500}, 'isMyTurn': False, 'secondsLeft': 119, 'winner': 'black', 'rating': 3000, 'compat': {'bot': True, 'board': True}, 'id': 'uKkW7yMG'}}
+2026-12-08 06:13:12,378 lib.lichess_bot (lichess_bot.py:1051) INFO simplebot228 won!
+2026-12-08 06:13:12,381 lib.lichess_bot (lichess_bot.py:1062) INFO Podisinovic resigned.
+2026-12-08 06:13:12,387 lib.conversation (conversation.py:100) INFO *** https://lichess.org/uKkW7yMG/black [player] simplebot228: Good game!
+2026-12-08 06:13:12,408 urllib3.connectionpool (connectionpool.py:295) DEBUG Resetting dropped connection: lichess.org
+2026-12-08 06:13:12,942 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/chat HTTP/1.1" 200 11
+2026-12-08 06:13:12,945 lib.conversation (conversation.py:100) INFO *** https://lichess.org/uKkW7yMG/black [spectator] simplebot228: Thanks for watching!
+2026-12-08 06:13:13,072 urllib3.connectionpool (connectionpool.py:550) DEBUG https://lichess.org:443 "POST /api/bot/game/uKkW7yMG/chat HTTP/1.1" 200 11
+2026-12-08 06:13:13,077 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << isready
+2026-12-08 06:13:13,079 chess.engine (engine.py:976) DEBUG <UciProtocol (pid=3152272)>: >> readyok
+2026-12-08 06:13:13,082 chess.engine (engine.py:950) DEBUG <UciProtocol (pid=3152272)>: << quit
+2026-12-08 06:13:13,361 chess.engine (engine.py:947) DEBUG <UciProtocol (pid=3152272)>: Process exited
+2026-12-08 06:13:13,364 chess.engine (engine.py:934) DEBUG <UciProtocol (pid=3152272)>: Connection lost (exit code: 0, error: None)
+2026-12-08 06:13:13,370 lib.lichess_bot (lichess_bot.py:1024) INFO --- https://lichess.org/uKkW7yMG/black Game over
+2026-12-08 06:13:13,375 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'local_game_done', 'game': {'id': 'uKkW7yMG'}}
+2026-12-08 06:13:13,378 lib.lichess_bot (lichess_bot.py:319) INFO +++ Process Freed. Count: 0. IDs: None
+2026-12-08 06:15:21,546 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'correspondence_ping'}
+2026-12-08 06:20:21,548 lib.lichess_bot (lichess_bot.py:465) DEBUG Event: {'type': 'correspondence_ping'}
+2026-12-08 06:21:48,031 lib.lichess_bot (lichess_bot.py:93) DEBUG Received SIGINT. Terminating client.
+2026-12-08 06:21:48,029 lib.lichess_bot (lichess_bot.py:93) DEBUG Received SIGINT. Terminating client.
+2026-12-08 06:21:48,029 lib.lichess_bot (lichess_bot.py:93) DEBUG Received SIGINT. Terminating client.
+2026-12-08 06:21:48,029 lib.lichess_bot (lichess_bot.py:93) DEBUG Received SIGINT. Terminating client.
+2026-12-08 06:21:55,746 lib.lichess_bot (lichess_bot.py:1374) INFO Termination requested - stopping restart cycle

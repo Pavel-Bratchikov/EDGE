@@ -1,0 +1,7 @@
+prefix=/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/release
+includedir=${prefix}/include
+srcdir=/home/firefly/EDGE/24941/koshkin_bratchikov/lc0
+
+Name: eigen3
+Description: A C++ template library for linear algebra: vectors, matrices, and related algorithms
+Version: 3.4.0

@@ -1,0 +1,107 @@
+Build started at 2026-12-15T02:00:13.289077
+Main binary: /home/firefly/micromamba/envs/lc0-build/bin/python3.12
+Build Options: -Dbuildtype=release -Db_lto=false -Dwrap_mode=nodownload
+Python system: Linux
+The Meson build system
+Version: 1.12.1
+Source dir: /home/EDGE/24941/koshkin_bratchikov/lc0
+Build dir: /home/EDGE/24941/koshkin_bratchikov/lc0/build/release
+Build type: native build
+DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update zlib`
+Project name: lc0
+Project version: undefined
+C++ compiler for the host machine: /home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++ (gcc 13.4.0 "aarch64-conda-linux-gnu-c++ (conda-forge gcc 13.4.0-20) 13.4.0")
+C++ linker for the host machine: /home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++ ld.bfd 2.46.1
+-----------
+Detecting archiver via: `gcc-ar --version` -> 0
+stdout:
+GNU ar (GNU Binutils for Ubuntu) 2.34
+Copyright (C) 2020 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) any later version.
+This program has absolutely no warranty.
+-----------
+C++ compiler for the build machine: /home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++ (gcc 13.4.0 "aarch64-conda-linux-gnu-c++ (conda-forge gcc 13.4.0-20) 13.4.0")
+C++ linker for the build machine: /home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++ ld.bfd 2.46.1
+Build machine cpu family: aarch64
+Build machine cpu: aarch64
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Target machine cpu family: aarch64
+Target machine cpu: aarch64
+Using cached compile:
+Cached command line:  /home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpt3950k98/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpt3950k98/output.obj -c -fvisibility-inlines-hidden -fmessage-length=0 -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O3 -pipe -isystem /home/firefly/micromamba/envs/lc0-build/include -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/firefly/micromamba/envs/lc0-build/include -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -march=native 
+
+Code:
+ extern int i;
+int i;
+
+Cached compiler stdout:
+ 
+Cached compiler stderr:
+ 
+Compiler for C++ supports arguments -march=native: YES (cached)
+Using cached compile:
+Cached command line:  /home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpdd0qqnrq/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpdd0qqnrq/output.obj -c -fvisibility-inlines-hidden -fmessage-length=0 -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O3 -pipe -isystem /home/firefly/micromamba/envs/lc0-build/include -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/firefly/micromamba/envs/lc0-build/include -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -mfpu=neon 
+
+Code:
+ extern int i;
+int i;
+
+Cached compiler stdout:
+ 
+Cached compiler stderr:
+ aarch64-conda-linux-gnu-c++: error: unrecognized command-line option '-mfpu=neon'
+
+Compiler for C++ supports arguments -mfpu=neon: NO (cached)
+Using cached compile:
+Cached command line:  /home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++ /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpdd0qqnrq/testfile.cpp -o /home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/tmpdd0qqnrq/output.obj -c -fvisibility-inlines-hidden -fmessage-length=0 -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O3 -pipe -isystem /home/firefly/micromamba/envs/lc0-build/include -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/firefly/micromamba/envs/lc0-build/include -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -fpermissive -mfpu=neon 
+
+Code:
+ extern int i;
+int i;
+
+Cached compiler stdout:
+ 
+Cached compiler stderr:
+ aarch64-conda-linux-gnu-c++: error: unrecognized command-line option '-mfpu=neon'
+
+Compiler for C++ supports arguments -mfpu=neon: NO (cached)
+Program scripts/compile_proto.py found: YES (/home/EDGE/24941/koshkin_bratchikov/lc0/scripts/compile_proto.py)
+Program git found: YES (/usr/bin/git)
+Running command: /usr/bin/git rev-parse --short HEAD
+--- stdout ---
+fd41ee6
+
+--- stderr ---
+
+
+Running command: /usr/bin/git diff-index --quiet HEAD
+--- stdout ---
+
+--- stderr ---
+
+
+meson.build:89: WARNING: Cannot extract valid git short revision from dirty working directory.
+Message: Using build identifier "git.dirty".
+Configuring build_id.h using configuration
+Using cached run result:
+Code:
+ 
+        #include<stddef.h>
+        #include<stdio.h>
+        int main(void) {
+            printf("%ld\n", (long)(sizeof(void *)));
+            return 0;
+        }
+Args:
+ []
+Cached run returncode:
+ 0
+Cached run stdout:
+ 8
+
+Cached run stderr:
+ 
+
+ERROR: Unhandled python OSError. This is probably not a Meson bug, but an issue with your build environment.

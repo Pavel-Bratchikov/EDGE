@@ -1,0 +1,72 @@
+{
+  "host": {
+    "cpp": {
+      "id": "gcc",
+      "exelist": [
+        "c++"
+      ],
+      "linker_exelist": [
+        "c++"
+      ],
+      "file_suffixes": [
+        "cpp",
+        "cppm",
+        "cc",
+        "cp",
+        "cxx",
+        "c++",
+        "hh",
+        "hp",
+        "hpp",
+        "ipp",
+        "hxx",
+        "h++",
+        "ino",
+        "ixx",
+        "CPP",
+        "C",
+        "HPP",
+        "H"
+      ],
+      "default_suffix": "cpp",
+      "version": "9.4.0",
+      "full_version": "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0",
+      "linker_id": "ld.bfd"
+    }
+  },
+  "build": {
+    "cpp": {
+      "id": "gcc",
+      "exelist": [
+        "c++"
+      ],
+      "linker_exelist": [
+        "c++"
+      ],
+      "file_suffixes": [
+        "cpp",
+        "cppm",
+        "cc",
+        "cp",
+        "cxx",
+        "c++",
+        "hh",
+        "hp",
+        "hpp",
+        "ipp",
+        "hxx",
+        "h++",
+        "ino",
+        "ixx",
+        "CPP",
+        "C",
+        "HPP",
+        "H"
+      ],
+      "default_suffix": "cpp",
+      "version": "9.4.0",
+      "full_version": "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0",
+      "linker_id": "ld.bfd"
+    }
+  }
+}

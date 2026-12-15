@@ -1,0 +1,72 @@
+{
+  "host": {
+    "cpp": {
+      "id": "gcc",
+      "exelist": [
+        "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+      ],
+      "linker_exelist": [
+        "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+      ],
+      "file_suffixes": [
+        "cpp",
+        "cppm",
+        "cc",
+        "cp",
+        "cxx",
+        "c++",
+        "hh",
+        "hp",
+        "hpp",
+        "ipp",
+        "hxx",
+        "h++",
+        "ino",
+        "ixx",
+        "CPP",
+        "C",
+        "HPP",
+        "H"
+      ],
+      "default_suffix": "cpp",
+      "version": "13.4.0",
+      "full_version": "aarch64-conda-linux-gnu-c++ (conda-forge gcc 13.4.0-20) 13.4.0",
+      "linker_id": "ld.bfd"
+    }
+  },
+  "build": {
+    "cpp": {
+      "id": "gcc",
+      "exelist": [
+        "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+      ],
+      "linker_exelist": [
+        "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+      ],
+      "file_suffixes": [
+        "cpp",
+        "cppm",
+        "cc",
+        "cp",
+        "cxx",
+        "c++",
+        "hh",
+        "hp",
+        "hpp",
+        "ipp",
+        "hxx",
+        "h++",
+        "ino",
+        "ixx",
+        "CPP",
+        "C",
+        "HPP",
+        "H"
+      ],
+      "default_suffix": "cpp",
+      "version": "13.4.0",
+      "full_version": "aarch64-conda-linux-gnu-c++ (conda-forge gcc 13.4.0-20) 13.4.0",
+      "linker_id": "ld.bfd"
+    }
+  }
+}

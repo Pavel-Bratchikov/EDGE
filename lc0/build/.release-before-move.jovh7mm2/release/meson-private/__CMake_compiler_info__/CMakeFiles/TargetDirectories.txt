@@ -1,0 +1,2 @@
+/home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/__CMake_compiler_info__/CMakeFiles/rebuild_cache.dir
+/home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/__CMake_compiler_info__/CMakeFiles/edit_cache.dir

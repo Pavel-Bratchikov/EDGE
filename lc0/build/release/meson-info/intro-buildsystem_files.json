@@ -1,0 +1,10 @@
+[
+  "/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/meson.build",
+  "/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/meson_options.txt",
+  "/usr/bin/git",
+  "/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+  "/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/meson.build",
+  "/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/meson.build",
+  "/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googletest/meson.build",
+  "/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googlemock/meson.build"
+]

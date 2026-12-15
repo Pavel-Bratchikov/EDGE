@@ -1,0 +1,2907 @@
+[
+  {
+    "name": "absl_base",
+    "id": "fd72415@@absl_base@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_base.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_base.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC",
+          "-pthread"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/cycleclock.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/low_level_alloc.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/poison.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/raw_logging.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/scoped_set_env.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/spinlock.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/spinlock_wait.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/strerror.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/sysinfo.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/thread_identity.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/throw_delegate.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/internal/unscaledcycleclock.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/base/log_severity.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [
+      "threads",
+      ""
+    ],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_hash",
+    "id": "fd72415@@absl_hash@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_hash.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_hash.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/hash/internal/city.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/hash/internal/hash.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/hash/internal/low_level_hash.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_numeric",
+    "id": "fd72415@@absl_numeric@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_numeric.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_numeric.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/numeric/int128.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_profiling",
+    "id": "fd72415@@absl_profiling@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_profiling.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_profiling.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/profiling/internal/exponential_biased.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/profiling/internal/periodic_sampler.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_crc",
+    "id": "fd72415@@absl_crc@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_crc.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_crc.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/crc/crc32c.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/crc/internal/cpu_detect.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/crc/internal/crc.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/crc/internal/crc_cord_state.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/crc/internal/crc_memcpy_fallback.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/crc/internal/crc_memcpy_x86_arm_combined.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/crc/internal/crc_non_temporal_memcpy.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/crc/internal/crc_x86_arm_combined.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [
+      ""
+    ],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_strings",
+    "id": "fd72415@@absl_strings@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_strings.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_strings.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/ascii.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/charconv.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/cord.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/cord_analysis.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/cord_buffer.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/escaping.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/charconv_bigint.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/charconv_parse.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/cord_internal.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/cord_rep_btree.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/cord_rep_btree_navigator.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/cord_rep_btree_reader.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/cord_rep_consume.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/cord_rep_crc.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/cordz_functions.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/cordz_handle.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/cordz_info.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/cordz_sample_token.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/damerau_levenshtein_distance.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/escaping.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/memutil.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/ostringstream.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/pow10_helper.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/str_format/arg.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/str_format/bind.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/str_format/extension.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/str_format/float_conversion.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/str_format/output.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/str_format/parser.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/stringify_sink.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/internal/utf8.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/match.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/numbers.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/str_cat.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/str_replace.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/str_split.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/string_view.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/strings/substitute.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_debugging",
+    "id": "fd72415@@absl_debugging@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_debugging.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_debugging.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/failure_signal_handler.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/internal/address_is_readable.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/internal/decode_rust_punycode.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/internal/demangle.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/internal/demangle_rust.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/internal/elf_mem_image.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/internal/examine_stack.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/internal/stack_consumption.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/internal/vdso_support.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/leak_check.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/stacktrace.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/symbolize.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/debugging/internal/utf8_for_code_point.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [
+      ""
+    ],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_random",
+    "id": "fd72415@@absl_random@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_random.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_random.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC",
+          "-march=armv8-a+crypto"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/discrete_distribution.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/gaussian_distribution.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/internal/chi_square.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/internal/pool_urbg.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/internal/randen.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/internal/randen_detect.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/internal/randen_hwaes.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/internal/randen_round_keys.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/internal/randen_slow.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/internal/seed_material.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/seed_gen_exception.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/random/seed_sequences.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [
+      ""
+    ],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_time",
+    "id": "fd72415@@absl_time@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_time.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_time.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/civil_time.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/clock.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/duration.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/format.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/internal/cctz/src/civil_time_detail.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/internal/cctz/src/time_zone_fixed.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/internal/cctz/src/time_zone_format.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/internal/cctz/src/time_zone_if.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/internal/cctz/src/time_zone_impl.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/internal/cctz/src/time_zone_info.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/internal/cctz/src/time_zone_libc.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/internal/cctz/src/time_zone_lookup.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/internal/cctz/src/time_zone_posix.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/internal/cctz/src/zone_info_source.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/time/time.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [
+      "appleframeworks"
+    ],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_types",
+    "id": "fd72415@@absl_types@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_types.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_types.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/types/bad_any_cast.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/types/bad_optional_access.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/types/bad_variant_access.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_synchronization",
+    "id": "fd72415@@absl_synchronization@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_synchronization.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_synchronization.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/barrier.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/blocking_counter.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/internal/create_thread_identity.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/internal/futex_waiter.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/internal/graphcycles.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/internal/kernel_timeout.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/internal/per_thread_sem.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/internal/pthread_waiter.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/internal/sem_waiter.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/internal/stdcpp_waiter.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/internal/waiter_base.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/internal/win32_waiter.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/mutex.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/synchronization/notification.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_container",
+    "id": "fd72415@@absl_container@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_container.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_container.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/container/internal/hashtablez_sampler.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/container/internal/hashtablez_sampler_force_weak_definition.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/container/internal/raw_hash_set.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_flags",
+    "id": "fd72415@@absl_flags@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_flags.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_flags.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/commandlineflag.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/internal/flag.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/internal/commandlineflag.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/internal/private_handle_accessor.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/internal/program_name.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/internal/usage.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/marshalling.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/parse.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/reflection.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/usage.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/flags/usage_config.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [
+      ""
+    ],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_status",
+    "id": "fd72415@@absl_status@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_status.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_status.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/status/internal/status_internal.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/status/status.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/status/status_payload_printer.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/status/statusor.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "absl_log",
+    "id": "fd72415@@absl_log@sta",
+    "type": "static library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_log.a"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0/libabsl_log.a.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-std=c++20",
+          "-O3",
+          "-Wno-sign-compare",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/die_if_null.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/flags.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/globals.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/initialize.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/internal/check_op.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/internal/conditions.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/internal/fnmatch.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/internal/globals.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/internal/log_format.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/internal/log_message.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/internal/log_sink_set.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/internal/nullguard.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/internal/proto.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/internal/vlog_config.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/log_entry.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0/absl/log/log_sink.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "aarch64-conda-linux-gnu-ar"
+        ],
+        "parameters": [
+          "csrDT"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "abseil-cpp",
+    "dependencies": [
+      ""
+    ],
+    "depends": [],
+    "installed": false
+  },
+  {
+    "name": "lc0",
+    "id": "lc0@exe",
+    "type": "executable",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/lc0"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/lc0.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-pthread",
+          "-isystem../../subprojects/eigen-3.4.0",
+          "-isystemsubprojects/eigen-3.4.0",
+          "-isystem../../subprojects/abseil-cpp-20240722.0",
+          "-isystemsubprojects/abseil-cpp-20240722.0",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/main.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/engine_loop.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/engine.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/network_check.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/network_demux.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/network_mux.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/network_random.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/network_record.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/network_rr.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/network_trivial.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/memcache.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/network_legacy.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/onnx/adapters.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/onnx/builder.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/onnx/converter.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/xla/hlo_builder.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/xla/onnx2hlo.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/xla/print_hlo.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/xla/xla_tensor.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/params.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/search.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/stoppers/alphazero.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/stoppers/common.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/stoppers/factory.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/stoppers/legacy.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/stoppers/simple.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/stoppers/smooth.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/stoppers/stoppers.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/stoppers/timemgr.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/wrapper.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/register.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/selfplay/game.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/selfplay/loop.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/selfplay/multigame.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/selfplay/tournament.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/tools/backendbench.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/tools/benchmark.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/tools/describenet.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/tools/leela2onnx.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/tools/onnx2leela.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/histogram.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/numa.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/weights_adapter.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/network_rknn.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/instamove/instamove.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/dag_classic/node.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/dag_classic/search.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/dag_classic/wrapper.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/blas/convolution1.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/blas/fully_connected_layer.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/blas/se_unit.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/blas/network_blas.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/blas/winograd_convolution3.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/shared/activation.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/shared/winograd_filter.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/protomessage.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/chess/board.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/chess/gamestate.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/chess/position.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/chess/uciloop.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backend.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/batchsplit.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/decoder.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/encoder.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/factory.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/loader.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/register.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/shared_params.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/wrapper.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/node.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/syzygy/syzygy.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/trainingdata/reader.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/trainingdata/trainingdata.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/trainingdata/writer.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/commandline.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/configfile.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/esc_codes.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/files.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/logging.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/optionsdict.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/optionsparser.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/random.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/string.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/version.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/filesystem.posix.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/trace.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "subprojects/abseil-cpp-20240722.0/libabsl_container.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_base.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_debugging.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_strings.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_crc.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_numeric.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_profiling.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_hash.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_synchronization.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_time.a",
+          "/lib/librknnrt.so",
+          "-pthread",
+          "/usr/lib/aarch64-linux-gnu/libz.so",
+          "-latomic",
+          "-Wl,--end-group",
+          "-Wl,--end-group"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "rknnrt",
+      "threads",
+      "zlib",
+      "atomic"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": true,
+    "install_filename": [
+      "/usr/local/bin/lc0"
+    ]
+  },
+  {
+    "name": "gtest-all",
+    "id": "ce7d595@@gtest-all@sha",
+    "type": "shared library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googletest/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest/libgtest-all.so"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest/libgtest-all.so.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googletest",
+          "-fvisibility=hidden",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++14",
+          "-O3",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googletest/src/gtest-all.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-shared",
+          "-fPIC",
+          "-Wl,-soname,libgtest-all.so",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "gtest",
+    "dependencies": [],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "gtest_main",
+    "id": "ce7d595@@gtest_main@sha",
+    "type": "shared library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googletest/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest/libgtest_main.so"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest/libgtest_main.so.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googletest",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googletest",
+          "-fvisibility=hidden",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++14",
+          "-O3",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googletest/src/gtest_main.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-shared",
+          "-fPIC",
+          "-Wl,-soname,libgtest_main.so",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "gtest",
+    "dependencies": [],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "gmock-all",
+    "id": "0d8a54d@@gmock-all@sha",
+    "type": "shared library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googlemock/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googlemock/libgmock-all.so"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googlemock/libgmock-all.so.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googlemock",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googlemock",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++14",
+          "-O3",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC",
+          "-isystem../../subprojects/googletest-1.15.2/googlemock",
+          "-isystemsubprojects/googletest-1.15.2/googlemock",
+          "-isystem../../subprojects/googletest-1.15.2/googlemock/include",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googlemock/src/gmock-all.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-shared",
+          "-fPIC",
+          "-Wl,-soname,libgmock-all.so",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/../googletest",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "gtest",
+    "dependencies": [],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "gmock_main",
+    "id": "0d8a54d@@gmock_main@sha",
+    "type": "shared library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googlemock/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googlemock/libgmock_main.so"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googlemock/libgmock_main.so.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/googletest-1.15.2/googlemock",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googlemock",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++14",
+          "-O3",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC",
+          "-isystem../../subprojects/googletest-1.15.2/googlemock",
+          "-isystemsubprojects/googletest-1.15.2/googlemock",
+          "-isystem../../subprojects/googletest-1.15.2/googlemock/include",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/subprojects/googletest-1.15.2/googlemock/src/gmock_main.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-shared",
+          "-fPIC",
+          "-Wl,-soname,libgmock_main.so",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/../googletest:$ORIGIN/",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so",
+          "subprojects/googletest-1.15.2/googlemock/libgmock-all.so",
+          "-Wl,--end-group",
+          "-Wl,--end-group"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": "gtest",
+    "dependencies": [],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "lc0_lib",
+    "id": "lc0_lib@sha",
+    "type": "shared library",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/liblc0_lib.so"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/liblc0_lib.so.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/subprojects/abseil-cpp-20240722.0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/subprojects/abseil-cpp-20240722.0",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-fPIC",
+          "-pthread",
+          "-isystem../../subprojects/eigen-3.4.0",
+          "-isystemsubprojects/eigen-3.4.0",
+          "-isystem../../subprojects/abseil-cpp-20240722.0",
+          "-isystemsubprojects/abseil-cpp-20240722.0",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/protomessage.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/chess/board.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/chess/gamestate.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/chess/position.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/chess/uciloop.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backend.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/batchsplit.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/decoder.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/encoder.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/factory.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/loader.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/register.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/shared_params.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/wrapper.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/search/classic/node.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/syzygy/syzygy.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/trainingdata/reader.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/trainingdata/trainingdata.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/trainingdata/writer.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/commandline.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/configfile.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/esc_codes.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/files.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/logging.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/optionsdict.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/optionsparser.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/random.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/string.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/version.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/filesystem.posix.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/trace.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-shared",
+          "-fPIC",
+          "-Wl,-soname,liblc0_lib.so",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "subprojects/abseil-cpp-20240722.0/libabsl_container.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_base.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_debugging.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_strings.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_crc.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_numeric.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_profiling.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_hash.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_synchronization.a",
+          "subprojects/abseil-cpp-20240722.0/libabsl_time.a",
+          "/lib/librknnrt.so",
+          "-pthread",
+          "/usr/lib/aarch64-linux-gnu/libz.so",
+          "-latomic",
+          "-Wl,--end-group",
+          "-Wl,--end-group"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "rknnrt",
+      "threads",
+      "zlib",
+      "atomic"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "chessboard_test",
+    "id": "chessboard_test@exe",
+    "type": "executable",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/chessboard_test"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/chessboard_test.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-pthread",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/chess/board_test.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/:$ORIGIN/subprojects/googletest-1.15.2/googletest:/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "liblc0_lib.so",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so",
+          "-Wl,--end-group",
+          "-Wl,--end-group",
+          "-pthread"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "threads"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "fp16_test",
+    "id": "fp16_test@exe",
+    "type": "executable",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/fp16_test"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/fp16_test.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-pthread",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/fp16_utils_test.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/:$ORIGIN/subprojects/googletest-1.15.2/googletest:/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "liblc0_lib.so",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so",
+          "-Wl,--end-group",
+          "-Wl,--end-group",
+          "-pthread"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "threads"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "hashcat_test",
+    "id": "hashcat_test@exe",
+    "type": "executable",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/hashcat_test"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/hashcat_test.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-pthread",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/hashcat_test.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/:$ORIGIN/subprojects/googletest-1.15.2/googletest:/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "liblc0_lib.so",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so",
+          "-Wl,--end-group",
+          "-Wl,--end-group",
+          "-pthread"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "threads"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "position_test",
+    "id": "position_test@exe",
+    "type": "executable",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/position_test"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/position_test.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-pthread",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/chess/position_test.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/:$ORIGIN/subprojects/googletest-1.15.2/googletest:/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "liblc0_lib.so",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so",
+          "-Wl,--end-group",
+          "-Wl,--end-group",
+          "-pthread"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "threads"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "optionsparser_test",
+    "id": "optionsparser_test@exe",
+    "type": "executable",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/optionsparser_test"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/optionsparser_test.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-pthread",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/optionsparser_test.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/:$ORIGIN/subprojects/googletest-1.15.2/googletest:/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "liblc0_lib.so",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so",
+          "-Wl,--end-group",
+          "-Wl,--end-group",
+          "-pthread"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "threads"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "syzygy_test",
+    "id": "syzygy_test@exe",
+    "type": "executable",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/syzygy_test"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/syzygy_test.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-pthread",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/syzygy/syzygy_test.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/:$ORIGIN/subprojects/googletest-1.15.2/googletest:/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "liblc0_lib.so",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so",
+          "-Wl,--end-group",
+          "-Wl,--end-group",
+          "-pthread"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "threads"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "encoder_test",
+    "id": "encoder_test@exe",
+    "type": "executable",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/encoder_test"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/encoder_test.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-pthread",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/encoder_test.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/protomessage.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/:$ORIGIN/subprojects/googletest-1.15.2/googletest:/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "liblc0_lib.so",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so",
+          "-Wl,--end-group",
+          "-Wl,--end-group",
+          "-pthread"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "threads"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "network_demux_test",
+    "id": "network_demux_test@exe",
+    "type": "executable",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/network_demux_test"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/network_demux_test.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-pthread",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/network_demux_test.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/backends/network_demux.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/protomessage.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/:$ORIGIN/subprojects/googletest-1.15.2/googletest:/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "liblc0_lib.so",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so",
+          "-Wl,--end-group",
+          "-Wl,--end-group",
+          "-pthread"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "threads"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  },
+  {
+    "name": "engine_test",
+    "id": "engine_test@exe",
+    "type": "executable",
+    "defined_in": "/home/firefly/koshkin_bratchikov/lc0/meson.build",
+    "filename": [
+      "/home/firefly/koshkin_bratchikov/lc0/build/release/engine_test"
+    ],
+    "build_by_default": true,
+    "target_sources": [
+      {
+        "language": "cpp",
+        "machine": "host",
+        "compiler": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release/engine_test.p",
+          "-I/home/firefly/koshkin_bratchikov/lc0/build/release",
+          "-I/home/firefly/koshkin_bratchikov/lc0",
+          "-I/home/firefly/koshkin_bratchikov/lc0/src",
+          "-fdiagnostics-color=always",
+          "-D_FILE_OFFSET_BITS=64",
+          "-Wall",
+          "-Winvalid-pch",
+          "-Wextra",
+          "-Wpedantic",
+          "-std=c++20",
+          "-O3",
+          "-march=native",
+          "-DHAS_FLOAT16",
+          "-DNO_PEXT",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-pthread",
+          "-isystem../../subprojects/googletest-1.15.2/googlemock",
+          "-isystemsubprojects/googletest-1.15.2/googlemock",
+          "-isystem../../subprojects/googletest-1.15.2/googlemock/include",
+          "-isystem../../subprojects/googletest-1.15.2/googletest",
+          "-isystemsubprojects/googletest-1.15.2/googletest",
+          "-isystem../../subprojects/googletest-1.15.2/googletest/include",
+          "-isystem../../third_party"
+        ],
+        "sources": [
+          "/home/firefly/koshkin_bratchikov/lc0/src/engine_test.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/engine.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/neural/memcache.cc",
+          "/home/firefly/koshkin_bratchikov/lc0/src/utils/protomessage.cc"
+        ],
+        "generated_sources": [],
+        "unity_sources": []
+      },
+      {
+        "linker": [
+          "/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++"
+        ],
+        "parameters": [
+          "-L/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,--as-needed",
+          "-Wl,--no-undefined",
+          "-Wl,-O1",
+          "-Wl,-O2",
+          "-Wl,--sort-common",
+          "-Wl,--as-needed",
+          "-Wl,-z,relro",
+          "-Wl,-z,now",
+          "-Wl,--allow-shlib-undefined",
+          "-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib",
+          "-fvisibility-inlines-hidden",
+          "-fmessage-length=0",
+          "-ftree-vectorize",
+          "-fPIC",
+          "-fstack-protector-strong",
+          "-fno-plt",
+          "-O3",
+          "-pipe",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-DNDEBUG",
+          "-D_FORTIFY_SOURCE=2",
+          "-O2",
+          "-isystem",
+          "/home/firefly/micromamba/envs/lc0-build/include",
+          "-Wl,-rpath,$ORIGIN/:$ORIGIN/subprojects/googletest-1.15.2/googletest:$ORIGIN/subprojects/googletest-1.15.2/googlemock:/lib:/usr/lib/aarch64-linux-gnu",
+          "-Wl,--start-group",
+          "-Wl,--start-group",
+          "liblc0_lib.so",
+          "subprojects/googletest-1.15.2/googletest/libgtest-all.so",
+          "subprojects/googletest-1.15.2/googlemock/libgmock-all.so",
+          "-Wl,--end-group",
+          "-Wl,--end-group",
+          "-pthread"
+        ]
+      }
+    ],
+    "extra_files": [],
+    "subproject": null,
+    "dependencies": [
+      "threads"
+    ],
+    "depends": [],
+    "win_subsystem": "console",
+    "installed": false
+  }
+]

@@ -1,0 +1,10 @@
+[options]
+buildtype = release
+wrap_mode = default
+prefix = /usr/local
+b_lto = false
+cpp_args = ['-fvisibility-inlines-hidden', '-fmessage-length=0', '-ftree-vectorize', '-fPIC', '-fstack-protector-strong', '-fno-plt', '-O3', '-pipe', '-isystem', '/home/firefly/micromamba/envs/lc0-build/include', '-DNDEBUG', '-D_FORTIFY_SOURCE=2', '-O2', '-isystem', '/home/firefly/micromamba/envs/lc0-build/include']
+cpp_link_args = ['-Wl,-O2', '-Wl,--sort-common', '-Wl,--as-needed', '-Wl,-z,relro', '-Wl,-z,now', '-Wl,--allow-shlib-undefined', '-Wl,-rpath,/home/firefly/micromamba/envs/lc0-build/lib', '-Wl,-rpath-link,/home/firefly/micromamba/envs/lc0-build/lib', '-L/home/firefly/micromamba/envs/lc0-build/lib', '-fvisibility-inlines-hidden', '-fmessage-length=0', '-ftree-vectorize', '-fPIC', '-fstack-protector-strong', '-fno-plt', '-O3', '-pipe', '-isystem', '/home/firefly/micromamba/envs/lc0-build/include', '-DNDEBUG', '-D_FORTIFY_SOURCE=2', '-O2', '-isystem', '/home/firefly/micromamba/envs/lc0-build/include']
+
+[properties]
+

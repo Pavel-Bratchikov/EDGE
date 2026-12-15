@@ -1,0 +1,214 @@
+The system is: Linux - 5.10.110 - aarch64
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+Compiler: /home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++ 
+Build flags: 
+Id flags:  
+
+The output was:
+0
+
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+
+The CXX compiler identification is GNU, found in "/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/release/meson-private/__CMake_compiler_info__/CMakeFiles/3.16.3/CompilerIdCXX/a.out"
+
+Determining if the CXX compiler works passed with the following output:
+Change Dir: /home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/release/meson-private/__CMake_compiler_info__/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/home/firefly/micromamba/envs/lc0-build/bin/ninja cmTC_9d939 && [1/2] Building CXX object CMakeFiles/cmTC_9d939.dir/testCXXCompiler.cxx.o
+[2/2] Linking CXX executable cmTC_9d939
+
+
+
+Detecting CXX compiler ABI info compiled with the following output:
+Change Dir: /home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/release/meson-private/__CMake_compiler_info__/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/home/firefly/micromamba/envs/lc0-build/bin/ninja cmTC_e5f8d && [1/2] Building CXX object CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o
+Reading specs from /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/specs
+could not find specs file conda.specs
+COLLECT_GCC=/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++
+Target: aarch64-conda-linux-gnu
+Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=aarch64-conda-linux-gnu --target=aarch64-conda-linux-gnu --enable-languages=c,c++,fortran,objc,obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 13.4.0-20' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/aarch64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_build_env/aarch64-conda-linux-gnu/sysroot --enable-plugin --enable-lto
+Thread model: posix
+Supported LTO compression algorithms: zlib
+gcc version 13.4.0 (conda-forge gcc 13.4.0-20) 
+COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e5f8d.dir/'
+ /home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/cc1plus -quiet -v -iprefix /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/ -isysroot /home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot -D_GNU_SOURCE /usr/share/cmake-3.16/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_e5f8d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mlittle-endian -mabi=lp64 -version -o /home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/.meson-tmp.K9TuoOre/ccbgh2bt.s
+GNU C++17 (conda-forge gcc 13.4.0-20) version 13.4.0 (aarch64-conda-linux-gnu)
+	compiled by GNU C version 13.4.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
+
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+ignoring nonexistent directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/include"
+ignoring duplicate directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++"
+ignoring duplicate directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/aarch64-conda-linux-gnu"
+ignoring duplicate directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/backward"
+ignoring duplicate directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include"
+ignoring nonexistent directory "/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/local/include"
+ignoring duplicate directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include-fixed"
+ignoring nonexistent directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++
+ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/aarch64-conda-linux-gnu
+ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/backward
+ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include
+ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include-fixed
+ /home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/include
+End of search list.
+Compiler executable checksum: cdf5a7c8261100def509d64f8fb66c35
+COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e5f8d.dir/'
+ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/bin/as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o /home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/.meson-tmp.K9TuoOre/ccbgh2bt.s
+GNU assembler version 2.46.1 (aarch64-conda-linux-gnu) using BFD version (GNU Binutils) 2.46.1
+COMPILER_PATH=/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/:/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/bin/
+LIBRARY_PATH=/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/
+COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.'
+[2/2] Linking CXX executable cmTC_e5f8d
+Reading specs from /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/specs
+could not find specs file conda.specs
+COLLECT_GCC=/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++
+COLLECT_LTO_WRAPPER=/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/lto-wrapper
+Target: aarch64-conda-linux-gnu
+Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=aarch64-conda-linux-gnu --target=aarch64-conda-linux-gnu --enable-languages=c,c++,fortran,objc,obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 13.4.0-20' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/aarch64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_build_env/aarch64-conda-linux-gnu/sysroot --enable-plugin --enable-lto
+Thread model: posix
+Supported LTO compression algorithms: zlib
+gcc version 13.4.0 (conda-forge gcc 13.4.0-20) 
+COMPILER_PATH=/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/:/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/bin/
+LIBRARY_PATH=/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/
+COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e5f8d' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_e5f8d.'
+ /home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/collect2 -plugin /home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/liblto_plugin.so -plugin-opt=/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/lto-wrapper -plugin-opt=-fresolution=/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/.meson-tmp.K9TuoOre/ccePDMHJ.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot --eh-frame-hdr -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -pie -o cmTC_e5f8d /home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/Scrt1.o /home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/crti.o /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/crtbeginS.o -L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0 -L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc -L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/../lib -L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/../lib -L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib -L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib -L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib -L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/crtendS.o /home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/crtn.o -rpath /home/firefly/micromamba/envs/lc0-build/lib
+COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e5f8d' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_e5f8d.'
+
+
+
+Parsed CXX implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++]
+    add: [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/aarch64-conda-linux-gnu]
+    add: [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/backward]
+    add: [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include]
+    add: [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include-fixed]
+    add: [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/include]
+  end of search list found
+  collapse include dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++] ==> [/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++]
+  collapse include dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/aarch64-conda-linux-gnu] ==> [/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/aarch64-conda-linux-gnu]
+  collapse include dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/backward] ==> [/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/backward]
+  collapse include dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include] ==> [/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include]
+  collapse include dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include-fixed] ==> [/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include-fixed]
+  collapse include dir [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/include] ==> [/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/sysroot/usr/include]
+  implicit include dirs: [/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++;/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/aarch64-conda-linux-gnu;/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/backward;/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include;/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include-fixed;/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/sysroot/usr/include]
+
+
+Parsed CXX implicit link information from above output:
+  link line regex: [^( *|.*[/\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: /home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/release/meson-private/__CMake_compiler_info__/CMakeFiles/CMakeTmp]
+  ignore line: []
+  ignore line: [Run Build Command(s):/home/firefly/micromamba/envs/lc0-build/bin/ninja cmTC_e5f8d && [1/2] Building CXX object CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o]
+  ignore line: [Reading specs from /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/specs]
+  ignore line: [could not find specs file conda.specs]
+  ignore line: [COLLECT_GCC=/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++]
+  ignore line: [Target: aarch64-conda-linux-gnu]
+  ignore line: [Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=aarch64-conda-linux-gnu --target=aarch64-conda-linux-gnu --enable-languages=c c++ fortran objc obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 13.4.0-20' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/aarch64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_build_env/aarch64-conda-linux-gnu/sysroot --enable-plugin --enable-lto]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib]
+  ignore line: [gcc version 13.4.0 (conda-forge gcc 13.4.0-20) ]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e5f8d.dir/']
+  ignore line: [ /home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/cc1plus -quiet -v -iprefix /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/ -isysroot /home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot -D_GNU_SOURCE /usr/share/cmake-3.16/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_e5f8d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mlittle-endian -mabi=lp64 -version -o /home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/.meson-tmp.K9TuoOre/ccbgh2bt.s]
+  ignore line: [GNU C++17 (conda-forge gcc 13.4.0-20) version 13.4.0 (aarch64-conda-linux-gnu)]
+  ignore line: [	compiled by GNU C version 13.4.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
+  ignore line: []
+  ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+  ignore line: [ignoring nonexistent directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/include"]
+  ignore line: [ignoring duplicate directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++"]
+  ignore line: [ignoring duplicate directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/aarch64-conda-linux-gnu"]
+  ignore line: [ignoring duplicate directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/backward"]
+  ignore line: [ignoring duplicate directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include"]
+  ignore line: [ignoring nonexistent directory "/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/local/include"]
+  ignore line: [ignoring duplicate directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include-fixed"]
+  ignore line: [ignoring nonexistent directory "/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/../../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++]
+  ignore line: [ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/aarch64-conda-linux-gnu]
+  ignore line: [ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++/backward]
+  ignore line: [ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include]
+  ignore line: [ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/include-fixed]
+  ignore line: [ /home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/include]
+  ignore line: [End of search list.]
+  ignore line: [Compiler executable checksum: cdf5a7c8261100def509d64f8fb66c35]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e5f8d.dir/']
+  ignore line: [ /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/bin/as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o /home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/.meson-tmp.K9TuoOre/ccbgh2bt.s]
+  ignore line: [GNU assembler version 2.46.1 (aarch64-conda-linux-gnu) using BFD version (GNU Binutils) 2.46.1]
+  ignore line: [COMPILER_PATH=/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/:/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/bin/]
+  ignore line: [LIBRARY_PATH=/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.']
+  ignore line: [[2/2] Linking CXX executable cmTC_e5f8d]
+  ignore line: [Reading specs from /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/specs]
+  ignore line: [could not find specs file conda.specs]
+  ignore line: [COLLECT_GCC=/home/firefly/micromamba/envs/lc0-build/bin/aarch64-conda-linux-gnu-c++]
+  ignore line: [COLLECT_LTO_WRAPPER=/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/lto-wrapper]
+  ignore line: [Target: aarch64-conda-linux-gnu]
+  ignore line: [Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=aarch64-conda-linux-gnu --target=aarch64-conda-linux-gnu --enable-languages=c c++ fortran objc obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/aarch64-conda-linux-gnu/13.4.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 13.4.0-20' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/aarch64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1784921817110/_build_env/aarch64-conda-linux-gnu/sysroot --enable-plugin --enable-lto]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib]
+  ignore line: [gcc version 13.4.0 (conda-forge gcc 13.4.0-20) ]
+  ignore line: [COMPILER_PATH=/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/:/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/bin/]
+  ignore line: [LIBRARY_PATH=/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/:/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/:/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e5f8d' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_e5f8d.']
+  link line: [ /home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/collect2 -plugin /home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/liblto_plugin.so -plugin-opt=/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/lto-wrapper -plugin-opt=-fresolution=/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/.meson-tmp.K9TuoOre/ccePDMHJ.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot --eh-frame-hdr -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -pie -o cmTC_e5f8d /home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/Scrt1.o /home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/crti.o /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/crtbeginS.o -L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0 -L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc -L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/../lib -L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/../lib -L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib -L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib -L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib -L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/crtendS.o /home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/crtn.o -rpath /home/firefly/micromamba/envs/lc0-build/lib]
+    arg [/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/collect2] ==> ignore
+    arg [-plugin] ==> ignore
+    arg [/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/liblto_plugin.so] ==> ignore
+    arg [-plugin-opt=/home/firefly/micromamba/envs/lc0-build/bin/../libexec/gcc/aarch64-conda-linux-gnu/13.4.0/lto-wrapper] ==> ignore
+    arg [-plugin-opt=-fresolution=/home/firefly/EDGE/24941/koshkin_bratchikov/lc0/build/.meson-tmp.K9TuoOre/ccePDMHJ.res] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+    arg [--sysroot=/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [-dynamic-linker] ==> ignore
+    arg [/lib/ld-linux-aarch64.so.1] ==> ignore
+    arg [-X] ==> ignore
+    arg [-EL] ==> ignore
+    arg [-maarch64linux] ==> ignore
+    arg [-pie] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_e5f8d] ==> ignore
+    arg [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/Scrt1.o] ==> ignore
+    arg [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/crti.o] ==> ignore
+    arg [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/crtbeginS.o] ==> ignore
+    arg [-L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0] ==> dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0]
+    arg [-L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc] ==> dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc]
+    arg [-L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/../lib] ==> dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/../lib]
+    arg [-L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/../lib] ==> dir [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/../lib]
+    arg [-L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib] ==> dir [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib]
+    arg [-L/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib] ==> dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib]
+    arg [-L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib] ==> dir [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib]
+    arg [-L/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib] ==> dir [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib]
+    arg [CMakeFiles/cmTC_e5f8d.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+    arg [-lstdc++] ==> lib [stdc++]
+    arg [-lm] ==> lib [m]
+    arg [-lgcc_s] ==> lib [gcc_s]
+    arg [-lgcc] ==> lib [gcc]
+    arg [-lc] ==> lib [c]
+    arg [-lgcc_s] ==> lib [gcc_s]
+    arg [-lgcc] ==> lib [gcc]
+    arg [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/crtendS.o] ==> ignore
+    arg [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib/crtn.o] ==> ignore
+    arg [-rpath] ==> ignore
+    arg [/home/firefly/micromamba/envs/lc0-build/lib] ==> ignore
+  collapse library dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0] ==> [/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0]
+  collapse library dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc] ==> [/home/firefly/micromamba/envs/lc0-build/lib/gcc]
+  collapse library dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib/../lib] ==> [/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/lib]
+  collapse library dir [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib/../lib] ==> [/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/sysroot/lib]
+  collapse library dir [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib/../lib] ==> [/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/sysroot/usr/lib]
+  collapse library dir [/home/firefly/micromamba/envs/lc0-build/bin/../lib/gcc/aarch64-conda-linux-gnu/13.4.0/../../../../aarch64-conda-linux-gnu/lib] ==> [/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/lib]
+  collapse library dir [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/lib] ==> [/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/sysroot/lib]
+  collapse library dir [/home/firefly/micromamba/envs/lc0-build/bin/../aarch64-conda-linux-gnu/sysroot/usr/lib] ==> [/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/sysroot/usr/lib]
+  implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+  implicit dirs: [/home/firefly/micromamba/envs/lc0-build/lib/gcc/aarch64-conda-linux-gnu/13.4.0;/home/firefly/micromamba/envs/lc0-build/lib/gcc;/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/lib;/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/sysroot/lib;/home/firefly/micromamba/envs/lc0-build/aarch64-conda-linux-gnu/sysroot/usr/lib]
+  implicit fwks: []
+
+

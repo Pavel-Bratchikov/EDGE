@@ -1,0 +1,2680 @@
+{
+  "targets": {
+    "/home/firefly/koshkin_bratchikov/lc0/build/release/lc0": {
+      "destination": "{bindir}/lc0",
+      "tag": "runtime",
+      "subproject": null,
+      "install_rpath": null,
+      "build_rpaths": []
+    }
+  },
+  "data": {
+    "/home/firefly/koshkin_bratchikov/lc0/build/release/meson-private/eigen3.pc": {
+      "destination": "{libdir}/pkgconfig/eigen3.pc",
+      "tag": "devel",
+      "subproject": "eigen"
+    }
+  },
+  "headers": {
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/PardisoSupport": {
+      "destination": "{includedir}/eigen3/Eigen/PardisoSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/MetisSupport": {
+      "destination": "{includedir}/eigen3/Eigen/MetisSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/QtAlignedMalloc": {
+      "destination": "{includedir}/eigen3/Eigen/QtAlignedMalloc",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/Core": {
+      "destination": "{includedir}/eigen3/Eigen/Core",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/CholmodSupport": {
+      "destination": "{includedir}/eigen3/Eigen/CholmodSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/OrderingMethods": {
+      "destination": "{includedir}/eigen3/Eigen/OrderingMethods",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/Geometry": {
+      "destination": "{includedir}/eigen3/Eigen/Geometry",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/SVD": {
+      "destination": "{includedir}/eigen3/Eigen/SVD",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/PaStiXSupport": {
+      "destination": "{includedir}/eigen3/Eigen/PaStiXSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/PardisoSupport/PardisoSupport.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/PardisoSupport/PardisoSupport.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/MetisSupport/MetisSupport.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/MetisSupport/MetisSupport.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/IO.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/IO.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Redux.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Redux.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Transpositions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Transpositions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/EigenBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/EigenBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/Meta.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/Meta.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/IntegralConstant.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/IntegralConstant.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/IndexedViewHelper.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/IndexedViewHelper.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/ReshapedHelper.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/ReshapedHelper.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/XprHelper.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/XprHelper.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/Constants.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/Constants.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/Macros.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/Macros.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/BlasUtil.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/BlasUtil.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/MKL_support.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/MKL_support.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/SymbolicIndex.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/SymbolicIndex.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/NonMPL2.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/NonMPL2.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/StaticAssert.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/StaticAssert.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/ForwardDeclarations.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/ForwardDeclarations.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/DisableStupidWarnings.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/DisableStupidWarnings.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/ReenableStupidWarnings.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/ReenableStupidWarnings.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/Memory.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/Memory.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/util/ConfigureVectorization.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/util/ConfigureVectorization.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/CoreEvaluators.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/CoreEvaluators.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/StableNorm.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/StableNorm.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/NumTraits.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/NumTraits.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/SelfCwiseBinaryOp.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/SelfCwiseBinaryOp.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/GlobalFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/GlobalFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/CwiseTernaryOp.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/CwiseTernaryOp.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Ref.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Ref.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Select.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Select.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/DenseCoeffsBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/DenseCoeffsBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/SelfadjointRank2Update.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/SelfadjointRank2Update.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/SelfadjointMatrixMatrix_BLAS.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/SelfadjointMatrixMatrix_BLAS.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/GeneralMatrixVector.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/GeneralMatrixVector.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/TriangularMatrixMatrix_BLAS.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/TriangularMatrixMatrix_BLAS.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/GeneralBlockPanelKernel.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/GeneralBlockPanelKernel.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/SelfadjointProduct.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/SelfadjointProduct.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/TriangularMatrixVector_BLAS.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/TriangularMatrixVector_BLAS.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/GeneralMatrixMatrixTriangular_BLAS.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/GeneralMatrixMatrixTriangular_BLAS.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/TriangularMatrixVector.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/SelfadjointMatrixVector.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/SelfadjointMatrixVector.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/SelfadjointMatrixVector_BLAS.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/SelfadjointMatrixVector_BLAS.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/TriangularSolverMatrix_BLAS.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/TriangularSolverMatrix_BLAS.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/GeneralMatrixVector_BLAS.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/GeneralMatrixVector_BLAS.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/TriangularSolverVector.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/TriangularSolverVector.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/SelfadjointMatrixMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/SelfadjointMatrixMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/GeneralMatrixMatrix_BLAS.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/GeneralMatrixMatrix_BLAS.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/TriangularMatrixMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/TriangularMatrixMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/TriangularSolverMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/TriangularSolverMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/Parallelizer.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/Parallelizer.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/GeneralMatrixMatrixTriangular.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/GeneralMatrixMatrixTriangular.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/products/GeneralMatrixMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/products/GeneralMatrixMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/IndexedView.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/IndexedView.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Product.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Product.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Matrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Matrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Array.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Array.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Dot.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Dot.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/StlIterators.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/StlIterators.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/MatrixBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/MatrixBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/CommaInitializer.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/CommaInitializer.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/PlainObjectBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/PlainObjectBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Block.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Block.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/CwiseUnaryView.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/CwiseUnaryView.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/CoreIterators.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/CoreIterators.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Diagonal.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Diagonal.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/ArithmeticSequence.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/ArithmeticSequence.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Assign_MKL.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Assign_MKL.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/VectorBlock.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/VectorBlock.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/AssignEvaluator.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/AssignEvaluator.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/ArrayWrapper.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/ArrayWrapper.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Random.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Random.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/BooleanRedux.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/BooleanRedux.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/SolveTriangular.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/SolveTriangular.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/PartialReduxEvaluator.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/PartialReduxEvaluator.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/MathFunctionsImpl.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/MathFunctionsImpl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Solve.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Solve.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/CwiseUnaryOp.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/CwiseUnaryOp.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AVX512/TypeCasting.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AVX512/TypeCasting.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AVX512/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AVX512/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AVX512/PacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AVX512/PacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AVX512/Complex.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AVX512/Complex.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SYCL/TypeCasting.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SYCL/TypeCasting.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SYCL/InteropHeaders.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SYCL/InteropHeaders.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SYCL/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SYCL/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SYCL/PacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SYCL/PacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SYCL/SyclMemoryModel.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SYCL/SyclMemoryModel.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/Default/TypeCasting.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/Default/TypeCasting.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/Default/BFloat16.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/Default/BFloat16.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/Default/ConjHelper.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/Default/ConjHelper.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/Default/GenericPacketMathFunctionsFwd.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/Default/GenericPacketMathFunctionsFwd.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/Default/GenericPacketMathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/Default/GenericPacketMathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/Default/Settings.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/Default/Settings.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/Default/Half.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/Default/Half.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/HIP/hcc/math_constants.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/HIP/hcc/math_constants.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/NEON/TypeCasting.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/NEON/TypeCasting.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/NEON/GeneralBlockPanelKernel.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/NEON/GeneralBlockPanelKernel.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/NEON/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/NEON/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/NEON/PacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/NEON/PacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/NEON/Complex.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/NEON/Complex.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AltiVec/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AltiVec/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AltiVec/PacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AltiVec/PacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AltiVec/MatrixProduct.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AltiVec/MatrixProduct.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AltiVec/MatrixProductCommon.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AltiVec/MatrixProductCommon.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AltiVec/MatrixProductMMA.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AltiVec/MatrixProductMMA.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AltiVec/Complex.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AltiVec/Complex.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SSE/TypeCasting.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SSE/TypeCasting.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SSE/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SSE/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SSE/PacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SSE/PacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SSE/Complex.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SSE/Complex.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/ZVector/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/ZVector/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/ZVector/PacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/ZVector/PacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/ZVector/Complex.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/ZVector/Complex.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SVE/TypeCasting.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SVE/TypeCasting.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SVE/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SVE/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/SVE/PacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/SVE/PacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/MSA/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/MSA/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/MSA/PacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/MSA/PacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/MSA/Complex.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/MSA/Complex.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/GPU/TypeCasting.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/GPU/TypeCasting.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/GPU/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/GPU/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/GPU/PacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/GPU/PacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AVX/TypeCasting.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AVX/TypeCasting.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AVX/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AVX/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AVX/PacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AVX/PacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/AVX/Complex.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/AVX/Complex.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/arch/CUDA/Complex.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/arch/CUDA/Complex.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/ProductEvaluators.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/ProductEvaluators.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/SelfAdjointView.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/SelfAdjointView.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Transpose.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Transpose.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/CwiseNullaryOp.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/CwiseNullaryOp.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/TriangularMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/TriangularMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/GeneralProduct.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/GeneralProduct.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/ReturnByValue.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/ReturnByValue.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Fuzzy.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Fuzzy.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/ForceAlignedAccess.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/ForceAlignedAccess.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/BandMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/BandMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/NoAlias.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/NoAlias.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Reshaped.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Reshaped.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/SolverBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/SolverBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/functors/BinaryFunctors.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/functors/BinaryFunctors.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/functors/AssignmentFunctors.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/functors/AssignmentFunctors.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/functors/StlFunctors.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/functors/StlFunctors.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/functors/UnaryFunctors.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/functors/UnaryFunctors.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/functors/TernaryFunctors.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/functors/TernaryFunctors.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/functors/NullaryFunctors.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/functors/NullaryFunctors.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Map.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Map.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/CwiseBinaryOp.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/CwiseBinaryOp.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/MapBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/MapBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/GenericPacketMath.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/GenericPacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Reverse.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Reverse.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Inverse.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Inverse.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/VectorwiseOp.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/VectorwiseOp.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/DiagonalProduct.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/DiagonalProduct.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/NestByValue.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/NestByValue.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Visitor.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Visitor.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Swap.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Swap.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/DenseBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/DenseBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/DiagonalMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/DiagonalMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/DenseStorage.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/DenseStorage.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/ArrayBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/ArrayBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/ConditionEstimator.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/ConditionEstimator.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Assign.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Assign.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Stride.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Stride.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/Replicate.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/Replicate.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Core/PermutationMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Core/PermutationMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/CholmodSupport/CholmodSupport.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/CholmodSupport/CholmodSupport.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/OrderingMethods/Eigen_Colamd.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/OrderingMethods/Eigen_Colamd.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/OrderingMethods/Ordering.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/OrderingMethods/Ordering.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/OrderingMethods/Amd.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/OrderingMethods/Amd.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/misc/lapack.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/misc/lapack.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/misc/blas.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/misc/blas.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/misc/Kernel.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/misc/Kernel.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/misc/RealSvd2x2.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/misc/RealSvd2x2.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/misc/lapacke.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/misc/lapacke.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/misc/Image.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/misc/Image.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/misc/lapacke_mangling.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/misc/lapacke_mangling.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/Scaling.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/Scaling.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/Hyperplane.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/Hyperplane.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/Homogeneous.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/Homogeneous.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/Transform.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/Transform.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/Translation.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/Translation.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/RotationBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/RotationBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/Umeyama.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/Umeyama.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/AngleAxis.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/AngleAxis.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/arch/Geometry_SIMD.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/arch/Geometry_SIMD.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/AlignedBox.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/AlignedBox.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/ParametrizedLine.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/ParametrizedLine.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/Quaternion.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/Quaternion.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/Rotation2D.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/Rotation2D.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/EulerAngles.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/EulerAngles.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Geometry/OrthoMethods.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Geometry/OrthoMethods.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SVD/JacobiSVD.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SVD/JacobiSVD.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SVD/SVDBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SVD/SVDBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SVD/JacobiSVD_LAPACKE.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SVD/JacobiSVD_LAPACKE.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SVD/UpperBidiagonalization.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SVD/UpperBidiagonalization.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SVD/BDCSVD.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SVD/BDCSVD.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/PaStiXSupport/PaStiXSupport.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/PaStiXSupport/PaStiXSupport.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/CompressedStorage.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/CompressedStorage.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseUtil.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseUtil.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/ConservativeSparseSparseProduct.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/ConservativeSparseSparseProduct.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparsePermutation.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparsePermutation.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseCompressedBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseCompressedBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseDot.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseDot.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseMatrixBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseMatrixBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseMap.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseMap.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/AmbiVector.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/AmbiVector.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseSolverBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseSolverBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseBlock.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseBlock.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseRef.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseRef.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseDiagonalProduct.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseDiagonalProduct.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseCwiseUnaryOp.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseCwiseUnaryOp.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseTranspose.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseTranspose.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseVector.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseVector.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseView.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseView.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/TriangularSolver.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/TriangularSolver.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseSelfAdjointView.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseSelfAdjointView.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseColEtree.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseColEtree.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseTriangularView.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseTriangularView.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseAssign.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseAssign.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseFuzzy.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseFuzzy.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseDenseProduct.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseDenseProduct.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseSparseProductWithPruning.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseSparseProductWithPruning.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseCwiseBinaryOp.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseCwiseBinaryOp.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseProduct.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseProduct.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/MappedSparseMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/MappedSparseMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCore/SparseRedux.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCore/SparseRedux.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SuperLUSupport/SuperLUSupport.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SuperLUSupport/SuperLUSupport.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/StlSupport/StdDeque.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/StlSupport/StdDeque.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/StlSupport/details.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/StlSupport/details.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/StlSupport/StdList.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/StlSupport/StdList.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/StlSupport/StdVector.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/StlSupport/StdVector.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SPQRSupport/SuiteSparseQRSupport.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SPQRSupport/SuiteSparseQRSupport.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/UmfPackSupport/UmfPackSupport.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/UmfPackSupport/UmfPackSupport.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Householder/HouseholderSequence.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Householder/HouseholderSequence.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Householder/BlockHouseholder.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Householder/BlockHouseholder.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Householder/Householder.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Householder/Householder.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCholesky/SimplicialCholesky.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCholesky/SimplicialCholesky.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseCholesky/SimplicialCholesky_impl.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseCholesky/SimplicialCholesky_impl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/plugins/ArrayCwiseUnaryOps.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/plugins/ArrayCwiseUnaryOps.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/plugins/ArrayCwiseBinaryOps.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/plugins/ArrayCwiseBinaryOps.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/plugins/MatrixCwiseBinaryOps.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/plugins/MatrixCwiseBinaryOps.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/plugins/IndexedViewMethods.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/plugins/IndexedViewMethods.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/plugins/CommonCwiseUnaryOps.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/plugins/CommonCwiseUnaryOps.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/plugins/CommonCwiseBinaryOps.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/plugins/CommonCwiseBinaryOps.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/plugins/BlockMethods.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/plugins/BlockMethods.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/plugins/ReshapedMethods.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/plugins/ReshapedMethods.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/plugins/MatrixCwiseUnaryOps.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/plugins/MatrixCwiseUnaryOps.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/KLUSupport/KLUSupport.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/KLUSupport/KLUSupport.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/QR/CompleteOrthogonalDecomposition.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/QR/CompleteOrthogonalDecomposition.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/QR/HouseholderQR.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/QR/HouseholderQR.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/QR/ColPivHouseholderQR_LAPACKE.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/QR/ColPivHouseholderQR_LAPACKE.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/QR/HouseholderQR_LAPACKE.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/QR/HouseholderQR_LAPACKE.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/QR/FullPivHouseholderQR.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/QR/FullPivHouseholderQR.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/QR/ColPivHouseholderQR.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/QR/ColPivHouseholderQR.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_pruneL.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_pruneL.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_pivotL.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_pivotL.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_SupernodalMatrix.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_SupernodalMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_column_bmod.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_column_bmod.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_column_dfs.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_column_dfs.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_copy_to_ucol.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_copy_to_ucol.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_Utils.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_Utils.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_Structs.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_Structs.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_kernel_bmod.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_kernel_bmod.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_relax_snode.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_relax_snode.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_panel_dfs.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_panel_dfs.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_gemm_kernel.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_gemm_kernel.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_panel_bmod.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_panel_bmod.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLUImpl.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLUImpl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_Memory.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_Memory.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU_heap_relax_snode.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU_heap_relax_snode.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseLU/SparseLU.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseLU/SparseLU.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/LU/PartialPivLU_LAPACKE.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/LU/PartialPivLU_LAPACKE.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/LU/arch/InverseSize4.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/LU/arch/InverseSize4.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/LU/FullPivLU.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/LU/FullPivLU.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/LU/InverseImpl.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/LU/InverseImpl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/LU/PartialPivLU.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/LU/PartialPivLU.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/LU/Determinant.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/LU/Determinant.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Jacobi/Jacobi.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Jacobi/Jacobi.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/GeneralizedEigenSolver.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/GeneralizedEigenSolver.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/Tridiagonalization.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/Tridiagonalization.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/SelfAdjointEigenSolver.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/SelfAdjointEigenSolver.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/MatrixBaseEigenvalues.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/MatrixBaseEigenvalues.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/EigenSolver.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/EigenSolver.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/ComplexEigenSolver.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/ComplexEigenSolver.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/GeneralizedSelfAdjointEigenSolver.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/GeneralizedSelfAdjointEigenSolver.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/ComplexSchur.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/ComplexSchur.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/HessenbergDecomposition.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/HessenbergDecomposition.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/SelfAdjointEigenSolver_LAPACKE.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/SelfAdjointEigenSolver_LAPACKE.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/RealSchur.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/RealSchur.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/RealQZ.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/RealQZ.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/RealSchur_LAPACKE.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/RealSchur_LAPACKE.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Eigenvalues/ComplexSchur_LAPACKE.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Eigenvalues/ComplexSchur_LAPACKE.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/SparseQR/SparseQR.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/SparseQR/SparseQR.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/IterativeLinearSolvers/IncompleteCholesky.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/IterativeLinearSolvers/IncompleteCholesky.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/IterativeLinearSolvers/BasicPreconditioners.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/IterativeLinearSolvers/BasicPreconditioners.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/IterativeLinearSolvers/BiCGSTAB.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/IterativeLinearSolvers/BiCGSTAB.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/IterativeLinearSolvers/LeastSquareConjugateGradient.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/IterativeLinearSolvers/LeastSquareConjugateGradient.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/IterativeLinearSolvers/ConjugateGradient.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/IterativeLinearSolvers/ConjugateGradient.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/IterativeLinearSolvers/SolveWithGuess.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/IterativeLinearSolvers/SolveWithGuess.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/IterativeLinearSolvers/IterativeSolverBase.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/IterativeLinearSolvers/IterativeSolverBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/IterativeLinearSolvers/IncompleteLUT.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/IterativeLinearSolvers/IncompleteLUT.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Cholesky/LDLT.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Cholesky/LDLT.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Cholesky/LLT_LAPACKE.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Cholesky/LLT_LAPACKE.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/src/Cholesky/LLT.h": {
+      "destination": "{includedir}/eigen3/Eigen/src/Cholesky/LLT.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/Dense": {
+      "destination": "{includedir}/eigen3/Eigen/Dense",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/SparseCore": {
+      "destination": "{includedir}/eigen3/Eigen/SparseCore",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/StdList": {
+      "destination": "{includedir}/eigen3/Eigen/StdList",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/SuperLUSupport": {
+      "destination": "{includedir}/eigen3/Eigen/SuperLUSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/SPQRSupport": {
+      "destination": "{includedir}/eigen3/Eigen/SPQRSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/StdDeque": {
+      "destination": "{includedir}/eigen3/Eigen/StdDeque",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/UmfPackSupport": {
+      "destination": "{includedir}/eigen3/Eigen/UmfPackSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/Householder": {
+      "destination": "{includedir}/eigen3/Eigen/Householder",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/SparseCholesky": {
+      "destination": "{includedir}/eigen3/Eigen/SparseCholesky",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/KLUSupport": {
+      "destination": "{includedir}/eigen3/Eigen/KLUSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/StdVector": {
+      "destination": "{includedir}/eigen3/Eigen/StdVector",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/QR": {
+      "destination": "{includedir}/eigen3/Eigen/QR",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/SparseLU": {
+      "destination": "{includedir}/eigen3/Eigen/SparseLU",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/Sparse": {
+      "destination": "{includedir}/eigen3/Eigen/Sparse",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/LU": {
+      "destination": "{includedir}/eigen3/Eigen/LU",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/Jacobi": {
+      "destination": "{includedir}/eigen3/Eigen/Jacobi",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/Eigenvalues": {
+      "destination": "{includedir}/eigen3/Eigen/Eigenvalues",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/Eigen": {
+      "destination": "{includedir}/eigen3/Eigen/Eigen",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/SparseQR": {
+      "destination": "{includedir}/eigen3/Eigen/SparseQR",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/IterativeLinearSolvers": {
+      "destination": "{includedir}/eigen3/Eigen/IterativeLinearSolvers",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/Eigen/Cholesky": {
+      "destination": "{includedir}/eigen3/Eigen/Cholesky",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/TensorSymmetry": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/TensorSymmetry",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/util/CXX11Workarounds.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/util/CXX11Workarounds.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/util/EmulateArray.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/util/EmulateArray.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/util/CXX11Meta.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/util/CXX11Meta.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/util/MaxSizeVector.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/util/MaxSizeVector.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/TensorSymmetry/util/TemplateGroupTheory.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry/util/TemplateGroupTheory.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/TensorSymmetry/DynamicSymmetry.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry/DynamicSymmetry.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/TensorSymmetry/StaticSymmetry.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry/StaticSymmetry.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/TensorSymmetry/Symmetry.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/TensorSymmetry/Symmetry.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorFunctors.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorFunctors.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorGlobalFunctions.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorGlobalFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorTraits.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorTraits.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceDefault.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceDefault.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorBroadcasting.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorBroadcasting.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorIndexList.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorIndexList.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorReverse.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorReverse.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorShuffling.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorShuffling.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorArgMax.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorArgMax.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorIntDiv.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorIntDiv.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorVolumePatch.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorVolumePatch.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorMap.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorMap.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorContractionGpu.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionGpu.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorReductionSycl.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorReductionSycl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorReductionGpu.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorReductionGpu.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceGpu.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceGpu.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorGenerator.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorGenerator.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorScan.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorScan.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorBlock.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorBlock.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorUInt128.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorUInt128.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorReduction.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorReduction.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceSycl.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceSycl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/README.md": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/README.md",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorInitializer.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorInitializer.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorContractionBlocking.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionBlocking.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorExecutor.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorExecutor.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceThreadPool.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceThreadPool.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorEvaluator.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorEvaluator.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorForwardDeclarations.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorForwardDeclarations.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorDevice.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDevice.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorPadding.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorPadding.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorConvolution.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorConvolution.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorLayoutSwap.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorLayoutSwap.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorScanSycl.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorScanSycl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceCuda.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDeviceCuda.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorContraction.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContraction.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorMorphing.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorMorphing.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorImagePatch.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorImagePatch.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorMacros.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorMacros.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorReductionCuda.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorReductionCuda.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorRandom.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorRandom.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorConcatenation.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorConcatenation.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorGpuHipCudaDefines.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorGpuHipCudaDefines.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorFFT.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorFFT.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorIO.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorIO.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorStriding.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorStriding.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorChipping.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorChipping.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorStorage.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorStorage.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorExpr.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorExpr.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorConversion.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorConversion.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorCostModel.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorCostModel.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorGpuHipCudaUndefines.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorGpuHipCudaUndefines.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorRef.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorRef.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorContractionThreadPool.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionThreadPool.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorTrace.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorTrace.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorBase.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorMeta.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorMeta.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorContractionMapper.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionMapper.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorEvalTo.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorEvalTo.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/Tensor.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/Tensor.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorConvolutionSycl.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorConvolutionSycl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorDimensionList.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDimensionList.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorPatch.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorPatch.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorAssign.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorAssign.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorContractionSycl.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionSycl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorDimensions.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorDimensions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorForcedEval.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorForcedEval.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorCustomOp.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorCustomOp.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorFixedSize.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorFixedSize.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorContractionCuda.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorContractionCuda.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/Tensor/TensorInflation.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/Tensor/TensorInflation.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/ThreadPool/NonBlockingThreadPool.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/ThreadPool/NonBlockingThreadPool.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/ThreadPool/Barrier.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/ThreadPool/Barrier.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/ThreadPool/EventCount.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/ThreadPool/EventCount.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/ThreadPool/RunQueue.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/ThreadPool/RunQueue.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/ThreadPool/ThreadYield.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/ThreadPool/ThreadYield.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/ThreadPool/ThreadEnvironment.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/ThreadPool/ThreadEnvironment.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/ThreadPool/ThreadPoolInterface.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/ThreadPool/ThreadPoolInterface.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/ThreadPool/ThreadCancel.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/ThreadPool/ThreadCancel.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/src/ThreadPool/ThreadLocal.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/src/ThreadPool/ThreadLocal.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/Tensor": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/Tensor",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/CXX11/ThreadPool": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/CXX11/ThreadPool",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/EulerAngles": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/EulerAngles",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/MPRealSupport": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/MPRealSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/AutoDiff": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/AutoDiff",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/ArpackSupport": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/ArpackSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/BVH": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/BVH",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/EulerAngles/EulerSystem.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/EulerAngles/EulerSystem.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/EulerAngles/EulerAngles.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/EulerAngles/EulerAngles.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/AutoDiff/AutoDiffScalar.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/AutoDiff/AutoDiffScalar.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/AutoDiff/AutoDiffVector.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/AutoDiff/AutoDiffVector.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/AutoDiff/AutoDiffJacobian.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/AutoDiff/AutoDiffJacobian.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/BVH/BVAlgorithms.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/BVH/BVAlgorithms.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/BVH/KdBVH.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/BVH/KdBVH.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/KroneckerProduct/KroneckerTensorProduct.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/KroneckerProduct/KroneckerTensorProduct.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/MatrixFunctions/MatrixLogarithm.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/MatrixFunctions/MatrixLogarithm.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/MatrixFunctions/MatrixPower.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/MatrixFunctions/MatrixPower.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/MatrixFunctions/MatrixSquareRoot.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/MatrixFunctions/MatrixSquareRoot.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/MatrixFunctions/StemFunction.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/MatrixFunctions/StemFunction.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/MatrixFunctions/MatrixFunction.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/MatrixFunctions/MatrixFunction.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/MatrixFunctions/MatrixExponential.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/MatrixFunctions/MatrixExponential.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/covar.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/covar.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/HybridNonLinearSolver.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/HybridNonLinearSolver.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/r1mpyq.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/r1mpyq.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/chkder.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/chkder.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/LevenbergMarquardt.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/LevenbergMarquardt.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/dogleg.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/dogleg.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/r1updt.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/r1updt.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/lmpar.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/lmpar.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/rwupdt.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/rwupdt.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/qrsolv.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/qrsolv.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NonLinearOptimization/fdjac1.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NonLinearOptimization/fdjac1.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/IterativeSolvers/Scaling.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/IterativeSolvers/Scaling.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/IterativeSolvers/ConstrainedConjGrad.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/IterativeSolvers/ConstrainedConjGrad.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/IterativeSolvers/MINRES.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/IterativeSolvers/MINRES.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/IterativeSolvers/IncompleteLU.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/IterativeSolvers/IncompleteLU.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/IterativeSolvers/DGMRES.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/IterativeSolvers/DGMRES.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/IterativeSolvers/IDRS.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/IterativeSolvers/IDRS.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/IterativeSolvers/GMRES.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/IterativeSolvers/GMRES.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/IterativeSolvers/IterationController.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/IterativeSolvers/IterationController.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/MoreVectorization/MathFunctions.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/MoreVectorization/MathFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/FFT/ei_kissfft_impl.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/FFT/ei_kissfft_impl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/FFT/ei_fftw_impl.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/FFT/ei_fftw_impl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/NumericalDiff/NumericalDiff.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/NumericalDiff/NumericalDiff.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SparseExtra/BlockOfDynamicSparseMatrix.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SparseExtra/BlockOfDynamicSparseMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SparseExtra/MarketIO.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SparseExtra/MarketIO.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SparseExtra/RandomSetter.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SparseExtra/RandomSetter.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SparseExtra/MatrixMarketIterator.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SparseExtra/MatrixMarketIterator.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SparseExtra/DynamicSparseMatrix.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SparseExtra/DynamicSparseMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SparseExtra/BlockSparseMatrix.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SparseExtra/BlockSparseMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Polynomials/Companion.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Polynomials/Companion.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Polynomials/PolynomialSolver.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Polynomials/PolynomialSolver.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Polynomials/PolynomialUtils.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Polynomials/PolynomialUtils.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Eigenvalues/ArpackSelfAdjointEigenSolver.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Eigenvalues/ArpackSelfAdjointEigenSolver.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/LevenbergMarquardt/LMonestep.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/LevenbergMarquardt/LMonestep.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/LevenbergMarquardt/LevenbergMarquardt.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/LevenbergMarquardt/LevenbergMarquardt.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/LevenbergMarquardt/LMpar.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/LevenbergMarquardt/LMpar.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/LevenbergMarquardt/CopyrightMINPACK.txt": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/LevenbergMarquardt/CopyrightMINPACK.txt",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/LevenbergMarquardt/LMqrsolv.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/LevenbergMarquardt/LMqrsolv.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/LevenbergMarquardt/LMcovar.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/LevenbergMarquardt/LMcovar.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Skyline/SkylineInplaceLU.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Skyline/SkylineInplaceLU.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Skyline/SkylineStorage.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Skyline/SkylineStorage.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Skyline/SkylineProduct.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Skyline/SkylineProduct.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Skyline/SkylineMatrixBase.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Skyline/SkylineMatrixBase.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Skyline/SkylineMatrix.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Skyline/SkylineMatrix.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Skyline/SkylineUtil.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Skyline/SkylineUtil.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Splines/SplineFitting.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Splines/SplineFitting.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Splines/Spline.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Splines/Spline.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/Splines/SplineFwd.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/Splines/SplineFwd.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsArrayAPI.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsArrayAPI.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsArrayAPI.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsArrayAPI.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsImpl.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsImpl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsImpl.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsImpl.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsBFloat16.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsBFloat16.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsPacketMath.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsPacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/HipVectorCompatibility.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/HipVectorCompatibility.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/arch/AVX512/BesselFunctions.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/arch/AVX512/BesselFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/arch/AVX512/SpecialFunctions.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/arch/AVX512/SpecialFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/arch/NEON/BesselFunctions.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/arch/NEON/BesselFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/arch/NEON/SpecialFunctions.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/arch/NEON/SpecialFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/arch/GPU/SpecialFunctions.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/arch/GPU/SpecialFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/arch/AVX/BesselFunctions.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/arch/AVX/BesselFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/arch/AVX/SpecialFunctions.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/arch/AVX/SpecialFunctions.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsPacketMath.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsPacketMath.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsBFloat16.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsBFloat16.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsFunctors.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsFunctors.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsHalf.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsHalf.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsFunctors.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/BesselFunctionsFunctors.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsHalf.h": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/src/SpecialFunctions/SpecialFunctionsHalf.h",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/AdolcForward": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/AdolcForward",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/KroneckerProduct": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/KroneckerProduct",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/MatrixFunctions": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/MatrixFunctions",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/NonLinearOptimization": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/NonLinearOptimization",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/IterativeSolvers": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/IterativeSolvers",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/MoreVectorization": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/MoreVectorization",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/FFT": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/FFT",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/NumericalDiff": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/NumericalDiff",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/SparseExtra": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/SparseExtra",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/Polynomials": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/Polynomials",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/AlignedVector3": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/AlignedVector3",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/LevenbergMarquardt": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/LevenbergMarquardt",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/Skyline": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/Skyline",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/Splines": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/Splines",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/OpenGLSupport": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/OpenGLSupport",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/unsupported/Eigen/SpecialFunctions": {
+      "destination": "{includedir}/eigen3/unsupported/Eigen/SpecialFunctions",
+      "tag": "devel",
+      "subproject": "eigen"
+    },
+    "/home/firefly/koshkin_bratchikov/lc0/subprojects/eigen-3.4.0/signature_of_eigen3_matrix_library": {
+      "destination": "{includedir}/eigen3/signature_of_eigen3_matrix_library",
+      "tag": "devel",
+      "subproject": "eigen"
+    }
+  }
+}

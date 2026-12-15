@@ -1,0 +1,126 @@
+The Meson build system
+Version: 1.12.1
+Source dir: /home/firefly/koshkin_bratchikov/lc0
+Build dir: /home/firefly/koshkin_bratchikov/lc0/build/release
+Build type: native build
+DEPRECATION: WrapDB v1 is deprecated, updated using `meson wrap update zlib`
+Project name: lc0
+Project version: undefined
+C++ compiler for the host machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the host machine: c++ ld.bfd 2.34
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Compiler for C++ supports arguments -march=native: YES 
+Compiler for C++ supports arguments -mfpu=neon: NO 
+Compiler for C++ supports arguments -mfpu=neon: NO (cached)
+Program scripts/compile_proto.py found: YES (/home/firefly/koshkin_bratchikov/lc0/scripts/compile_proto.py)
+Program git found: YES (/usr/bin/git)
+meson.build:89: WARNING: Cannot extract valid git short revision from dirty working directory.
+Message: Using build identifier "git.dirty".
+Configuring build_id.h using configuration
+Library rknnrt found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.1
+Found CMake: /usr/bin/cmake (3.16.3)
+DEPRECATION: CMake support for versions <3.17 is deprecated since Meson 0.62.0.
+|
+|   However, Meson was only able to find CMake 3.16.3.
+|
+|   Support for all CMake versions below 3.17.0 will be removed once
+|   newer CMake versions are more widely adopted. If you encounter
+|   any errors please try upgrading CMake to a newer version first.
+
+Run-time dependency absl_flat_hash_map found: NO  (tried pkg-config and cmake)
+Run-time dependency absl found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency absl_flat_hash_map (modules: absl::flat_hash_map)
+
+Executing subproject abseil-cpp for machine: host 
+
+Project name: abseil-cpp
+Project version: 20240722.0
+C++ compiler for the host machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the host machine: c++ ld.bfd 2.34
+Compiler for C++ supports arguments /DNOMINMAX: NO 
+Compiler for C++ supports arguments -Wno-sign-compare: YES 
+Compiler for C++ supports arguments -Wno-gcc-compat: NO 
+Checking for size of "void*" : 8 
+Compiler for C++ supports arguments -march=armv8-a+crypto: YES 
+Checking if "atomic builtins" links: YES 
+Run-time dependency threads found: YES
+Run-time dependency appleframeworks found: NO  (tried framework)
+Build targets in project: 15
+Subproject abseil-cpp finished.
+
+Dependency absl_flat_hash_map (modules: absl::flat_hash_map) for host machine from subproject subprojects/abseil-cpp-20240722.0 found: YES 20240722.0
+Dependency threads for host machine found: YES unknown (cached)
+Library dl found: YES
+Run-time dependency tensorflow_cc found: NO  (tried pkg-config and cmake)
+Run-time dependency accelerate found: NO  (tried pkg-config and cmake)
+Library mkl_rt found: NO
+Library mklml found: NO
+Library dnnl found: NO
+Library openblas.dll found: NO
+Library openblas found: NO
+Run-time dependency eigen3 found: NO  (tried pkg-config and cmake)
+Looking for a fallback subproject for the dependency eigen3
+Downloading eigen source from https://gitlab.com/libeigen/eigen/-/archive/3.4.0/eigen-3.4.0.tar.bz2
+Downloading eigen patch from https://wrapdb.mesonbuild.com/v2/eigen_3.4.0-2/get_patch
+
+Executing subproject eigen for machine: host 
+
+Project name: eigen
+Project version: 3.4.0
+C++ compiler for the host machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the host machine: c++ ld.bfd 2.34
+Found pkg-config: YES (/usr/bin/pkg-config) 0.29.1
+Build targets in project: 15
+Subproject eigen finished.
+
+Dependency eigen3 for host machine from subproject subprojects/eigen-3.4.0 found: YES 3.4.0
+Has header "Eigen/Core" : YES 
+Program ispc found: NO
+Library OpenCL found: NO
+Run-time dependency opencl found: NO 
+Message: Looking for nvcc in: /opt/cuda/lib64/bin/nvcc, /usr/local/cuda/lib64/bin/nvcc, /usr/lib/cuda/lib64/bin/nvcc, nvcc, /usr/local/cuda/bin/nvcc, /opt/cuda/bin/nvcc
+Library cublas found: NO
+Library cudnn found: NO
+Library cudart found: NO
+Program /opt/cuda/lib64/bin/nvcc /usr/local/cuda/lib64/bin/nvcc /usr/lib/cuda/lib64/bin/nvcc nvcc /usr/local/cuda/bin/nvcc /opt/cuda/bin/nvcc found: NO
+Library onnxruntime found: NO
+Run-time dependency appleframeworks found: NO  (tried framework)
+Run-time dependency zlib found: YES 1.2.11
+Configuring trace_config.h using configuration
+Library atomic found: YES
+Checking for type "_Float16" : NO 
+Configuring default_search.h using configuration
+Configuring default_backend.h using configuration
+Run-time dependency GTest found: NO  (tried pkg-config and system)
+Looking for a fallback subproject for the dependency gtest
+Downloading gtest source from https://github.com/google/googletest/archive/refs/tags/v1.15.2.tar.gz
+Downloading gtest patch from https://wrapdb.mesonbuild.com/v2/gtest_1.15.2-4/get_patch
+
+Executing subproject gtest for machine: host 
+
+Project name: gtest
+Project version: 1.15.2
+C++ compiler for the host machine: c++ (gcc 9.4.0 "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0")
+C++ linker for the host machine: c++ ld.bfd 2.34
+Dependency threads for host machine found: YES unknown (cached)
+Build targets in project: 20
+Subproject gtest finished.
+
+Dependency gtest for host machine from subproject subprojects/googletest-1.15.2 found: YES 1.15.2
+Dependency gmock for host machine from subproject subprojects/googletest-1.15.2 found: YES 1.15.2
+Build targets in project: 30
+
+lc0 undefined
+
+  Subprojects (for host machine)
+    abseil-cpp: YES
+    eigen     : YES
+    gtest     : YES
+
+  User defined options
+    buildtype : release
+    prefix    : /usr/local
+
+Found ninja-1.13.2 at /home/firefly/miniconda3/envs/chessbot/bin/ninja
